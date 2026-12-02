@@ -1,11 +1,11 @@
 {
- "date": "20261130",
+ "date": "20261202",
  "horizon_days": 7,
  "target": "bat la médiane du marché",
  "model_used_today": "ml_blend",
  "method_label": "mélange modèle + règle",
- "train_rows": 77747,
- "train_days": 197,
+ "train_rows": 78529,
+ "train_days": 199,
  "alt_days_measured": 36,
  "alt_mode": "abandonné le 11/11/2026 (voir 06b_ml_score.py)",
  "coingecko_ranks_missing_today": false,
@@ -127,49 +127,46 @@
  "already_exploded": {
   "rule": "hausse ≥ +100% sur 180 j",
   "count_today": 134,
-  "leaders_removed_second_wave": []
+  "leaders_removed_second_wave": [
+   "NIGHT",
+   "SENT"
+  ]
  },
  "leaders": {
   "label": "🎲 Leader (spéculatif)",
   "rule": "perf 30 j ≥ percentile 90% et ≤ 5% du plus haut 90 j",
-  "tokens": [
-   {
-    "symbol": "JST",
-    "ret_30d_pct": 22.8,
-    "dist_high_90d_pct": 0.0
-   }
-  ]
+  "tokens": []
  },
  "walk_forward": {
   "days": 126,
   "window": [
-   "20260721",
-   "20261123"
+   "20260723",
+   "20261125"
   ],
   "model": {
-   "top20_beat": 0.598,
-   "top20_beat_btc": 0.441,
-   "top20_up": 0.394,
-   "basket_ret_pct": 0.25,
-   "ic": 0.084,
-   "bottom20_beat": 0.346,
+   "top20_beat": 0.586,
+   "top20_beat_btc": 0.446,
+   "top20_up": 0.401,
+   "basket_ret_pct": 0.22,
+   "ic": 0.082,
+   "bottom20_beat": 0.351,
    "quintiles_beat": [
-    0.541,
-    0.501,
-    0.52,
-    0.497,
-    0.438
+    0.534,
+    0.505,
+    0.516,
+    0.505,
+    0.437
    ]
   },
   "rule": {
-   "top20_beat": 0.636,
-   "top20_beat_btc": 0.444,
-   "top20_up": 0.395,
-   "basket_ret_pct": 0.57,
+   "top20_beat": 0.631,
+   "top20_beat_btc": 0.445,
+   "top20_up": 0.402,
+   "basket_ret_pct": 0.58,
    "ic": 0.103,
-   "bottom20_beat": 0.427,
+   "bottom20_beat": 0.426,
    "quintiles_beat": [
-    0.57,
+    0.569,
     0.517,
     0.493,
     0.476,
@@ -177,97 +174,97 @@
    ]
   },
   "blend": {
-   "top20_beat": 0.617,
-   "top20_beat_btc": 0.433,
-   "top20_up": 0.38,
-   "basket_ret_pct": 0.28,
+   "top20_beat": 0.611,
+   "top20_beat_btc": 0.429,
+   "top20_up": 0.386,
+   "basket_ret_pct": 0.23,
    "ic": 0.109,
-   "bottom20_beat": 0.366,
+   "bottom20_beat": 0.371,
    "quintiles_beat": [
-    0.564,
+    0.559,
     0.522,
-    0.488,
-    0.491,
-    0.43
+    0.492,
+    0.494,
+    0.427
    ]
   },
   "universe": {
-   "median_ret_pct": -1.78,
-   "btc_ret_pct": -0.257,
-   "up_share": 0.391,
-   "alts_beat_btc": 0.418
+   "median_ret_pct": -1.66,
+   "btc_ret_pct": -0.207,
+   "up_share": 0.397,
+   "alts_beat_btc": 0.422
   }
  },
  "avoid_today": [
   "MMT",
-  "EUL",
+  "CFG",
   "ZIL",
-  "INIT",
-  "YB",
-  "AT",
-  "ACT",
   "ENSO",
+  "BIGTIME",
   "MANTRA",
-  "THE",
+  "HAEDAL",
   "PARTI",
+  "THE",
   "MITO",
   "FOGO",
-  "BEAMX",
   "BLUR",
-  "SOPH",
-  "HUMA",
-  "GNS",
+  "SHELL",
   "ROBO",
-  "PORTAL"
+  "PORTAL",
+  "HUMA",
+  "ACE",
+  "AT",
+  "SOPH",
+  "GNS"
  ],
  "top_factors": [
   {
    "feature": "catalyst_score",
-   "effect": -0.729
+   "effect": -0.74
   },
   {
    "feature": "vol_30d_ann",
-   "effect": -0.574
+   "effect": -0.559
   },
   {
    "feature": "pat_death_cross",
-   "effect": 0.325
-  },
-  {
-   "feature": "rsi_14",
-   "effect": 0.322
-  },
-  {
-   "feature": "pat_double_bottom_90d",
-   "effect": 0.305
+   "effect": 0.414
   },
   {
    "feature": "pat_bear_flag",
-   "effect": -0.304
+   "effect": -0.328
+  },
+  {
+   "feature": "rsi_14",
+   "effect": 0.321
+  },
+  {
+   "feature": "pat_double_bottom_90d",
+   "effect": 0.302
   },
   {
    "feature": "p_ma50",
-   "effect": -0.26
+   "effect": -0.274
   },
   {
    "feature": "pat_resistance_test",
-   "effect": -0.245
+   "effect": -0.243
   },
   {
    "feature": "pat_squeeze_breakout",
-   "effect": -0.235
+   "effect": -0.236
   },
   {
-   "feature": "log_rank",
-   "effect": -0.223
+   "feature": "score_signal",
+   "effect": -0.228
   }
  ],
  "regime": {
-  "alt_index_30d": 43.0,
-  "btc_ret_30d": -24.9,
-  "alt_index_90d": 55.6,
-  "btc_ret_90d": -25.5,
-  "breadth_ma50": 3.8,
+  "alt_index_30d": 48.0,
+  "btc_ret_30d": -22.8,
+  "alt_index_90d": 53.5,
+  "btc_ret_90d": -23.2,
+  "breadth_ma50": 4.6,
   "label": "Neutre"
  }
 }
