@@ -1,11 +1,11 @@
 {
- "date": "20261202",
+ "date": "20261203",
  "horizon_days": 7,
  "target": "bat la médiane du marché",
  "model_used_today": "ml_blend",
  "method_label": "mélange modèle + règle",
- "train_rows": 78529,
- "train_days": 199,
+ "train_rows": 78920,
+ "train_days": 200,
  "alt_days_measured": 36,
  "alt_mode": "abandonné le 11/11/2026 (voir 06b_ml_score.py)",
  "coingecko_ranks_missing_today": false,
@@ -128,7 +128,6 @@
   "rule": "hausse ≥ +100% sur 180 j",
   "count_today": 134,
   "leaders_removed_second_wave": [
-   "NIGHT",
    "SENT"
   ]
  },
@@ -140,107 +139,107 @@
  "walk_forward": {
   "days": 126,
   "window": [
-   "20260723",
-   "20261125"
+   "20260724",
+   "20261126"
   ],
   "model": {
-   "top20_beat": 0.586,
+   "top20_beat": 0.58,
    "top20_beat_btc": 0.446,
-   "top20_up": 0.401,
-   "basket_ret_pct": 0.22,
-   "ic": 0.082,
-   "bottom20_beat": 0.351,
+   "top20_up": 0.393,
+   "basket_ret_pct": 0.16,
+   "ic": 0.079,
+   "bottom20_beat": 0.356,
    "quintiles_beat": [
-    0.534,
-    0.505,
-    0.516,
-    0.505,
-    0.437
+    0.536,
+    0.503,
+    0.514,
+    0.504,
+    0.439
    ]
   },
   "rule": {
-   "top20_beat": 0.631,
-   "top20_beat_btc": 0.445,
-   "top20_up": 0.402,
-   "basket_ret_pct": 0.58,
+   "top20_beat": 0.628,
+   "top20_beat_btc": 0.448,
+   "top20_up": 0.401,
+   "basket_ret_pct": 0.54,
    "ic": 0.103,
-   "bottom20_beat": 0.426,
+   "bottom20_beat": 0.427,
    "quintiles_beat": [
     0.569,
-    0.517,
+    0.518,
     0.493,
-    0.476,
+    0.475,
     0.44
    ]
   },
   "blend": {
-   "top20_beat": 0.611,
-   "top20_beat_btc": 0.429,
-   "top20_up": 0.386,
-   "basket_ret_pct": 0.23,
-   "ic": 0.109,
-   "bottom20_beat": 0.371,
+   "top20_beat": 0.608,
+   "top20_beat_btc": 0.436,
+   "top20_up": 0.383,
+   "basket_ret_pct": 0.14,
+   "ic": 0.107,
+   "bottom20_beat": 0.364,
    "quintiles_beat": [
-    0.559,
-    0.522,
-    0.492,
+    0.558,
+    0.523,
+    0.493,
     0.494,
-    0.427
+    0.426
    ]
   },
   "universe": {
-   "median_ret_pct": -1.66,
-   "btc_ret_pct": -0.207,
+   "median_ret_pct": -1.65,
+   "btc_ret_pct": -0.251,
    "up_share": 0.397,
-   "alts_beat_btc": 0.422
+   "alts_beat_btc": 0.426
   }
  },
  "avoid_today": [
+  "INIT",
+  "SAHARA",
+  "MEME",
   "MMT",
-  "CFG",
-  "ZIL",
-  "ENSO",
-  "BIGTIME",
-  "MANTRA",
-  "HAEDAL",
-  "PARTI",
-  "THE",
-  "MITO",
-  "FOGO",
-  "BLUR",
-  "SHELL",
-  "ROBO",
   "PORTAL",
-  "HUMA",
-  "ACE",
+  "VANA",
+  "RARE",
+  "ZIL",
+  "SHELL",
+  "EUL",
+  "BLUR",
   "AT",
+  "ROBO",
+  "MITO",
+  "BREV",
+  "BIGTIME",
+  "FOGO",
   "SOPH",
-  "GNS"
+  "HUMA",
+  "PARTI"
  ],
  "top_factors": [
   {
    "feature": "catalyst_score",
-   "effect": -0.74
+   "effect": -0.741
   },
   {
    "feature": "vol_30d_ann",
-   "effect": -0.559
+   "effect": -0.551
   },
   {
    "feature": "pat_death_cross",
-   "effect": 0.414
+   "effect": 0.444
   },
   {
    "feature": "pat_bear_flag",
-   "effect": -0.328
+   "effect": -0.327
   },
   {
    "feature": "rsi_14",
-   "effect": 0.321
+   "effect": 0.319
   },
   {
    "feature": "pat_double_bottom_90d",
-   "effect": 0.302
+   "effect": 0.297
   },
   {
    "feature": "p_ma50",
@@ -252,19 +251,19 @@
   },
   {
    "feature": "pat_squeeze_breakout",
-   "effect": -0.236
+   "effect": -0.239
   },
   {
    "feature": "score_signal",
-   "effect": -0.228
+   "effect": -0.221
   }
  ],
  "regime": {
   "alt_index_30d": 48.0,
-  "btc_ret_30d": -22.8,
-  "alt_index_90d": 53.5,
-  "btc_ret_90d": -23.2,
-  "breadth_ma50": 4.6,
+  "btc_ret_30d": -27.5,
+  "alt_index_90d": 60.6,
+  "btc_ret_90d": -31.1,
+  "breadth_ma50": 3.3,
   "label": "Neutre"
  }
 }
