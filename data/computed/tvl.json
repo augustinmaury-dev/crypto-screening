@@ -1,9 +1,25 @@
 {
+  "BNBUSDT": {
+    "tvl": 92231219527,
+    "tvl_fmt": "$92.2B",
+    "change_1d": -9.13,
+    "change_7d": -14.54,
+    "category": "CEX",
+    "chains": [
+      "Ethereum",
+      "Bitcoin",
+      "Solana",
+      "Tron",
+      "Binance"
+    ],
+    "slug": "binance-cex",
+    "name": "Binance CEX"
+  },
   "NEARUSDT": {
-    "tvl": 165812613,
-    "tvl_fmt": "$166M",
-    "change_1d": 5.54,
-    "change_7d": 4.66,
+    "tvl": 150432492,
+    "tvl_fmt": "$150M",
+    "change_1d": -9.28,
+    "change_7d": -2.61,
     "category": "Bridge",
     "chains": [
       "Near",
@@ -15,27 +31,11 @@
     "slug": "near-intents",
     "name": "NEAR Intents"
   },
-  "BNBUSDT": {
-    "tvl": 101493773503,
-    "tvl_fmt": "$101.5B",
-    "change_1d": -0.19,
-    "change_7d": -8.54,
-    "category": "CEX",
-    "chains": [
-      "Ethereum",
-      "Bitcoin",
-      "Solana",
-      "Binance",
-      "Tron"
-    ],
-    "slug": "binance-cex",
-    "name": "Binance CEX"
-  },
   "HYPEUSDT": {
-    "tvl": 5640454367,
-    "tvl_fmt": "$5.6B",
-    "change_1d": 0.3,
-    "change_7d": -1.14,
+    "tvl": 5540357792,
+    "tvl_fmt": "$5.5B",
+    "change_1d": -1.77,
+    "change_7d": -2.68,
     "category": "Bridge",
     "chains": [
       "Hyperliquid L1",
@@ -44,23 +44,11 @@
     "slug": "hyperliquid-bridge",
     "name": "Hyperliquid Bridge"
   },
-  "STRKUSDT": {
-    "tvl": 45034353,
-    "tvl_fmt": "$45M",
-    "change_1d": 3.68,
-    "change_7d": -5.54,
-    "category": "Canonical Bridge",
-    "chains": [
-      "Ethereum"
-    ],
-    "slug": "starknet-bridge",
-    "name": "Starknet Bridge"
-  },
   "UNIUSDT": {
-    "tvl": 1173328948,
-    "tvl_fmt": "$1.2B",
-    "change_1d": 0.96,
-    "change_7d": -7.02,
+    "tvl": 1015721401,
+    "tvl_fmt": "$1.0B",
+    "change_1d": -13.43,
+    "change_7d": -18.3,
     "category": "Dexs",
     "chains": [
       "Ethereum",
@@ -72,23 +60,11 @@
     "slug": "uniswap-v3",
     "name": "Uniswap V3"
   },
-  "ENAUSDT": {
-    "tvl": 4698041607,
-    "tvl_fmt": "$4.7B",
-    "change_1d": -0.93,
-    "change_7d": -4.91,
-    "category": "Basis Trading",
-    "chains": [
-      "Ethereum"
-    ],
-    "slug": "ethena-usde",
-    "name": "Ethena USDe"
-  },
   "WBTCUSDT": {
-    "tvl": 6092439567,
-    "tvl_fmt": "$6.1B",
-    "change_1d": 0.62,
-    "change_7d": -15.57,
+    "tvl": 5018338571,
+    "tvl_fmt": "$5.0B",
+    "change_1d": -17.63,
+    "change_7d": -27.87,
     "category": "Bridge",
     "chains": [
       "Bitcoin"
@@ -96,11 +72,35 @@
     "slug": "wbtc",
     "name": "WBTC"
   },
+  "ENAUSDT": {
+    "tvl": 4635076784,
+    "tvl_fmt": "$4.6B",
+    "change_1d": -1.34,
+    "change_7d": -5.93,
+    "category": "Basis Trading",
+    "chains": [
+      "Ethereum"
+    ],
+    "slug": "ethena-usde",
+    "name": "Ethena USDe"
+  },
+  "STRKUSDT": {
+    "tvl": 39380966,
+    "tvl_fmt": "$39M",
+    "change_1d": -12.55,
+    "change_7d": -14.4,
+    "category": "Canonical Bridge",
+    "chains": [
+      "Ethereum"
+    ],
+    "slug": "starknet-bridge",
+    "name": "Starknet Bridge"
+  },
   "AVAXUSDT": {
-    "tvl": 107147112,
-    "tvl_fmt": "$107M",
-    "change_1d": -1.59,
-    "change_7d": -9.46,
+    "tvl": 97557254,
+    "tvl_fmt": "$98M",
+    "change_1d": -8.95,
+    "change_7d": -15.75,
     "category": "Canonical Bridge",
     "chains": [
       "Ethereum",
@@ -109,39 +109,27 @@
     "slug": "avalanche-core-bridge",
     "name": "Avalanche Core Bridge"
   },
-  "INJUSDT": {
-    "tvl": 4353346,
-    "tvl_fmt": "$4M",
-    "change_1d": 0.24,
-    "change_7d": -1.04,
-    "category": "Bridge",
-    "chains": [
-      "Ethereum"
-    ],
-    "slug": "injective-bridge",
-    "name": "Injective Bridge"
-  },
   "AAVEUSDT": {
-    "tvl": 13867539263,
-    "tvl_fmt": "$13.9B",
-    "change_1d": 2.63,
-    "change_7d": -11.74,
+    "tvl": 12200854765,
+    "tvl_fmt": "$12.2B",
+    "change_1d": -12.07,
+    "change_7d": -19.82,
     "category": "Lending",
     "chains": [
       "Ethereum",
       "Base",
-      "Arbitrum",
       "Plasma",
+      "Arbitrum",
       "Monad"
     ],
     "slug": "aave-v3",
     "name": "Aave V3"
   },
   "PUMPUSDT": {
-    "tvl": 229757880,
-    "tvl_fmt": "$230M",
-    "change_1d": 2.29,
-    "change_7d": -8.7,
+    "tvl": 181368193,
+    "tvl_fmt": "$181M",
+    "change_1d": -21.47,
+    "change_7d": -25.39,
     "category": "Dexs",
     "chains": [
       "Solana"
@@ -150,10 +138,10 @@
     "name": "PumpSwap"
   },
   "ASTERUSDT": {
-    "tvl": 119997452,
+    "tvl": 119959540,
     "tvl_fmt": "$120M",
-    "change_1d": -0.02,
-    "change_7d": 0.18,
+    "change_1d": -0.03,
+    "change_7d": 0.26,
     "category": "Basis Trading",
     "chains": [
       "Binance"
@@ -161,11 +149,23 @@
     "slug": "aster-usdf",
     "name": "Aster USDF"
   },
+  "INJUSDT": {
+    "tvl": 4291764,
+    "tvl_fmt": "$4M",
+    "change_1d": -1.41,
+    "change_7d": -2.23,
+    "category": "Bridge",
+    "chains": [
+      "Ethereum"
+    ],
+    "slug": "injective-bridge",
+    "name": "Injective Bridge"
+  },
   "ARBUSDT": {
-    "tvl": 2543070936,
-    "tvl_fmt": "$2.5B",
-    "change_1d": 2.47,
-    "change_7d": -7.69,
+    "tvl": 2234003332,
+    "tvl_fmt": "$2.2B",
+    "change_1d": -12.15,
+    "change_7d": -16.09,
     "category": "Canonical Bridge",
     "chains": [
       "Ethereum"
@@ -174,10 +174,10 @@
     "name": "Arbitrum Bridge"
   },
   "DOTUSDT": {
-    "tvl": 1414194,
+    "tvl": 1145016,
     "tvl_fmt": "$1M",
-    "change_1d": -0.35,
-    "change_7d": -12.46,
+    "change_1d": -17.93,
+    "change_7d": -24.76,
     "category": "Liquid Staking",
     "chains": [
       "Acala"
@@ -186,800 +186,26 @@
     "name": "Acala LCDOT"
   },
   "ZROUSDT": {
-    "tvl": 6900398773,
-    "tvl_fmt": "$6.9B",
-    "change_1d": -0.23,
-    "change_7d": -1.83,
+    "tvl": 6768467782,
+    "tvl_fmt": "$6.8B",
+    "change_1d": -1.91,
+    "change_7d": -0.09,
     "category": "Bridge",
     "chains": [
       "Ethereum",
       "Arbitrum",
       "Base",
-      "ApeChain",
-      "Tron"
+      "Tron",
+      "ApeChain"
     ],
     "slug": "layerzero-v2",
     "name": "LayerZero V2"
   },
-  "MMTUSDT": {
-    "tvl": 2903319,
-    "tvl_fmt": "$3M",
-    "change_1d": 1.65,
-    "change_7d": -6.28,
-    "category": "Dexs",
-    "chains": [
-      "Sui"
-    ],
-    "slug": "momentum",
-    "name": "Momentum"
-  },
-  "POLUSDT": {
-    "tvl": 2010764934,
-    "tvl_fmt": "$2.0B",
-    "change_1d": -0.44,
-    "change_7d": -5.77,
-    "category": "Canonical Bridge",
-    "chains": [
-      "Ethereum"
-    ],
-    "slug": "polygon-bridge",
-    "name": "Polygon Bridge"
-  },
-  "ZAMAUSDT": {
-    "tvl": 89430848,
-    "tvl_fmt": "$89M",
-    "change_1d": 4.04,
-    "change_7d": -4.24,
-    "category": "Privacy",
-    "chains": [
-      "Ethereum"
-    ],
-    "slug": "zama",
-    "name": "Zama"
-  },
-  "OPUSDT": {
-    "tvl": 745758261,
-    "tvl_fmt": "$746M",
-    "change_1d": 1.81,
-    "change_7d": -2.55,
-    "category": "Canonical Bridge",
-    "chains": [
-      "Ethereum",
-      "Base",
-      "PGN"
-    ],
-    "slug": "optimism-bridge",
-    "name": "Optimism Bridge"
-  },
-  "EIGENUSDT": {
-    "tvl": 4007557499,
-    "tvl_fmt": "$4.0B",
-    "change_1d": 4.2,
-    "change_7d": -8.13,
-    "category": "Restaking",
-    "chains": [
-      "Ethereum"
-    ],
-    "slug": "eigencloud",
-    "name": "EigenCloud"
-  },
-  "JSTUSDT": {
-    "tvl": 2812409921,
-    "tvl_fmt": "$2.8B",
-    "change_1d": 0.58,
-    "change_7d": -6.63,
-    "category": "Liquid Staking",
-    "chains": [
-      "Tron"
-    ],
-    "slug": "justlend-strx",
-    "name": "JustLend sTRX"
-  },
-  "DODOUSDT": {
-    "tvl": 13935655,
-    "tvl_fmt": "$14M",
-    "change_1d": 2.36,
-    "change_7d": -0.3,
-    "category": "Dexs",
-    "chains": [
-      "Binance",
-      "Ethereum",
-      "Avalanche",
-      "Arbitrum",
-      "Polygon"
-    ],
-    "slug": "dodo-amm",
-    "name": "DODO AMM"
-  },
-  "AEROUSDT": {
-    "tvl": 103145032,
-    "tvl_fmt": "$103M",
-    "change_1d": -2.1,
-    "change_7d": -20.57,
-    "category": "Dexs",
-    "chains": [
-      "Base",
-      "Ethereum",
-      "Robinhood Chain",
-      "Arbitrum",
-      "Optimism"
-    ],
-    "slug": "aero-slipstream",
-    "name": "Aero Slipstream"
-  },
-  "ETHFIUSDT": {
-    "tvl": 3044039091,
-    "tvl_fmt": "$3.0B",
-    "change_1d": 2.84,
-    "change_7d": -8.34,
-    "category": "Liquid Staking",
-    "chains": [
-      "Ethereum",
-      "Base",
-      "Arbitrum",
-      "Optimism",
-      "Scroll"
-    ],
-    "slug": "ether.fi-stake",
-    "name": "ether.fi Stake"
-  },
-  "CAKEUSDT": {
-    "tvl": 1117507417,
-    "tvl_fmt": "$1.1B",
-    "change_1d": 0.44,
-    "change_7d": -8.45,
-    "category": "Dexs",
-    "chains": [
-      "Binance",
-      "Arbitrum",
-      "Ethereum",
-      "Aptos",
-      "Base"
-    ],
-    "slug": "pancakeswap-amm",
-    "name": "PancakeSwap AMM"
-  },
-  "RAYUSDT": {
-    "tvl": 726648124,
-    "tvl_fmt": "$727M",
-    "change_1d": 0.41,
-    "change_7d": -10.42,
-    "category": "Dexs",
-    "chains": [
-      "Solana"
-    ],
-    "slug": "raydium-amm",
-    "name": "Raydium AMM"
-  },
-  "PENDLEUSDT": {
-    "tvl": 740003653,
-    "tvl_fmt": "$740M",
-    "change_1d": -1.36,
-    "change_7d": -6.3,
-    "category": "Yield",
-    "chains": [
-      "Ethereum",
-      "Monad",
-      "Arbitrum",
-      "X Layer",
-      "Hyperliquid L1"
-    ],
-    "slug": "pendle-v2",
-    "name": "Pendle V2"
-  },
-  "CRVUSDT": {
-    "tvl": 936741962,
-    "tvl_fmt": "$937M",
-    "change_1d": -2.09,
-    "change_7d": -6.38,
-    "category": "Dexs",
-    "chains": [
-      "Ethereum",
-      "Etherlink",
-      "Fraxtal",
-      "Monad",
-      "Polygon"
-    ],
-    "slug": "curve-dex",
-    "name": "Curve DEX"
-  },
-  "MORPHOUSDT": {
-    "tvl": 8720922713,
-    "tvl_fmt": "$8.7B",
-    "change_1d": 2.34,
-    "change_7d": -7.46,
-    "category": "Lending",
-    "chains": [
-      "Ethereum",
-      "Base",
-      "Robinhood Chain",
-      "Arc",
-      "Stable"
-    ],
-    "slug": "morpho-blue",
-    "name": "Morpho Blue"
-  },
-  "EULUSDT": {
-    "tvl": 193259663,
-    "tvl_fmt": "$193M",
-    "change_1d": -3.13,
-    "change_7d": -0.41,
-    "category": "Lending",
-    "chains": [
-      "Monad",
-      "Ethereum",
-      "Base",
-      "Avalanche",
-      "Plasma"
-    ],
-    "slug": "euler-v2",
-    "name": "Euler V2"
-  },
-  "CHIPUSDT": {
-    "tvl": 125815894,
-    "tvl_fmt": "$126M",
-    "change_1d": 0.53,
-    "change_7d": -21.17,
-    "category": "RWA",
-    "chains": [
-      "Arbitrum"
-    ],
-    "slug": "usd-ai",
-    "name": "USD AI"
-  },
-  "FFUSDT": {
-    "tvl": 1548105956,
-    "tvl_fmt": "$1.5B",
-    "change_1d": 0.03,
-    "change_7d": -0.0,
-    "category": "Basis Trading",
-    "chains": [
-      "Ethereum"
-    ],
-    "slug": "falcon-finance",
-    "name": "Falcon Finance"
-  },
-  "LDOUSDT": {
-    "tvl": 15391818186,
-    "tvl_fmt": "$15.4B",
-    "change_1d": 4.36,
-    "change_7d": -7.88,
-    "category": "Liquid Staking",
-    "chains": [
-      "Ethereum",
-      "Solana",
-      "Terra",
-      "Moonriver",
-      "Moonbeam"
-    ],
-    "slug": "lido",
-    "name": "Lido"
-  },
-  "REUSDT": {
-    "tvl": 434014519,
-    "tvl_fmt": "$434M",
-    "change_1d": -0.57,
-    "change_7d": -2.06,
-    "category": "RWA",
-    "chains": [
-      "Ethereum",
-      "Base",
-      "Arbitrum",
-      "Avalanche"
-    ],
-    "slug": "re",
-    "name": "Re"
-  },
-  "JTOUSDT": {
-    "tvl": 666010455,
-    "tvl_fmt": "$666M",
-    "change_1d": 4.75,
-    "change_7d": -9.51,
-    "category": "Liquid Staking",
-    "chains": [
-      "Solana"
-    ],
-    "slug": "jito-liquid-staking",
-    "name": "Jito Liquid Staking"
-  },
-  "STXUSDT": {
-    "tvl": 121854569,
-    "tvl_fmt": "$122M",
-    "change_1d": 1.63,
-    "change_7d": null,
-    "category": "Chain",
-    "chains": [
-      "Stacks"
-    ],
-    "slug": "stacks-staking",
-    "name": "Stacks Staking"
-  },
-  "BONKUSDT": {
-    "tvl": 4897143,
-    "tvl_fmt": "$5M",
-    "change_1d": 3.91,
-    "change_7d": -9.15,
-    "category": "Liquid Staking",
-    "chains": [
-      "Solana"
-    ],
-    "slug": "bonk-staked-sol",
-    "name": "Bonk Staked SOL"
-  },
-  "SKYUSDT": {
-    "tvl": 3647156908,
-    "tvl_fmt": "$3.6B",
-    "change_1d": 1.77,
-    "change_7d": 23.69,
-    "category": "CDP",
-    "chains": [
-      "Ethereum"
-    ],
-    "slug": "sky-lending",
-    "name": "Sky Lending"
-  },
-  "HUMAUSDT": {
-    "tvl": 385224741,
-    "tvl_fmt": "$385M",
-    "change_1d": -4.63,
-    "change_7d": 6.28,
-    "category": "RWA",
-    "chains": [
-      "Solana",
-      "Ethereum",
-      "Stellar",
-      "Monad"
-    ],
-    "slug": "huma",
-    "name": "Huma"
-  },
-  "NEXOUSDT": {
-    "tvl": 11287955,
-    "tvl_fmt": "$11M",
-    "change_1d": -2.89,
-    "change_7d": 39.2,
-    "category": "CEX",
-    "chains": [
-      "Ethereum",
-      "Binance",
-      "Polygon",
-      "Avalanche",
-      "Arbitrum"
-    ],
-    "slug": "nexo",
-    "name": "Nexo"
-  },
-  "SPKUSDT": {
-    "tvl": 2950850829,
-    "tvl_fmt": "$3.0B",
-    "change_1d": 3.47,
-    "change_7d": -6.71,
-    "category": "Lending",
-    "chains": [
-      "Ethereum",
-      "xDai"
-    ],
-    "slug": "sparklend",
-    "name": "SparkLend"
-  },
-  "SSVUSDT": {
-    "tvl": 8178467169,
-    "tvl_fmt": "$8.2B",
-    "change_1d": 1.64,
-    "change_7d": -11.13,
-    "category": "Staking Pool",
-    "chains": [
-      "Ethereum"
-    ],
-    "slug": "ssv-network",
-    "name": "SSV Network"
-  },
-  "RUNEUSDT": {
-    "tvl": 49548759,
-    "tvl_fmt": "$50M",
-    "change_1d": -2.56,
-    "change_7d": -13.46,
-    "category": "Dexs",
-    "chains": [
-      "Thorchain",
-      "Bitcoin",
-      "Ethereum",
-      "Binance",
-      "Bitcoincash"
-    ],
-    "slug": "thorchain-dex",
-    "name": "THORChain DEX"
-  },
-  "WALUSDT": {
-    "tvl": 3191719,
-    "tvl_fmt": "$3M",
-    "change_1d": 0.12,
-    "change_7d": -4.29,
-    "category": "Dexs",
-    "chains": [
-      "EOS"
-    ],
-    "slug": "whaleex",
-    "name": "WhaleEx"
-  },
-  "WUSDT": {
-    "tvl": 959024119,
-    "tvl_fmt": "$959M",
-    "change_1d": -14.56,
-    "change_7d": -17.26,
-    "category": "Bridge",
-    "chains": [
-      "Ethereum",
-      "Solana",
-      "Binance",
-      "Polygon",
-      "Near"
-    ],
-    "slug": "portal",
-    "name": "Portal"
-  },
-  "CETUSUSDT": {
-    "tvl": 16546019,
-    "tvl_fmt": "$17M",
-    "change_1d": 2.32,
-    "change_7d": -7.87,
-    "category": "Dexs",
-    "chains": [
-      "Sui",
-      "Aptos"
-    ],
-    "slug": "cetus-clmm",
-    "name": "Cetus CLMM"
-  },
-  "FLOKIUSDT": {
-    "tvl": 8296411,
-    "tvl_fmt": "$8M",
-    "change_1d": 2.08,
-    "change_7d": -8.62,
-    "category": "Token Locker",
-    "chains": [
-      "Binance",
-      "Ethereum",
-      "Base",
-      "Cronos",
-      "Optimism"
-    ],
-    "slug": "flokifi-locker",
-    "name": "FlokiFi Locker"
-  },
-  "HAEDALUSDT": {
-    "tvl": 22815093,
-    "tvl_fmt": "$23M",
-    "change_1d": 4.92,
-    "change_7d": -7.03,
-    "category": "Liquid Staking",
-    "chains": [
-      "Sui"
-    ],
-    "slug": "haedal-protocol",
-    "name": "Haedal Protocol"
-  },
-  "SUNUSDT": {
-    "tvl": 232188007,
-    "tvl_fmt": "$232M",
-    "change_1d": -2.46,
-    "change_7d": -4.4,
-    "category": "Dexs",
-    "chains": [
-      "Tron"
-    ],
-    "slug": "sunswap-v2",
-    "name": "SUNSwap V2"
-  },
-  "METUSDT": {
-    "tvl": 112328847,
-    "tvl_fmt": "$112M",
-    "change_1d": -0.12,
-    "change_7d": -4.35,
-    "category": "Dexs",
-    "chains": [
-      "Solana"
-    ],
-    "slug": "meteora-dlmm",
-    "name": "Meteora DLMM"
-  },
-  "BIOUSDT": {
-    "tvl": 1912959,
-    "tvl_fmt": "$2M",
-    "change_1d": -1.72,
-    "change_7d": -11.72,
-    "category": "Launchpad",
-    "chains": [
-      "Ethereum",
-      "Base"
-    ],
-    "slug": "bio-protocol",
-    "name": "Bio Protocol"
-  },
-  "OPNUSDT": {
-    "tvl": 2683312,
-    "tvl_fmt": "$3M",
-    "change_1d": 0.39,
-    "change_7d": 0.13,
-    "category": "Prediction Market",
-    "chains": [
-      "Binance"
-    ],
-    "slug": "opinion",
-    "name": "OPINION"
-  },
-  "REZUSDT": {
-    "tvl": 69919199,
-    "tvl_fmt": "$70M",
-    "change_1d": 2.89,
-    "change_7d": -9.35,
-    "category": "Liquid Restaking",
-    "chains": [
-      "Ethereum",
-      "Linea",
-      "Arbitrum",
-      "Solana",
-      "Zircuit"
-    ],
-    "slug": "renzo",
-    "name": "Renzo"
-  },
-  "RSRUSDT": {
-    "tvl": 39437409,
-    "tvl_fmt": "$39M",
-    "change_1d": 1.12,
-    "change_7d": -1.73,
-    "category": "Indexes",
-    "chains": [
-      "Ethereum",
-      "Base",
-      "Binance",
-      "Arbitrum"
-    ],
-    "slug": "reserve-protocol",
-    "name": "Reserve Protocol"
-  },
-  "BLURUSDT": {
-    "tvl": 7697262,
-    "tvl_fmt": "$8M",
-    "change_1d": 4.73,
-    "change_7d": -8.58,
-    "category": "NFT Marketplace",
-    "chains": [
-      "Ethereum",
-      "Blast"
-    ],
-    "slug": "blur-bids",
-    "name": "Blur Bids"
-  },
-  "BARDUSDT": {
-    "tvl": 296831455,
-    "tvl_fmt": "$297M",
-    "change_1d": -10.37,
-    "change_7d": -21.69,
-    "category": "Restaked BTC",
-    "chains": [
-      "Bitcoin",
-      "Ethereum"
-    ],
-    "slug": "lombard-lbtc",
-    "name": "Lombard LBTC"
-  },
-  "API3USDT": {
-    "tvl": 8692965,
-    "tvl_fmt": "$9M",
-    "change_1d": 1.5,
-    "change_7d": -6.33,
-    "category": "Risk Curators",
-    "chains": [
-      "Ethereum",
-      "Base"
-    ],
-    "slug": "api3",
-    "name": "Api3"
-  },
-  "DYDXUSDT": {
-    "tvl": 57831583,
-    "tvl_fmt": "$58M",
-    "change_1d": -3.03,
-    "change_7d": -6.39,
-    "category": "Derivatives",
-    "chains": [
-      "dYdX"
-    ],
-    "slug": "dydx-v4",
-    "name": "dYdX V4"
-  },
-  "LISTAUSDT": {
-    "tvl": 688492624,
-    "tvl_fmt": "$688M",
-    "change_1d": -2.65,
-    "change_7d": -13.01,
-    "category": "Lending",
-    "chains": [
-      "Binance",
-      "Ethereum",
-      "Robinhood Chain"
-    ],
-    "slug": "lista-lending",
-    "name": "Lista Lending"
-  },
-  "AXLUSDT": {
-    "tvl": 114978699,
-    "tvl_fmt": "$115M",
-    "change_1d": 0.82,
-    "change_7d": -5.36,
-    "category": "Bridge",
-    "chains": [
-      "Ethereum",
-      "Binance",
-      "Base",
-      "Ripple",
-      "Optimism"
-    ],
-    "slug": "axelar",
-    "name": "Axelar"
-  },
-  "SUSHIUSDT": {
-    "tvl": 27411604,
-    "tvl_fmt": "$27M",
-    "change_1d": -0.57,
-    "change_7d": -6.76,
-    "category": "Dexs",
-    "chains": [
-      "Ethereum",
-      "Polygon",
-      "Arbitrum",
-      "Base",
-      "Boba"
-    ],
-    "slug": "sushiswap",
-    "name": "SushiSwap"
-  },
-  "1INCHUSDT": {
-    "tvl": 2081924,
-    "tvl_fmt": "$2M",
-    "change_1d": 2.63,
-    "change_7d": -9.72,
-    "category": "DEX Aggregator",
-    "chains": [
-      "Ethereum",
-      "Binance"
-    ],
-    "slug": "1inch-swap",
-    "name": "1inch Swap"
-  },
-  "ORCAUSDT": {
-    "tvl": 220962728,
-    "tvl_fmt": "$221M",
-    "change_1d": 1.68,
-    "change_7d": -6.24,
-    "category": "Dexs",
-    "chains": [
-      "Solana",
-      "Eclipse"
-    ],
-    "slug": "orca-dex",
-    "name": "Orca DEX"
-  },
-  "CVXUSDT": {
-    "tvl": 355191770,
-    "tvl_fmt": "$355M",
-    "change_1d": -0.61,
-    "change_7d": -8.67,
-    "category": "Yield",
-    "chains": [
-      "Ethereum",
-      "Fraxtal",
-      "Arbitrum",
-      "Polygon"
-    ],
-    "slug": "convex-finance",
-    "name": "Convex Finance"
-  },
-  "YBUSDT": {
-    "tvl": 63463060,
-    "tvl_fmt": "$63M",
-    "change_1d": 6.28,
-    "change_7d": -19.88,
-    "category": "Leveraged Farming",
-    "chains": [
-      "Ethereum"
-    ],
-    "slug": "yield-basis",
-    "name": "Yield Basis"
-  },
-  "BANKUSDT": {
-    "tvl": 309145876,
-    "tvl_fmt": "$309M",
-    "change_1d": 0.39,
-    "change_7d": -15.69,
-    "category": "Bridge",
-    "chains": [
-      "Bitcoin"
-    ],
-    "slug": "lorenzo-enzobtc",
-    "name": "Lorenzo enzoBTC"
-  },
-  "STOUSDT": {
-    "tvl": 11883249,
-    "tvl_fmt": "$12M",
-    "change_1d": 4.12,
-    "change_7d": -7.8,
-    "category": "Liquid Staking",
-    "chains": [
-      "Ethereum"
-    ],
-    "slug": "stakestone-stone",
-    "name": "StakeStone STONE"
-  },
-  "KERNELUSDT": {
-    "tvl": 527406063,
-    "tvl_fmt": "$527M",
-    "change_1d": 4.96,
-    "change_7d": -7.76,
-    "category": "Liquid Restaking",
-    "chains": [
-      "Ethereum"
-    ],
-    "slug": "kelp",
-    "name": "Kelp"
-  },
-  "HEMIUSDT": {
-    "tvl": 1436811,
-    "tvl_fmt": "$1M",
-    "change_1d": 0.49,
-    "change_7d": -14.53,
-    "category": "Bridge",
-    "chains": [
-      "Bitcoin"
-    ],
-    "slug": "hemibtc",
-    "name": "hemiBTC"
-  },
-  "METISUSDT": {
-    "tvl": 6105237,
-    "tvl_fmt": "$6M",
-    "change_1d": 0.33,
-    "change_7d": -1.34,
-    "category": "Canonical Bridge",
-    "chains": [
-      "Ethereum"
-    ],
-    "slug": "metis-bridge",
-    "name": "Metis Bridge"
-  },
-  "USUALUSDT": {
-    "tvl": 45178562,
-    "tvl_fmt": "$45M",
-    "change_1d": 0.04,
-    "change_7d": -0.09,
-    "category": "RWA",
-    "chains": [
-      "Ethereum"
-    ],
-    "slug": "usual-usd0",
-    "name": "Usual USD0"
-  },
-  "TREEUSDT": {
-    "tvl": 42042496,
-    "tvl_fmt": "$42M",
-    "change_1d": 1.33,
-    "change_7d": -8.29,
-    "category": "DOR",
-    "chains": [
-      "Ethereum",
-      "Avalanche",
-      "Mantle"
-    ],
-    "slug": "treehouse-protocol",
-    "name": "Treehouse Protocol"
-  },
   "COMPUSDT": {
-    "tvl": 979890588,
-    "tvl_fmt": "$980M",
-    "change_1d": 6.22,
-    "change_7d": -8.35,
+    "tvl": 869508603,
+    "tvl_fmt": "$870M",
+    "change_1d": -11.26,
+    "change_7d": -16.11,
     "category": "Lending",
     "chains": [
       "Ethereum",
@@ -991,10 +217,748 @@
     "slug": "compound-v3",
     "name": "Compound V3"
   },
-  "RESOLVUSDT": {
-    "tvl": 6084548,
+  "AEROUSDT": {
+    "tvl": 94792912,
+    "tvl_fmt": "$95M",
+    "change_1d": -8.1,
+    "change_7d": -20.8,
+    "category": "Dexs",
+    "chains": [
+      "Base",
+      "Ethereum",
+      "Robinhood Chain",
+      "Arbitrum",
+      "Elysium Kinetiq"
+    ],
+    "slug": "aero-slipstream",
+    "name": "Aero Slipstream"
+  },
+  "JSTUSDT": {
+    "tvl": 2534128072,
+    "tvl_fmt": "$2.5B",
+    "change_1d": -9.89,
+    "change_7d": -14.6,
+    "category": "Liquid Staking",
+    "chains": [
+      "Tron"
+    ],
+    "slug": "justlend-strx",
+    "name": "JustLend sTRX"
+  },
+  "PENDLEUSDT": {
+    "tvl": 711716399,
+    "tvl_fmt": "$712M",
+    "change_1d": -3.82,
+    "change_7d": -8.49,
+    "category": "Yield",
+    "chains": [
+      "Ethereum",
+      "Monad",
+      "Arbitrum",
+      "X Layer",
+      "Binance"
+    ],
+    "slug": "pendle-v2",
+    "name": "Pendle V2"
+  },
+  "CAKEUSDT": {
+    "tvl": 986487535,
+    "tvl_fmt": "$986M",
+    "change_1d": -11.72,
+    "change_7d": -17.62,
+    "category": "Dexs",
+    "chains": [
+      "Binance",
+      "Arbitrum",
+      "Ethereum",
+      "Aptos",
+      "Base"
+    ],
+    "slug": "pancakeswap-amm",
+    "name": "PancakeSwap AMM"
+  },
+  "POLUSDT": {
+    "tvl": 1914065710,
+    "tvl_fmt": "$1.9B",
+    "change_1d": -4.81,
+    "change_7d": -8.0,
+    "category": "Canonical Bridge",
+    "chains": [
+      "Ethereum"
+    ],
+    "slug": "polygon-bridge",
+    "name": "Polygon Bridge"
+  },
+  "OPUSDT": {
+    "tvl": 664319404,
+    "tvl_fmt": "$664M",
+    "change_1d": -10.92,
+    "change_7d": -11.62,
+    "category": "Canonical Bridge",
+    "chains": [
+      "Ethereum",
+      "Base",
+      "PGN"
+    ],
+    "slug": "optimism-bridge",
+    "name": "Optimism Bridge"
+  },
+  "MMTUSDT": {
+    "tvl": 2637719,
+    "tvl_fmt": "$3M",
+    "change_1d": -8.9,
+    "change_7d": -12.05,
+    "category": "Dexs",
+    "chains": [
+      "Sui"
+    ],
+    "slug": "momentum",
+    "name": "Momentum"
+  },
+  "EULUSDT": {
+    "tvl": 179289886,
+    "tvl_fmt": "$179M",
+    "change_1d": -7.23,
+    "change_7d": -19.45,
+    "category": "Lending",
+    "chains": [
+      "Monad",
+      "Ethereum",
+      "Base",
+      "Avalanche",
+      "Plasma"
+    ],
+    "slug": "euler-v2",
+    "name": "Euler V2"
+  },
+  "ETHFIUSDT": {
+    "tvl": 2515922697,
+    "tvl_fmt": "$2.5B",
+    "change_1d": -17.35,
+    "change_7d": -20.92,
+    "category": "Liquid Staking",
+    "chains": [
+      "Ethereum",
+      "Base",
+      "Arbitrum",
+      "Optimism",
+      "Berachain"
+    ],
+    "slug": "ether.fi-stake",
+    "name": "ether.fi Stake"
+  },
+  "SKYUSDT": {
+    "tvl": 3443871470,
+    "tvl_fmt": "$3.4B",
+    "change_1d": -5.57,
+    "change_7d": 12.59,
+    "category": "CDP",
+    "chains": [
+      "Ethereum"
+    ],
+    "slug": "sky-lending",
+    "name": "Sky Lending"
+  },
+  "MORPHOUSDT": {
+    "tvl": 7677282654,
+    "tvl_fmt": "$7.7B",
+    "change_1d": -11.75,
+    "change_7d": -17.5,
+    "category": "Lending",
+    "chains": [
+      "Ethereum",
+      "Base",
+      "Robinhood Chain",
+      "Arc",
+      "Stable"
+    ],
+    "slug": "morpho-blue",
+    "name": "Morpho Blue"
+  },
+  "ZAMAUSDT": {
+    "tvl": 80521242,
+    "tvl_fmt": "$81M",
+    "change_1d": -9.96,
+    "change_7d": -14.06,
+    "category": "Privacy",
+    "chains": [
+      "Ethereum"
+    ],
+    "slug": "zama",
+    "name": "Zama"
+  },
+  "RAYUSDT": {
+    "tvl": 613572104,
+    "tvl_fmt": "$614M",
+    "change_1d": -16.84,
+    "change_7d": -21.42,
+    "category": "Dexs",
+    "chains": [
+      "Solana"
+    ],
+    "slug": "raydium-amm",
+    "name": "Raydium AMM"
+  },
+  "CRVUSDT": {
+    "tvl": 861172908,
+    "tvl_fmt": "$861M",
+    "change_1d": -8.07,
+    "change_7d": -12.89,
+    "category": "Dexs",
+    "chains": [
+      "Ethereum",
+      "Etherlink",
+      "Fraxtal",
+      "Monad",
+      "Polygon"
+    ],
+    "slug": "curve-dex",
+    "name": "Curve DEX"
+  },
+  "LDOUSDT": {
+    "tvl": 12646505021,
+    "tvl_fmt": "$12.6B",
+    "change_1d": -16.17,
+    "change_7d": -20.93,
+    "category": "Liquid Staking",
+    "chains": [
+      "Ethereum",
+      "Solana",
+      "Terra",
+      "Moonriver",
+      "Moonbeam"
+    ],
+    "slug": "lido-liquid-staking",
+    "name": "Lido Liquid Staking"
+  },
+  "CHIPUSDT": {
+    "tvl": 125620310,
+    "tvl_fmt": "$126M",
+    "change_1d": -0.16,
+    "change_7d": -21.31,
+    "category": "RWA",
+    "chains": [
+      "Arbitrum"
+    ],
+    "slug": "usd-ai",
+    "name": "USD AI"
+  },
+  "BONKUSDT": {
+    "tvl": 4053028,
+    "tvl_fmt": "$4M",
+    "change_1d": -17.24,
+    "change_7d": -21.93,
+    "category": "Liquid Staking",
+    "chains": [
+      "Solana"
+    ],
+    "slug": "bonk-staked-sol",
+    "name": "Bonk Staked SOL"
+  },
+  "EIGENUSDT": {
+    "tvl": 3251296636,
+    "tvl_fmt": "$3.3B",
+    "change_1d": -18.87,
+    "change_7d": -22.08,
+    "category": "Restaking",
+    "chains": [
+      "Ethereum"
+    ],
+    "slug": "eigencloud",
+    "name": "EigenCloud"
+  },
+  "STXUSDT": {
+    "tvl": 94364713,
+    "tvl_fmt": "$94M",
+    "change_1d": -22.56,
+    "change_7d": -31.35,
+    "category": "Chain",
+    "chains": [
+      "Stacks"
+    ],
+    "slug": "stacks-staking",
+    "name": "Stacks Staking"
+  },
+  "FLOKIUSDT": {
+    "tvl": 6668277,
+    "tvl_fmt": "$7M",
+    "change_1d": -19.62,
+    "change_7d": -23.64,
+    "category": "Token Locker",
+    "chains": [
+      "Binance",
+      "Ethereum",
+      "Base",
+      "Cronos",
+      "Optimism"
+    ],
+    "slug": "flokifi-locker",
+    "name": "FlokiFi Locker"
+  },
+  "WUSDT": {
+    "tvl": 790647382,
+    "tvl_fmt": "$791M",
+    "change_1d": -17.56,
+    "change_7d": -29.37,
+    "category": "Bridge",
+    "chains": [
+      "Ethereum",
+      "Solana",
+      "Binance",
+      "Polygon",
+      "Near"
+    ],
+    "slug": "portal",
+    "name": "Portal"
+  },
+  "JTOUSDT": {
+    "tvl": 554471858,
+    "tvl_fmt": "$554M",
+    "change_1d": -14.47,
+    "change_7d": -22.12,
+    "category": "Liquid Staking",
+    "chains": [
+      "Solana"
+    ],
+    "slug": "jito-liquid-staking",
+    "name": "Jito Liquid Staking"
+  },
+  "FFUSDT": {
+    "tvl": 1299633290,
+    "tvl_fmt": "$1.3B",
+    "change_1d": -16.05,
+    "change_7d": -16.07,
+    "category": "Basis Trading",
+    "chains": [
+      "Ethereum"
+    ],
+    "slug": "falcon-finance",
+    "name": "Falcon Finance"
+  },
+  "NEXOUSDT": {
+    "tvl": 9498584,
+    "tvl_fmt": "$9M",
+    "change_1d": -15.85,
+    "change_7d": 9.14,
+    "category": "CEX",
+    "chains": [
+      "Ethereum",
+      "Binance",
+      "Polygon",
+      "Avalanche",
+      "Arbitrum"
+    ],
+    "slug": "nexo",
+    "name": "Nexo"
+  },
+  "DODOUSDT": {
+    "tvl": 13634419,
+    "tvl_fmt": "$14M",
+    "change_1d": -2.16,
+    "change_7d": -0.74,
+    "category": "Dexs",
+    "chains": [
+      "Binance",
+      "Ethereum",
+      "Avalanche",
+      "Arbitrum",
+      "Polygon"
+    ],
+    "slug": "dodo-amm",
+    "name": "DODO AMM"
+  },
+  "REUSDT": {
+    "tvl": 425871512,
+    "tvl_fmt": "$426M",
+    "change_1d": -1.87,
+    "change_7d": -3.85,
+    "category": "RWA",
+    "chains": [
+      "Ethereum",
+      "Base",
+      "Arbitrum",
+      "Avalanche"
+    ],
+    "slug": "re",
+    "name": "Re"
+  },
+  "RUNEUSDT": {
+    "tvl": 41518080,
+    "tvl_fmt": "$42M",
+    "change_1d": -16.21,
+    "change_7d": -24.42,
+    "category": "Dexs",
+    "chains": [
+      "Thorchain",
+      "Bitcoin",
+      "Ethereum",
+      "Binance",
+      "Bitcoincash"
+    ],
+    "slug": "thorchain-dex",
+    "name": "THORChain DEX"
+  },
+  "USUALUSDT": {
+    "tvl": 45451363,
+    "tvl_fmt": "$45M",
+    "change_1d": 0.6,
+    "change_7d": -42.4,
+    "category": "RWA",
+    "chains": [
+      "Ethereum"
+    ],
+    "slug": "usual-usd0",
+    "name": "Usual USD0"
+  },
+  "SUNUSDT": {
+    "tvl": 231817752,
+    "tvl_fmt": "$232M",
+    "change_1d": -0.16,
+    "change_7d": -4.84,
+    "category": "Dexs",
+    "chains": [
+      "Tron"
+    ],
+    "slug": "sunswap-v2",
+    "name": "SUNSwap V2"
+  },
+  "REZUSDT": {
+    "tvl": 57641191,
+    "tvl_fmt": "$58M",
+    "change_1d": -17.56,
+    "change_7d": -21.55,
+    "category": "Liquid Restaking",
+    "chains": [
+      "Ethereum",
+      "Linea",
+      "Arbitrum",
+      "Solana",
+      "Zircuit"
+    ],
+    "slug": "renzo",
+    "name": "Renzo"
+  },
+  "HUMAUSDT": {
+    "tvl": 362909227,
+    "tvl_fmt": "$363M",
+    "change_1d": -3.28,
+    "change_7d": 4.82,
+    "category": "RWA",
+    "chains": [
+      "Solana",
+      "Ethereum",
+      "Stellar",
+      "Monad"
+    ],
+    "slug": "huma",
+    "name": "Huma"
+  },
+  "METUSDT": {
+    "tvl": 101915580,
+    "tvl_fmt": "$102M",
+    "change_1d": -9.27,
+    "change_7d": -10.49,
+    "category": "Dexs",
+    "chains": [
+      "Solana"
+    ],
+    "slug": "meteora-dlmm",
+    "name": "Meteora DLMM"
+  },
+  "SPKUSDT": {
+    "tvl": 2433666639,
+    "tvl_fmt": "$2.4B",
+    "change_1d": -17.53,
+    "change_7d": -19.76,
+    "category": "Lending",
+    "chains": [
+      "Ethereum",
+      "xDai"
+    ],
+    "slug": "sparklend",
+    "name": "SparkLend"
+  },
+  "DYDXUSDT": {
+    "tvl": 55257940,
+    "tvl_fmt": "$55M",
+    "change_1d": -4.45,
+    "change_7d": -9.01,
+    "category": "Derivatives",
+    "chains": [
+      "dYdX"
+    ],
+    "slug": "dydx-v4",
+    "name": "dYdX V4"
+  },
+  "OPNUSDT": {
+    "tvl": 2676197,
+    "tvl_fmt": "$3M",
+    "change_1d": -0.27,
+    "change_7d": -0.07,
+    "category": "Prediction Market",
+    "chains": [
+      "Binance"
+    ],
+    "slug": "opinion",
+    "name": "OPINION"
+  },
+  "SYNUSDT": {
+    "tvl": 6274080,
     "tvl_fmt": "$6M",
-    "change_1d": -1.1,
+    "change_1d": -5.92,
+    "change_7d": -5.07,
+    "category": "Cross Chain Bridge",
+    "chains": [
+      "Ethereum",
+      "Avalanche",
+      "Binance",
+      "Arbitrum",
+      "Polygon"
+    ],
+    "slug": "synapse-cross-chain-bridge",
+    "name": "Synapse Cross Chain Bridge"
+  },
+  "BIOUSDT": {
+    "tvl": 1480076,
+    "tvl_fmt": "$1M",
+    "change_1d": -22.63,
+    "change_7d": -27.54,
+    "category": "Launchpad",
+    "chains": [
+      "Ethereum",
+      "Base"
+    ],
+    "slug": "bio-protocol",
+    "name": "Bio Protocol"
+  },
+  "SUSHIUSDT": {
+    "tvl": 24344828,
+    "tvl_fmt": "$24M",
+    "change_1d": -11.53,
+    "change_7d": -14.57,
+    "category": "Dexs",
+    "chains": [
+      "Ethereum",
+      "Polygon",
+      "Arbitrum",
+      "Base",
+      "Boba"
+    ],
+    "slug": "sushiswap",
+    "name": "SushiSwap"
+  },
+  "STOUSDT": {
+    "tvl": 10335927,
+    "tvl_fmt": "$10M",
+    "change_1d": -13.02,
+    "change_7d": -16.17,
+    "category": "Liquid Staking",
+    "chains": [
+      "Ethereum"
+    ],
+    "slug": "stakestone-stone",
+    "name": "StakeStone STONE"
+  },
+  "RSRUSDT": {
+    "tvl": 38134660,
+    "tvl_fmt": "$38M",
+    "change_1d": -3.3,
+    "change_7d": -3.76,
+    "category": "Indexes",
+    "chains": [
+      "Ethereum",
+      "Base",
+      "Binance",
+      "Arbitrum"
+    ],
+    "slug": "reserve-protocol",
+    "name": "Reserve Protocol"
+  },
+  "BANKUSDT": {
+    "tvl": 254479111,
+    "tvl_fmt": "$254M",
+    "change_1d": -17.68,
+    "change_7d": -27.75,
+    "category": "Bridge",
+    "chains": [
+      "Bitcoin"
+    ],
+    "slug": "lorenzo-enzobtc",
+    "name": "Lorenzo enzoBTC"
+  },
+  "API3USDT": {
+    "tvl": 6477883,
+    "tvl_fmt": "$6M",
+    "change_1d": -25.37,
+    "change_7d": -31.33,
+    "category": "Risk Curators",
+    "chains": [
+      "Ethereum",
+      "Base"
+    ],
+    "slug": "api3",
+    "name": "Api3"
+  },
+  "AVNTUSDT": {
+    "tvl": 10559608,
+    "tvl_fmt": "$11M",
+    "change_1d": -12.44,
+    "change_7d": 3.11,
+    "category": "Derivatives",
+    "chains": [
+      "Base"
+    ],
+    "slug": "veranta",
+    "name": "Veranta"
+  },
+  "CVXUSDT": {
+    "tvl": 317553723,
+    "tvl_fmt": "$318M",
+    "change_1d": -10.6,
+    "change_7d": -16.31,
+    "category": "Yield",
+    "chains": [
+      "Ethereum",
+      "Fraxtal",
+      "Arbitrum",
+      "Polygon"
+    ],
+    "slug": "convex-finance",
+    "name": "Convex Finance"
+  },
+  "YBUSDT": {
+    "tvl": 43181063,
+    "tvl_fmt": "$43M",
+    "change_1d": -31.96,
+    "change_7d": -42.23,
+    "category": "Leveraged Farming",
+    "chains": [
+      "Ethereum"
+    ],
+    "slug": "yield-basis",
+    "name": "Yield Basis"
+  },
+  "KMNOUSDT": {
+    "tvl": 975581729,
+    "tvl_fmt": "$976M",
+    "change_1d": -7.64,
+    "change_7d": -13.34,
+    "category": "Lending",
+    "chains": [
+      "Solana"
+    ],
+    "slug": "kamino-lend",
+    "name": "Kamino Lend"
+  },
+  "AXLUSDT": {
+    "tvl": 108259304,
+    "tvl_fmt": "$108M",
+    "change_1d": -5.84,
+    "change_7d": -9.45,
+    "category": "Bridge",
+    "chains": [
+      "Ethereum",
+      "Binance",
+      "Base",
+      "Ripple",
+      "Optimism"
+    ],
+    "slug": "axelar",
+    "name": "Axelar"
+  },
+  "1INCHUSDT": {
+    "tvl": 1734362,
+    "tvl_fmt": "$2M",
+    "change_1d": -16.69,
+    "change_7d": -21.67,
+    "category": "DEX Aggregator",
+    "chains": [
+      "Ethereum",
+      "Binance"
+    ],
+    "slug": "1inch-swap",
+    "name": "1inch Swap"
+  },
+  "CETUSUSDT": {
+    "tvl": 14482091,
+    "tvl_fmt": "$14M",
+    "change_1d": -12.47,
+    "change_7d": -19.48,
+    "category": "Dexs",
+    "chains": [
+      "Sui",
+      "Aptos"
+    ],
+    "slug": "cetus-clmm",
+    "name": "Cetus CLMM"
+  },
+  "ORCAUSDT": {
+    "tvl": 200681088,
+    "tvl_fmt": "$201M",
+    "change_1d": -9.18,
+    "change_7d": -12.26,
+    "category": "Dexs",
+    "chains": [
+      "Solana",
+      "Eclipse"
+    ],
+    "slug": "orca-dex",
+    "name": "Orca DEX"
+  },
+  "LISTAUSDT": {
+    "tvl": 610398742,
+    "tvl_fmt": "$610M",
+    "change_1d": -11.34,
+    "change_7d": -21.93,
+    "category": "Lending",
+    "chains": [
+      "Binance",
+      "Ethereum",
+      "Robinhood Chain"
+    ],
+    "slug": "lista-lending",
+    "name": "Lista Lending"
+  },
+  "THEUSDT": {
+    "tvl": 1162067,
+    "tvl_fmt": "$1M",
+    "change_1d": -19.13,
+    "change_7d": -27.31,
+    "category": "Dexs",
+    "chains": [
+      "Binance"
+    ],
+    "slug": "thena-integral",
+    "name": "THENA INTEGRAL"
+  },
+  "HEMIUSDT": {
+    "tvl": 1183344,
+    "tvl_fmt": "$1M",
+    "change_1d": -17.64,
+    "change_7d": -26.7,
+    "category": "Bridge",
+    "chains": [
+      "Bitcoin"
+    ],
+    "slug": "hemibtc",
+    "name": "hemiBTC"
+  },
+  "HAEDALUSDT": {
+    "tvl": 19048733,
+    "tvl_fmt": "$19M",
+    "change_1d": -16.51,
+    "change_7d": -19.3,
+    "category": "Liquid Staking",
+    "chains": [
+      "Sui"
+    ],
+    "slug": "haedal-protocol",
+    "name": "Haedal Protocol"
+  },
+  "RESOLVUSDT": {
+    "tvl": 6084522,
+    "tvl_fmt": "$6M",
+    "change_1d": -0.0,
     "change_7d": -0.01,
     "category": "Basis Trading",
     "chains": [
@@ -1003,63 +967,62 @@
     "slug": "resolv-usr",
     "name": "Resolv USR"
   },
-  "ANKRUSDT": {
-    "tvl": 16115750,
-    "tvl_fmt": "$16M",
-    "change_1d": 3.45,
-    "change_7d": -9.38,
-    "category": "Liquid Staking",
+  "BLURUSDT": {
+    "tvl": 6314706,
+    "tvl_fmt": "$6M",
+    "change_1d": -17.96,
+    "change_7d": -21.6,
+    "category": "NFT Marketplace",
     "chains": [
       "Ethereum",
-      "Flow",
-      "Binance",
-      "Avalanche",
-      "Fantom"
+      "Blast"
     ],
-    "slug": "ankr",
-    "name": "Ankr"
+    "slug": "blur-bids",
+    "name": "Blur Bids"
   },
-  "MANTAUSDT": {
-    "tvl": 16910640,
-    "tvl_fmt": "$17M",
-    "change_1d": 7.51,
-    "change_7d": -5.98,
+  "WALUSDT": {
+    "tvl": 3056565,
+    "tvl_fmt": "$3M",
+    "change_1d": -4.23,
+    "change_7d": -7.47,
+    "category": "Dexs",
+    "chains": [
+      "EOS"
+    ],
+    "slug": "whaleex",
+    "name": "WhaleEx"
+  },
+  "TREEUSDT": {
+    "tvl": 34998621,
+    "tvl_fmt": "$35M",
+    "change_1d": -15.75,
+    "change_7d": -20.11,
+    "category": "DOR",
+    "chains": [
+      "Ethereum",
+      "Avalanche",
+      "Mantle"
+    ],
+    "slug": "treehouse-protocol",
+    "name": "Treehouse Protocol"
+  },
+  "METISUSDT": {
+    "tvl": 5996238,
+    "tvl_fmt": "$6M",
+    "change_1d": -1.79,
+    "change_7d": -2.47,
     "category": "Canonical Bridge",
     "chains": [
       "Ethereum"
     ],
-    "slug": "manta-pacific",
-    "name": "Manta Pacific"
-  },
-  "THEUSDT": {
-    "tvl": 1436985,
-    "tvl_fmt": "$1M",
-    "change_1d": -0.41,
-    "change_7d": -12.7,
-    "category": "Dexs",
-    "chains": [
-      "Binance"
-    ],
-    "slug": "thena-integral",
-    "name": "THENA INTEGRAL"
-  },
-  "AVNTUSDT": {
-    "tvl": 12060400,
-    "tvl_fmt": "$12M",
-    "change_1d": 1.76,
-    "change_7d": 17.56,
-    "category": "Derivatives",
-    "chains": [
-      "Base"
-    ],
-    "slug": "veranta",
-    "name": "Veranta"
+    "slug": "metis-bridge",
+    "name": "Metis Bridge"
   },
   "ZBTUSDT": {
-    "tvl": 59245789,
+    "tvl": 59261017,
     "tvl_fmt": "$59M",
-    "change_1d": 0.01,
-    "change_7d": -0.34,
+    "change_1d": 0.03,
+    "change_7d": -0.22,
     "category": "Basis Trading",
     "chains": [
       "Binance",
@@ -1071,11 +1034,87 @@
     "slug": "zerobase-cedefi",
     "name": "ZEROBASE CeDeFi"
   },
+  "BARDUSDT": {
+    "tvl": 236606401,
+    "tvl_fmt": "$237M",
+    "change_1d": -17.91,
+    "change_7d": -35.32,
+    "category": "Restaked BTC",
+    "chains": [
+      "Bitcoin",
+      "Ethereum"
+    ],
+    "slug": "lombard-lbtc",
+    "name": "Lombard LBTC"
+  },
+  "GPSUSDT": {
+    "tvl": 19296410,
+    "tvl_fmt": "$19M",
+    "change_1d": -14.15,
+    "change_7d": -20.35,
+    "category": "Token Locker",
+    "chains": [
+      "Binance",
+      "Base",
+      "Ethereum",
+      "Arbitrum"
+    ],
+    "slug": "goplus-locker-v3",
+    "name": "GoPlus Locker V3"
+  },
+  "KERNELUSDT": {
+    "tvl": 421499052,
+    "tvl_fmt": "$421M",
+    "change_1d": -20.08,
+    "change_7d": -23.03,
+    "category": "Liquid Restaking",
+    "chains": [
+      "Ethereum"
+    ],
+    "slug": "kelp",
+    "name": "Kelp"
+  },
+  "IMXUSDT": {
+    "tvl": 8817261,
+    "tvl_fmt": "$9M",
+    "change_1d": -12.73,
+    "change_7d": -15.75,
+    "category": "Chain",
+    "chains": [
+      "Ethereum"
+    ],
+    "slug": "immutable-zkevm",
+    "name": "Immutable zkEVM"
+  },
+  "SSVUSDT": {
+    "tvl": 7111396185,
+    "tvl_fmt": "$7.1B",
+    "change_1d": -11.06,
+    "change_7d": -18.82,
+    "category": "Staking Pool",
+    "chains": [
+      "Ethereum"
+    ],
+    "slug": "ssv-network",
+    "name": "SSV Network"
+  },
+  "MANTAUSDT": {
+    "tvl": 14120577,
+    "tvl_fmt": "$14M",
+    "change_1d": -16.5,
+    "change_7d": -18.68,
+    "category": "Canonical Bridge",
+    "chains": [
+      "Ethereum"
+    ],
+    "slug": "manta-pacific",
+    "name": "Manta Pacific"
+  },
   "BABYUSDT": {
-    "tvl": 235758983,
-    "tvl_fmt": "$236M",
-    "change_1d": -24.93,
-    "change_7d": -86.56,
+    "tvl": 199974360,
+    "tvl_fmt": "$200M",
+    "change_1d": -15.18,
+    "change_7d": -86.78,
     "category": "Restaking",
     "chains": [
       "Bitcoin"
@@ -1083,23 +1122,11 @@
     "slug": "babylon-protocol",
     "name": "Babylon Protocol"
   },
-  "FLOWUSDT": {
-    "tvl": 2212211,
-    "tvl_fmt": "$2M",
-    "change_1d": 0.7,
-    "change_7d": -6.73,
-    "category": "Dexs",
-    "chains": [
-      "Flow"
-    ],
-    "slug": "flowswap-v3",
-    "name": "FlowSwap V3"
-  },
   "HYPERUSDT": {
-    "tvl": 68151595,
-    "tvl_fmt": "$68M",
-    "change_1d": 0.61,
-    "change_7d": -9.21,
+    "tvl": 54877178,
+    "tvl_fmt": "$55M",
+    "change_1d": -19.48,
+    "change_7d": -23.12,
     "category": "Cross Chain Bridge",
     "chains": [
       "Binance",
@@ -1111,161 +1138,23 @@
     "slug": "hyperlane",
     "name": "Hyperlane"
   },
-  "KMNOUSDT": {
-    "tvl": 1056232888,
-    "tvl_fmt": "$1.1B",
-    "change_1d": 1.11,
-    "change_7d": -7.16,
-    "category": "Lending",
-    "chains": [
-      "Solana"
-    ],
-    "slug": "kamino-lend",
-    "name": "Kamino Lend"
-  },
-  "ASTRUSDT": {
-    "tvl": 11917443,
-    "tvl_fmt": "$12M",
-    "change_1d": -1.58,
-    "change_7d": -12.98,
-    "category": "Chain",
-    "chains": [
-      "Astar"
-    ],
-    "slug": "astar-dapps-staking",
-    "name": "Astar dApps Staking"
-  },
-  "CELRUSDT": {
-    "tvl": 10135531,
-    "tvl_fmt": "$10M",
-    "change_1d": 0.91,
-    "change_7d": -3.33,
-    "category": "Bridge",
-    "chains": [
-      "Ethereum",
-      "Binance",
-      "Polygon",
-      "Arbitrum",
-      "Optimism"
-    ],
-    "slug": "cbridge",
-    "name": "cBridge"
-  },
-  "SYNUSDT": {
-    "tvl": 6668789,
-    "tvl_fmt": "$7M",
-    "change_1d": 1.04,
-    "change_7d": -0.84,
-    "category": "Cross Chain Bridge",
-    "chains": [
-      "Ethereum",
-      "Avalanche",
-      "Arbitrum",
-      "Binance",
-      "Polygon"
-    ],
-    "slug": "synapse-cross-chain-bridge",
-    "name": "Synapse Cross Chain Bridge"
-  },
-  "QIUSDT": {
-    "tvl": 145044704,
-    "tvl_fmt": "$145M",
-    "change_1d": 2.86,
-    "change_7d": -9.27,
-    "category": "Liquid Staking",
-    "chains": [
-      "Avalanche"
-    ],
-    "slug": "benqi-staked-avax",
-    "name": "Benqi Staked Avax"
-  },
-  "GNSUSDT": {
-    "tvl": 5661256,
-    "tvl_fmt": "$6M",
-    "change_1d": 1.22,
-    "change_7d": -0.07,
-    "category": "Derivatives",
-    "chains": [
-      "Arbitrum",
-      "Base",
-      "Polygon",
-      "MegaETH",
-      "ApeChain"
-    ],
-    "slug": "gains-network",
-    "name": "Gains Network"
-  },
-  "IMXUSDT": {
-    "tvl": 10103357,
-    "tvl_fmt": "$10M",
-    "change_1d": 2.11,
-    "change_7d": -6.81,
-    "category": "Chain",
-    "chains": [
-      "Ethereum"
-    ],
-    "slug": "immutable-zkevm",
-    "name": "Immutable zkEVM"
-  },
-  "TUSDT": {
-    "tvl": 180406644,
-    "tvl_fmt": "$180M",
-    "change_1d": -2.6,
-    "change_7d": -22.25,
-    "category": "Decentralized BTC",
-    "chains": [
-      "Bitcoin",
-      "Ethereum"
-    ],
-    "slug": "tbtc",
-    "name": "tBTC"
-  },
-  "OSMOUSDT": {
-    "tvl": 5579632,
-    "tvl_fmt": "$6M",
-    "change_1d": -0.98,
-    "change_7d": -9.18,
+  "FLOWUSDT": {
+    "tvl": 1998928,
+    "tvl_fmt": "$2M",
+    "change_1d": -8.82,
+    "change_7d": -13.4,
     "category": "Dexs",
     "chains": [
-      "Osmosis"
+      "Flow"
     ],
-    "slug": "osmosis-dex",
-    "name": "Osmosis DEX"
-  },
-  "OGNUSDT": {
-    "tvl": 36999342,
-    "tvl_fmt": "$37M",
-    "change_1d": 3.87,
-    "change_7d": -6.77,
-    "category": "Liquid Staking",
-    "chains": [
-      "Ethereum",
-      "Base",
-      "Plume Mainnet"
-    ],
-    "slug": "origin-ether",
-    "name": "Origin Ether"
-  },
-  "GPSUSDT": {
-    "tvl": 22843042,
-    "tvl_fmt": "$23M",
-    "change_1d": 1.1,
-    "change_7d": -7.2,
-    "category": "Token Locker",
-    "chains": [
-      "Binance",
-      "Base",
-      "Ethereum",
-      "Arbitrum"
-    ],
-    "slug": "goplus-locker-v3",
-    "name": "GoPlus Locker V3"
+    "slug": "flowswap-v3",
+    "name": "FlowSwap V3"
   },
   "YFIUSDT": {
-    "tvl": 141894527,
-    "tvl_fmt": "$142M",
-    "change_1d": 0.38,
-    "change_7d": -6.95,
+    "tvl": 130006667,
+    "tvl_fmt": "$130M",
+    "change_1d": -8.38,
+    "change_7d": -13.52,
     "category": "Yield Aggregator",
     "chains": [
       "Ethereum",
@@ -1277,35 +1166,11 @@
     "slug": "yearn-finance",
     "name": "Yearn Finance"
   },
-  "RPLUSDT": {
-    "tvl": 756154152,
-    "tvl_fmt": "$756M",
-    "change_1d": 3.7,
-    "change_7d": -8.45,
-    "category": "Liquid Staking",
-    "chains": [
-      "Ethereum"
-    ],
-    "slug": "rocket-pool",
-    "name": "Rocket Pool"
-  },
-  "LAYERUSDT": {
-    "tvl": 6481042,
-    "tvl_fmt": "$6M",
-    "change_1d": 2.84,
-    "change_7d": -10.63,
-    "category": "Restaking",
-    "chains": [
-      "Solana"
-    ],
-    "slug": "solayer-restaking",
-    "name": "Solayer Restaking"
-  },
   "GMXUSDT": {
-    "tvl": 161358263,
-    "tvl_fmt": "$161M",
-    "change_1d": 0.05,
-    "change_7d": -7.27,
+    "tvl": 141002875,
+    "tvl_fmt": "$141M",
+    "change_1d": -12.62,
+    "change_7d": -17.5,
     "category": "Derivatives",
     "chains": [
       "Arbitrum",
@@ -1316,80 +1181,27 @@
     "slug": "gmx-evm",
     "name": "GMX EVM"
   },
-  "FUSDT": {
-    "tvl": 2185009,
-    "tvl_fmt": "$2M",
-    "change_1d": 4.02,
-    "change_7d": 4.12,
-    "category": "Derivatives",
+  "ANKRUSDT": {
+    "tvl": 13251519,
+    "tvl_fmt": "$13M",
+    "change_1d": -17.77,
+    "change_7d": -21.61,
+    "category": "Liquid Staking",
     "chains": [
-      "Base",
-      "Blast"
-    ],
-    "slug": "synfutures-v3",
-    "name": "SynFutures V3"
-  },
-  "SOLVUSDT": {
-    "tvl": 306169395,
-    "tvl_fmt": "$306M",
-    "change_1d": 2.74,
-    "change_7d": -14.14,
-    "category": "Bridge",
-    "chains": [
-      "Bitcoin",
-      "Binance",
       "Ethereum",
-      "Solana",
-      "Base"
-    ],
-    "slug": "solvbtc",
-    "name": "SolvBTC"
-  },
-  "XVSUSDT": {
-    "tvl": 830823776,
-    "tvl_fmt": "$831M",
-    "change_1d": 1.8,
-    "change_7d": -11.47,
-    "category": "Lending",
-    "chains": [
+      "Flow",
       "Binance",
-      "Ethereum",
-      "Arbitrum",
-      "zkSync Era",
-      "Base"
+      "Avalanche",
+      "Fantom"
     ],
-    "slug": "venus-core-pool",
-    "name": "Venus Core Pool"
-  },
-  "FRAXUSDT": {
-    "tvl": 20610236,
-    "tvl_fmt": "$21M",
-    "change_1d": 0.52,
-    "change_7d": -14.55,
-    "category": "Algo-Stables",
-    "chains": [
-      "Ethereum"
-    ],
-    "slug": "frax",
-    "name": "Frax"
-  },
-  "BNTUSDT": {
-    "tvl": 9472100,
-    "tvl_fmt": "$9M",
-    "change_1d": 1.26,
-    "change_7d": -9.77,
-    "category": "Dexs",
-    "chains": [
-      "Ethereum"
-    ],
-    "slug": "bancor-v3",
-    "name": "Bancor V3"
+    "slug": "ankr",
+    "name": "Ankr"
   },
   "SPELLUSDT": {
-    "tvl": 3276455,
+    "tvl": 2806519,
     "tvl_fmt": "$3M",
-    "change_1d": 1.8,
-    "change_7d": -8.56,
+    "change_1d": -13.01,
+    "change_7d": -19.25,
     "category": "CDP",
     "chains": [
       "Ethereum",
@@ -1401,11 +1213,119 @@
     "slug": "abracadabra-spell",
     "name": "Abracadabra Spell"
   },
+  "OGNUSDT": {
+    "tvl": 29910935,
+    "tvl_fmt": "$30M",
+    "change_1d": -19.16,
+    "change_7d": -21.75,
+    "category": "Liquid Staking",
+    "chains": [
+      "Ethereum",
+      "Base",
+      "Plume Mainnet"
+    ],
+    "slug": "origin-ether",
+    "name": "Origin Ether"
+  },
+  "FUSDT": {
+    "tvl": 2172221,
+    "tvl_fmt": "$2M",
+    "change_1d": -1.95,
+    "change_7d": 3.4,
+    "category": "Derivatives",
+    "chains": [
+      "Base",
+      "Blast"
+    ],
+    "slug": "synfutures-v3",
+    "name": "SynFutures V3"
+  },
+  "SOLVUSDT": {
+    "tvl": 249578313,
+    "tvl_fmt": "$250M",
+    "change_1d": -18.48,
+    "change_7d": -27.29,
+    "category": "Bridge",
+    "chains": [
+      "Bitcoin",
+      "Binance",
+      "Ethereum",
+      "Solana",
+      "Base"
+    ],
+    "slug": "solvbtc",
+    "name": "SolvBTC"
+  },
+  "ASTRUSDT": {
+    "tvl": 9941858,
+    "tvl_fmt": "$10M",
+    "change_1d": -16.58,
+    "change_7d": -24.05,
+    "category": "Chain",
+    "chains": [
+      "Astar"
+    ],
+    "slug": "astar-dapps-staking",
+    "name": "Astar dApps Staking"
+  },
+  "CELRUSDT": {
+    "tvl": 9539776,
+    "tvl_fmt": "$10M",
+    "change_1d": -5.88,
+    "change_7d": -7.82,
+    "category": "Bridge",
+    "chains": [
+      "Ethereum",
+      "Binance",
+      "Polygon",
+      "Arbitrum",
+      "Optimism"
+    ],
+    "slug": "cbridge",
+    "name": "cBridge"
+  },
+  "QIUSDT": {
+    "tvl": 124702185,
+    "tvl_fmt": "$125M",
+    "change_1d": -14.02,
+    "change_7d": -18.45,
+    "category": "Liquid Staking",
+    "chains": [
+      "Avalanche"
+    ],
+    "slug": "benqi-staked-avax",
+    "name": "Benqi Staked Avax"
+  },
+  "TUSDT": {
+    "tvl": 134646027,
+    "tvl_fmt": "$135M",
+    "change_1d": -23.18,
+    "change_7d": -39.74,
+    "category": "Decentralized BTC",
+    "chains": [
+      "Bitcoin",
+      "Ethereum"
+    ],
+    "slug": "tbtc",
+    "name": "tBTC"
+  },
+  "LAYERUSDT": {
+    "tvl": 5385496,
+    "tvl_fmt": "$5M",
+    "change_1d": -16.9,
+    "change_7d": -23.05,
+    "category": "Restaking",
+    "chains": [
+      "Solana"
+    ],
+    "slug": "solayer-restaking",
+    "name": "Solayer Restaking"
+  },
   "LQTYUSDT": {
-    "tvl": 110203638,
-    "tvl_fmt": "$110M",
-    "change_1d": 0.85,
-    "change_7d": -9.77,
+    "tvl": 90155865,
+    "tvl_fmt": "$90M",
+    "change_1d": -18.19,
+    "change_7d": -22.71,
     "category": "CDP",
     "chains": [
       "Ethereum"
@@ -1413,11 +1333,35 @@
     "slug": "liquity-v1",
     "name": "Liquity V1"
   },
+  "FRAXUSDT": {
+    "tvl": 20091474,
+    "tvl_fmt": "$20M",
+    "change_1d": -2.52,
+    "change_7d": -15.07,
+    "category": "Algo-Stables",
+    "chains": [
+      "Ethereum"
+    ],
+    "slug": "frax",
+    "name": "Frax"
+  },
+  "BNTUSDT": {
+    "tvl": 7870412,
+    "tvl_fmt": "$8M",
+    "change_1d": -15.92,
+    "change_7d": -21.98,
+    "category": "Dexs",
+    "chains": [
+      "Ethereum"
+    ],
+    "slug": "bancor-v3",
+    "name": "Bancor V3"
+  },
   "AEVOUSDT": {
-    "tvl": 13336149,
+    "tvl": 13264928,
     "tvl_fmt": "$13M",
-    "change_1d": -0.18,
-    "change_7d": -0.7,
+    "change_1d": -0.53,
+    "change_7d": -1.03,
     "category": "Derivatives",
     "chains": [
       "Ethereum",
@@ -1428,26 +1372,51 @@
     "slug": "aevo-perps",
     "name": "Aevo Perps"
   },
-  "JOEUSDT": {
-    "tvl": 7636596,
-    "tvl_fmt": "$8M",
-    "change_1d": 1.8,
-    "change_7d": -5.08,
+  "OSMOUSDT": {
+    "tvl": 4990248,
+    "tvl_fmt": "$5M",
+    "change_1d": -10.56,
+    "change_7d": -16.43,
     "category": "Dexs",
     "chains": [
-      "Avalanche",
-      "Arbitrum",
-      "Monad",
-      "Binance"
+      "Osmosis"
     ],
-    "slug": "joe-dex",
-    "name": "Joe DEX"
+    "slug": "osmosis-dex",
+    "name": "Osmosis DEX"
+  },
+  "XVSUSDT": {
+    "tvl": 708848274,
+    "tvl_fmt": "$709M",
+    "change_1d": -14.68,
+    "change_7d": -21.86,
+    "category": "Lending",
+    "chains": [
+      "Binance",
+      "Ethereum",
+      "Arbitrum",
+      "zkSync Era",
+      "Base"
+    ],
+    "slug": "venus-core-pool",
+    "name": "Venus Core Pool"
+  },
+  "RPLUSDT": {
+    "tvl": 623310265,
+    "tvl_fmt": "$623M",
+    "change_1d": -17.57,
+    "change_7d": -20.56,
+    "category": "Liquid Staking",
+    "chains": [
+      "Ethereum"
+    ],
+    "slug": "rocket-pool",
+    "name": "Rocket Pool"
   },
   "DOLOUSDT": {
-    "tvl": 21057212,
-    "tvl_fmt": "$21M",
-    "change_1d": 0.8,
-    "change_7d": -81.19,
+    "tvl": 19056374,
+    "tvl_fmt": "$19M",
+    "change_1d": -9.5,
+    "change_7d": -57.34,
     "category": "Lending",
     "chains": [
       "Arbitrum",
@@ -1459,11 +1428,26 @@
     "slug": "dolomite",
     "name": "Dolomite"
   },
+  "JOEUSDT": {
+    "tvl": 6929197,
+    "tvl_fmt": "$7M",
+    "change_1d": -9.26,
+    "change_7d": -11.05,
+    "category": "Dexs",
+    "chains": [
+      "Avalanche",
+      "Arbitrum",
+      "Monad",
+      "Binance"
+    ],
+    "slug": "joe-dex",
+    "name": "Joe DEX"
+  },
   "WOOUSDT": {
-    "tvl": 3366170,
+    "tvl": 3177168,
     "tvl_fmt": "$3M",
-    "change_1d": 1.0,
-    "change_7d": -3.23,
+    "change_1d": -5.61,
+    "change_7d": -7.28,
     "category": "Yield",
     "chains": [
       "Arbitrum",
@@ -1474,5 +1458,21 @@
     ],
     "slug": "woofi-earn",
     "name": "WOOFi Earn"
+  },
+  "GNSUSDT": {
+    "tvl": 5585198,
+    "tvl_fmt": "$6M",
+    "change_1d": -1.34,
+    "change_7d": -0.57,
+    "category": "Derivatives",
+    "chains": [
+      "Arbitrum",
+      "Base",
+      "Polygon",
+      "MegaETH",
+      "ApeChain"
+    ],
+    "slug": "gains-network",
+    "name": "Gains Network"
   }
 }
