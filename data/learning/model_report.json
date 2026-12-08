@@ -1,5 +1,5 @@
 {
- "date": "20261207",
+ "date": "20261208",
  "horizon_days": 7,
  "target": "bat la médiane du marché",
  "model_used_today": "ml_blend",
@@ -126,13 +126,19 @@
  },
  "already_exploded": {
   "rule": "hausse ≥ +100% sur 180 j",
-  "count_today": 134,
+  "count_today": 135,
   "leaders_removed_second_wave": []
  },
  "leaders": {
   "label": "🚀 Leader (altseason)",
   "rule": "perf 30 j ≥ percentile 90% et ≤ 5% du plus haut 90 j",
-  "tokens": []
+  "tokens": [
+   {
+    "symbol": "EDEN",
+    "ret_30d_pct": 83.6,
+    "dist_high_90d_pct": 0.0
+   }
+  ]
  },
  "walk_forward": {
   "days": 126,
@@ -193,26 +199,26 @@
   }
  },
  "avoid_today": [
-  "INIT",
-  "ACE",
   "MANTRA",
+  "ROBO",
+  "SHELL",
   "ZIL",
-  "ERA",
-  "ATM",
-  "SAPIEN",
+  "INIT",
   "RARE",
   "ACT",
-  "GNS",
-  "ROBO",
-  "BLUR",
   "AT",
-  "1000CHEEMS",
-  "THE",
-  "FOGO",
-  "HUMA",
+  "ACE",
+  "BLUR",
+  "SAGA",
+  "HEI",
+  "SAPIEN",
   "PORTAL",
+  "SOPH",
+  "FOGO",
   "BB",
-  "SOPH"
+  "1000CHEEMS",
+  "MOVR",
+  "HUMA"
  ],
  "top_factors": [
   {
@@ -257,11 +263,11 @@
   }
  ],
  "regime": {
-  "alt_index_30d": 66.0,
-  "btc_ret_30d": -37.2,
-  "alt_index_90d": 54.5,
-  "btc_ret_90d": -39.2,
-  "breadth_ma50": 2.6,
+  "alt_index_30d": 72.0,
+  "btc_ret_30d": -37.3,
+  "alt_index_90d": 55.6,
+  "btc_ret_90d": -40.0,
+  "breadth_ma50": 4.1,
   "label": "Altseason modérée"
  }
 }

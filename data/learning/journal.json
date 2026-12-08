@@ -1,24 +1,5 @@
 [
   {
-    "date": "20261107",
-    "regime": "Bitcoin domine (court terme)",
-    "alt_index_30d": 11.1,
-    "alt_index_90d": 43.9,
-    "btc_ret_30d": -8.0,
-    "score_model": "ml_gb",
-    "top_tokens": [
-      "XRP",
-      "DOGE",
-      "SOL",
-      "XLM",
-      "SHIB"
-    ],
-    "n_top": 5,
-    "best_bull_pat": "squeeze_breakout",
-    "best_bull_rate": 0.478,
-    "bear_signals_ok": 11
-  },
-  {
     "date": "20261108",
     "regime": "Bitcoin domine (court terme)",
     "alt_index_30d": 14.1,
@@ -563,6 +544,25 @@
       "POL",
       "BNB",
       "XRP"
+    ],
+    "n_top": 5,
+    "best_bull_pat": "squeeze_breakout",
+    "best_bull_rate": 0.431,
+    "bear_signals_ok": 11
+  },
+  {
+    "date": "20261208",
+    "regime": "Altseason modérée",
+    "alt_index_30d": 72.0,
+    "alt_index_90d": 55.6,
+    "btc_ret_30d": -37.3,
+    "score_model": "ml_blend",
+    "top_tokens": [
+      "JST",
+      "POL",
+      "BTC",
+      "BNB",
+      "LINK"
     ],
     "n_top": 5,
     "best_bull_pat": "squeeze_breakout",
