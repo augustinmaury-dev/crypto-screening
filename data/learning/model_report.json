@@ -1,11 +1,11 @@
 {
- "date": "20261208",
+ "date": "20261209",
  "horizon_days": 7,
  "target": "bat la médiane du marché",
  "model_used_today": "ml_blend",
  "method_label": "mélange modèle + règle",
- "train_rows": 80484,
- "train_days": 204,
+ "train_rows": 80875,
+ "train_days": 205,
  "alt_days_measured": 36,
  "alt_mode": "abandonné le 11/11/2026 (voir 06b_ml_score.py)",
  "coingecko_ranks_missing_today": false,
@@ -126,16 +126,21 @@
  },
  "already_exploded": {
   "rule": "hausse ≥ +100% sur 180 j",
-  "count_today": 135,
+  "count_today": 136,
   "leaders_removed_second_wave": []
  },
  "leaders": {
-  "label": "🚀 Leader (altseason)",
+  "label": "🎲 Leader (spéculatif)",
   "rule": "perf 30 j ≥ percentile 90% et ≤ 5% du plus haut 90 j",
   "tokens": [
    {
     "symbol": "EDEN",
-    "ret_30d_pct": 83.6,
+    "ret_30d_pct": 131.4,
+    "dist_high_90d_pct": 0.0
+   },
+   {
+    "symbol": "IOTX",
+    "ret_30d_pct": 49.9,
     "dist_high_90d_pct": 0.0
    }
   ]
@@ -143,107 +148,107 @@
  "walk_forward": {
   "days": 126,
   "window": [
-   "20260728",
-   "20261130"
+   "20260729",
+   "20261202"
   ],
   "model": {
-   "top20_beat": 0.584,
-   "top20_beat_btc": 0.463,
-   "top20_up": 0.395,
-   "basket_ret_pct": -0.05,
-   "ic": 0.081,
-   "bottom20_beat": 0.352,
+   "top20_beat": 0.58,
+   "top20_beat_btc": 0.468,
+   "top20_up": 0.391,
+   "basket_ret_pct": -0.23,
+   "ic": 0.083,
+   "bottom20_beat": 0.349,
    "quintiles_beat": [
-    0.537,
-    0.504,
-    0.521,
-    0.497,
-    0.438
+    0.539,
+    0.501,
+    0.52,
+    0.499,
+    0.436
    ]
   },
   "rule": {
-   "top20_beat": 0.618,
-   "top20_beat_btc": 0.462,
-   "top20_up": 0.394,
-   "basket_ret_pct": 0.13,
-   "ic": 0.107,
-   "bottom20_beat": 0.423,
+   "top20_beat": 0.617,
+   "top20_beat_btc": 0.463,
+   "top20_up": 0.39,
+   "basket_ret_pct": 0.01,
+   "ic": 0.108,
+   "bottom20_beat": 0.421,
    "quintiles_beat": [
     0.57,
-    0.522,
+    0.523,
     0.492,
-    0.474,
-    0.437
+    0.475,
+    0.436
    ]
   },
   "blend": {
    "top20_beat": 0.599,
-   "top20_beat_btc": 0.45,
-   "top20_up": 0.382,
-   "basket_ret_pct": -0.04,
-   "ic": 0.111,
-   "bottom20_beat": 0.368,
+   "top20_beat_btc": 0.452,
+   "top20_up": 0.381,
+   "basket_ret_pct": -0.32,
+   "ic": 0.113,
+   "bottom20_beat": 0.37,
    "quintiles_beat": [
     0.562,
-    0.524,
-    0.492,
-    0.491,
-    0.427
+    0.527,
+    0.49,
+    0.493,
+    0.423
    ]
   },
   "universe": {
-   "median_ret_pct": -1.98,
-   "btc_ret_pct": -0.845,
-   "up_share": 0.393,
-   "alts_beat_btc": 0.442
+   "median_ret_pct": -2.08,
+   "btc_ret_pct": -0.976,
+   "up_share": 0.39,
+   "alts_beat_btc": 0.444
   }
  },
  "avoid_today": [
-  "MANTRA",
-  "ROBO",
-  "SHELL",
-  "ZIL",
-  "INIT",
   "RARE",
+  "HOME",
+  "INIT",
+  "MEME",
   "ACT",
-  "AT",
-  "ACE",
   "BLUR",
-  "SAGA",
-  "HEI",
-  "SAPIEN",
-  "PORTAL",
-  "SOPH",
-  "FOGO",
-  "BB",
-  "1000CHEEMS",
+  "ZIL",
+  "GNS",
+  "SHELL",
+  "ROBO",
+  "AT",
   "MOVR",
-  "HUMA"
+  "SAGA",
+  "FOGO",
+  "SOPH",
+  "PORTAL",
+  "HEI",
+  "HUMA",
+  "KAT",
+  "1000CHEEMS"
  ],
  "top_factors": [
   {
    "feature": "catalyst_score",
-   "effect": -0.74
+   "effect": -0.746
   },
   {
    "feature": "vol_30d_ann",
-   "effect": -0.557
+   "effect": -0.559
   },
   {
    "feature": "pat_death_cross",
-   "effect": 0.48
+   "effect": 0.469
   },
   {
    "feature": "pat_bear_flag",
-   "effect": -0.33
+   "effect": -0.319
   },
   {
    "feature": "rsi_14",
-   "effect": 0.299
+   "effect": 0.305
   },
   {
    "feature": "pat_double_bottom_90d",
-   "effect": 0.294
+   "effect": 0.293
   },
   {
    "feature": "p_ma50",
@@ -251,23 +256,23 @@
   },
   {
    "feature": "pat_squeeze_breakout",
-   "effect": -0.249
+   "effect": -0.241
   },
   {
    "feature": "pat_resistance_test",
-   "effect": -0.243
+   "effect": -0.238
   },
   {
-   "feature": "pat_golden_cross",
-   "effect": -0.225
+   "feature": "log_rank",
+   "effect": -0.229
   }
  ],
  "regime": {
-  "alt_index_30d": 72.0,
-  "btc_ret_30d": -37.3,
-  "alt_index_90d": 55.6,
-  "btc_ret_90d": -40.0,
-  "breadth_ma50": 4.1,
-  "label": "Altseason modérée"
+  "alt_index_30d": 58.0,
+  "btc_ret_30d": -33.4,
+  "alt_index_90d": 54.5,
+  "btc_ret_90d": -35.8,
+  "breadth_ma50": 5.4,
+  "label": "Neutre"
  }
 }
