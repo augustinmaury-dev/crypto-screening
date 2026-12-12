@@ -16,55 +16,55 @@
  ],
  "eval": {
   "model": {
-   "top20_beat": 0.683,
-   "ic": 0.218,
+   "top20_beat": 0.687,
+   "ic": 0.208,
    "days": 120,
    "deciles_beat": [
-    0.325,
-    0.375,
+    0.322,
+    0.389,
+    0.467,
     0.473,
-    0.468,
     0.497,
-    0.482,
-    0.539,
-    0.548,
-    0.579,
-    0.691
+    0.494,
+    0.535,
+    0.546,
+    0.556,
+    0.696
    ],
    "deciles_up": [
-    0.253,
-    0.319,
-    0.35,
-    0.381,
+    0.249,
+    0.323,
+    0.358,
+    0.38,
     0.415,
-    0.413,
-    0.431,
-    0.438,
-    0.448,
+    0.422,
+    0.414,
+    0.447,
+    0.439,
     0.444
    ]
   },
   "rule": {
-   "top20_beat": 0.702,
+   "top20_beat": 0.703,
    "ic": 0.19,
    "days": 120,
    "deciles_beat": [
     0.449,
     0.394,
     0.389,
-    0.405,
-    0.487,
+    0.404,
+    0.488,
     0.484,
     0.546,
-    0.542,
-    0.583,
+    0.541,
+    0.584,
     0.701
    ],
    "deciles_up": [
     0.365,
     0.34,
     0.304,
-    0.338,
+    0.337,
     0.407,
     0.404,
     0.43,
@@ -75,31 +75,31 @@
   },
   "blend": {
    "top20_beat": 0.708,
-   "ic": 0.223,
+   "ic": 0.218,
    "days": 120,
    "deciles_beat": [
-    0.383,
-    0.395,
-    0.412,
-    0.434,
-    0.441,
-    0.505,
-    0.544,
-    0.561,
-    0.596,
-    0.707
+    0.387,
+    0.399,
+    0.411,
+    0.435,
+    0.448,
+    0.498,
+    0.54,
+    0.558,
+    0.588,
+    0.714
    ],
    "deciles_up": [
-    0.322,
-    0.292,
-    0.323,
-    0.38,
-    0.381,
-    0.423,
-    0.436,
-    0.436,
-    0.448,
-    0.45
+    0.324,
+    0.291,
+    0.33,
+    0.382,
+    0.377,
+    0.422,
+    0.432,
+    0.434,
+    0.451,
+    0.449
    ]
   }
  },
@@ -108,64 +108,60 @@
  "top_factors": [
   {
    "feature": "vol90",
-   "effect": -0.755
+   "effect": -0.77
   },
   {
    "feature": "vol30",
-   "effect": -0.469
+   "effect": -0.452
   },
   {
    "feature": "size",
-   "effect": 0.363
+   "effect": 0.365
   },
   {
    "feature": "vtrend",
-   "effect": -0.283
-  },
-  {
-   "feature": "r90",
-   "effect": 0.212
+   "effect": -0.294
   },
   {
    "feature": "dd90",
-   "effect": -0.204
+   "effect": -0.196
   },
   {
-   "feature": "r180",
-   "effect": -0.145
+   "feature": "r90",
+   "effect": 0.187
   },
   {
    "feature": "pma200",
-   "effect": 0.134
+   "effect": 0.163
+  },
+  {
+   "feature": "r180",
+   "effect": -0.156
   },
   {
    "feature": "runup180",
-   "effect": -0.091
+   "effect": -0.087
   },
   {
    "feature": "r7",
-   "effect": -0.061
+   "effect": -0.062
   },
   {
    "feature": "r30",
-   "effect": 0.032
+   "effect": 0.026
   },
   {
    "feature": "pma50",
-   "effect": 0.012
+   "effect": 0.021
   }
  ],
  "top_today": [
   {
    "symbol": "TRX",
-   "prob": 71.0
-  },
-  {
-   "symbol": "XRP",
    "prob": 70.9
   },
   {
-   "symbol": "ETH",
+   "symbol": "XRP",
    "prob": 70.7
   },
   {
@@ -173,68 +169,72 @@
    "prob": 70.6
   },
   {
+   "symbol": "ADA",
+   "prob": 70.4
+  },
+  {
    "symbol": "BNB",
-   "prob": 70.5
-  },
-  {
-   "symbol": "LINK",
-   "prob": 70.3
-  },
-  {
-   "symbol": "JST",
    "prob": 70.2
   },
   {
-   "symbol": "ADA",
-   "prob": 70.0
+   "symbol": "ETH",
+   "prob": 70.2
   },
   {
    "symbol": "SOL",
+   "prob": 70.0
+  },
+  {
+   "symbol": "LINK",
    "prob": 69.9
   },
   {
-   "symbol": "DOGE",
+   "symbol": "JST",
    "prob": 69.7
   },
   {
-   "symbol": "HYPE",
+   "symbol": "DOGE",
    "prob": 69.6
   },
   {
-   "symbol": "AVAX",
+   "symbol": "HYPE",
    "prob": 69.4
   },
   {
    "symbol": "SHIB",
-   "prob": 69.4
-  },
-  {
-   "symbol": "SUI",
-   "prob": 69.2
+   "prob": 69.3
   },
   {
    "symbol": "POL",
+   "prob": 69.1
+  },
+  {
+   "symbol": "AVAX",
    "prob": 69.0
   },
   {
-   "symbol": "CAKE",
+   "symbol": "JUV",
    "prob": 68.9
   },
   {
-   "symbol": "JUV",
-   "prob": 68.8
+   "symbol": "SUI",
+   "prob": 68.7
   },
   {
-   "symbol": "PSG",
+   "symbol": "CAKE",
    "prob": 68.6
   },
   {
-   "symbol": "ACM",
-   "prob": 68.5
+   "symbol": "ETC",
+   "prob": 68.4
   },
   {
-   "symbol": "LTC",
+   "symbol": "PSG",
    "prob": 68.3
+  },
+  {
+   "symbol": "NEXO",
+   "prob": 68.2
   }
  ]
 }
