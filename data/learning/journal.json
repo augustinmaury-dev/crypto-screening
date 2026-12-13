@@ -1,24 +1,5 @@
 [
   {
-    "date": "20261111",
-    "regime": "Bitcoin domine (court terme)",
-    "alt_index_30d": 13.1,
-    "alt_index_90d": 41.8,
-    "btc_ret_30d": -10.7,
-    "score_model": "ml_blend",
-    "top_tokens": [
-      "SOL",
-      "BTC",
-      "ETH",
-      "XRP",
-      "DOGE"
-    ],
-    "n_top": 5,
-    "best_bull_pat": "squeeze_breakout",
-    "best_bull_rate": 0.467,
-    "bear_signals_ok": 11
-  },
-  {
     "date": "20261112",
     "regime": "Bitcoin domine (court terme)",
     "alt_index_30d": 15.2,
@@ -563,6 +544,25 @@
       "TRX",
       "BNB",
       "POL"
+    ],
+    "n_top": 5,
+    "best_bull_pat": "squeeze_breakout",
+    "best_bull_rate": 0.43,
+    "bear_signals_ok": 11
+  },
+  {
+    "date": "20261213",
+    "regime": "Neutre",
+    "alt_index_30d": 51.0,
+    "alt_index_90d": 58.6,
+    "btc_ret_30d": -30.7,
+    "score_model": "ml_blend",
+    "top_tokens": [
+      "POL",
+      "JST",
+      "SUN",
+      "ADA",
+      "BNB"
     ],
     "n_top": 5,
     "best_bull_pat": "squeeze_breakout",
