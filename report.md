@@ -2,10 +2,10 @@
 **Ce document n'est pas un conseil financier.** Le scoring reflète des indicateurs passés et publics, pas une prédiction. La crypto peut faire perdre la totalité du capital investi. Aucune action d'achat ou de vente n'est suggérée ici — seulement un classement à examiner.
 
 
-# Crypto USDT screening — 2026-12-13
+# Crypto USDT screening — 2026-12-15
 
 
-_Univers : 516 tokens scorés. Etabli : 57, Mid : 138, Speculative : 321. Suspects : 0. Stablecoins exclus : 15._
+_Univers : 516 tokens scorés. Etabli : 56, Mid : 137, Speculative : 323. Suspects : 0. Stablecoins exclus : 15._
 
 
 ## 🌐 Signal Marché Global — Crypto vs EUR
@@ -13,7 +13,7 @@ _Univers : 516 tokens scorés. Etabli : 57, Mid : 138, Speculative : 321. Suspec
 > ⚠️ Indicateur macro basé sur des données passées uniquement. Pas un conseil de gestion.
 
 
-### 🔴 CONDITIONS DÉFAVORABLES — EUR potentiellement préférable  (score composite : -8 / 10)
+### 🔴 CONDITIONS DÉFAVORABLES — EUR potentiellement préférable  (score composite : -10 / 10)
 
 _Les indicateurs macro sont majoritairement baissiers : downtrends généralisés, breadth faible, BTC sous ses moyennes mobiles._
 
@@ -26,23 +26,23 @@ _Les indicateurs macro sont majoritairement baissiers : downtrends généralisé
 | Composante | Signal | Interprétation |
 |---|---|---|
 | BTC vs MAs | 🔴 -2 | Prix < MA50 < MA200 — tendance baissière confirmée |
-| RSI BTC | ⚪ 0 | RSI 32.4 — neutre |
+| RSI BTC | 🔴 -1 | RSI 28.8 — survente (rebond possible mais incertain) |
 | Drawdown BTC 90j | 🔴 -2 | 50.3% — drawdown majeur |
-| Breadth marché | 🔴 -2 | 19% tokens haussiers — marché largement baissier |
-| Structures tendance | 🔴 -2 | 56% tokens en downtrend — tendance de fond baissière |
-| Volume BTC | ⚪ 0 | 0.83× médiane — volume normal |
+| Breadth marché | 🔴 -2 | 18% tokens haussiers — marché largement baissier |
+| Structures tendance | 🔴 -2 | 54% tokens en downtrend — tendance de fond baissière |
+| Volume BTC | 🔴 -1 | 0.21× médiane — volume faible (désintérêt) |
 
 ### Évolution du signal (7 derniers jours disponibles)
 
 | Date | Score | Verdict |
 |---|---|---|
-| 2026-12-06 | -4 | 🔴 Défavorable |
 | 2026-12-07 | -4 | 🔴 Défavorable |
 | 2026-12-08 | -4 | 🔴 Défavorable |
 | 2026-12-09 | -4 | 🔴 Défavorable |
 | 2026-12-10 | -4 | 🔴 Défavorable |
 | 2026-12-12 | -4 | 🔴 Défavorable |
 | 2026-12-13 | -4 | 🔴 Défavorable |
+| 2026-12-15 | -4 | 🔴 Défavorable |
 
 
 ## 🔥 Candidats à une explosion de prix
@@ -55,42 +55,42 @@ _Les indicateurs macro sont majoritairement baissiers : downtrends généralisé
 
 | Symbol | Tier | Score global | Score explosion | RSI | DD90 | Vol ratio | Patterns | Raisons |
 |---|---|---|---|---|---|---|---|---|
-| **REQUSDT** | Speculative | 55.6 | **24** | 35.3 | 45.4% | 1.2 | macd_bullish_cross · downtrend | 🔥 Fort  |
-| **STEEMUSDT** | Speculative | 55.5 | **24** | 37.5 | 51.6% | 0.6 | downtrend | 🔥 Fort  |
-| **KNCUSDT** | Speculative | 55.3 | **24** | 37.1 | 50.4% | 0.5 | macd_bullish_cross · downtrend | 🔥 Fort  |
-| **ONTUSDT** | Speculative | 55.1 | **24** | 35.3 | 57.4% | 0.4 | macd_bullish_cross · downtrend · doji_4h | 🔥 Fort  |
-| **ZBTUSDT** | Speculative | 54.9 | **24** | 41.6 | 53.7% | 0.2 | downtrend | 🔥 Fort  |
-| **QKCUSDT** | Speculative | 54.5 | **24** | 38.4 | 51.0% | 0.4 | macd_bullish_cross · downtrend | 🔥 Fort  |
-| **POLYXUSDT** | Speculative | 54.0 | **24** | 35.0 | 58.1% | 0.7 | macd_bullish_cross · downtrend | 🔥 Fort  |
-| **LUNAUSDT** | Speculative | 53.2 | **24** | 37.5 | 55.0% | 0.4 | macd_bullish_cross · downtrend | 🔥 Fort  |
-| **RPLUSDT** | Speculative | 52.8 | **24** | 46.5 | 53.7% | 0.7 | macd_bullish_cross · downtrend | 🔥 Fort  |
-| **ADXUSDT** | Speculative | 52.7 | **24** | 35.7 | 54.9% | 0.4 | macd_bullish_cross · downtrend · doji_4h | 🔥 Fort  |
+| **REQUSDT** | Speculative | 56.3 | **24** | 36.2 | 45.4% | 0.1 | macd_bullish_cross · downtrend | 🔥 Fort  |
+| **STEEMUSDT** | Speculative | 54.5 | **24** | 35.4 | 51.6% | 0.1 | macd_bullish_cross · downtrend | 🔥 Fort  |
+| **RPLUSDT** | Speculative | 53.0 | **24** | 42.9 | 53.7% | 0.1 | downtrend | 🔥 Fort  |
+| **ZBTUSDT** | Speculative | 52.1 | **24** | 47.1 | 53.7% | 0.1 | support_bounce · downtrend | 🔥 Fort  |
+| **IOSTUSDT** | Speculative | 51.1 | **24** | 37.8 | 57.9% | 0.1 | macd_bullish_cross | 🔥 Fort  |
+| **ASRUSDT** | Speculative | 50.1 | **24** | 39.8 | 44.6% | 0.2 | downtrend | 🔥 Fort  |
+| **CUSDT** | Speculative | 44.6 | **24** | 36.6 | 59.3% | 0.2 | macd_bullish_cross · downtrend · doji_4h | 🔥 Fort  |
+| **HAEDALUSDT** | Speculative | 43.3 | **24** | 39.3 | 59.5% | 0.1 | macd_bullish_cross · downtrend | 🔥 Fort  |
+| **ATMUSDT** | Speculative | 43.1 | **24** | 42.2 | 45.5% | 0.1 | macd_bullish_cross · doji_4h | 🔥 Fort  |
+| **DRAMBUSDT** | Speculative | 0.0 | **24** | 46.4 | 46.1% | 3.6 | — | 🔥 Fort  |
 
-_Profil construit sur **6630 observations pré-explosion** (396 tokens analysés). RSI médian avant explosion : 46.6._
+_Profil construit sur **6603 observations pré-explosion** (397 tokens analysés). RSI médian avant explosion : 46.7._
 
 
 
-## Mouvements vs snapshot 20261212
+## Mouvements vs snapshot 20261213
 
 **+ Plus fortes hausses de score**
 
 | Symbol | Δ score | Score | Patterns |
 |---|---|---|---|
-| JUVUSDT | +8.4 | 54.9 | macd_bullish_cross|downtrend |
-| LAZIOUSDT | +7.6 | 55.2 | macd_bullish_cross|doji_4h |
-| ACMUSDT | +6.9 | 54.6 | macd_bullish_cross|downtrend |
-| PSGUSDT | +6.7 | 54.7 | macd_bullish_cross|downtrend |
-| CITYUSDT | +6.3 | 51.0 | macd_bullish_cross|downtrend|bullish_engulfing_4h |
+| PUMPUSDT | +7.7 | 55.6 | death_cross |
+| AMPUSDT | +7.3 | 55.2 | downtrend |
+| ZECUSDT | +6.5 | 55.4 | macd_bearish_cross |
+| ETCUSDT | +6.2 | 57.1 | macd_bullish_cross |
+| QNTUSDT | +6.2 | 56.2 | macd_bullish_cross|downtrend |
 
 **− Plus fortes baisses**
 
 | Symbol | Δ score | Score | Patterns |
 |---|---|---|---|
-| ILVUSDT | -5.6 | 48.9 | downtrend|doji_4h |
-| ETCUSDT | -5.6 | 50.9 | macd_bullish_cross|downtrend |
-| UNIUSDT | -5.3 | 49.7 | macd_bullish_cross|downtrend|doji_4h |
-| EULUSDT | -5.1 | 41.1 | double_top_90d|bullish_engulfing_4h |
-| ARKUSDT | -5.1 | 47.2 | macd_bullish_cross|downtrend |
+| MIRAUSDT | -6.8 | 40.6 | macd_bullish_cross|support_bounce|downtrend |
+| GPSUSDT | -6.3 | 46.8 | — |
+| TIAUSDT | -6.2 | 48.9 | macd_bullish_cross|downtrend |
+| ERAUSDT | -6.0 | 41.8 | downtrend |
+| BICOUSDT | -5.9 | 42.8 | macd_bullish_cross|downtrend |
 
 
 ## Top par tier
@@ -99,78 +99,78 @@ _Profil construit sur **6630 observations pré-explosion** (396 tokens analysés
 
 | # | Symbol | Score | Sol. | Mom. | Sig. | Risq. | Anti | Prix | Vol 24h | Δ24h | RSI | DD90 | Patterns |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **POLUSDT** | 57.2 | 45.0 | 19.0 | 55.1 | 59.5 | 57.5 | 0.0611 | 837.9k$ | -1.9% | 30.9 | 51.8% | macd_bullish_cross |
-| 2 | **JSTUSDT** | 57.1 | 45.0 | 73.0 | 55.1 | 79.0 | 68.0 | 0.1540 | 1.08M$ | 0.8% | 56.5 | 19.9% | macd_bullish_cross |
-| 3 | **ADAUSDT** | 57.1 | 45.0 | 19.0 | 9.4 | 47.0 | 78.5 | 0.1234 | 5.57M$ | -0.9% | 30.5 | 55.0% | macd_bullish_cross|downtrend|bearish_engulfing_4h |
-| 4 | **BNBUSDT** | 57.0 | 45.0 | 28.0 | 30.3 | 60.5 | 78.5 | 449.29 | 29.31M$ | -0.8% | 30.5 | 46.8% | macd_bullish_cross|downtrend |
-| 5 | **SOLUSDT** | 57.0 | 45.0 | 28.0 | 30.3 | 47.0 | 78.5 | 57.43 | 123.69M$ | -0.5% | 31.5 | 53.6% | macd_bullish_cross|downtrend |
-| 6 | **LINKUSDT** | 57.0 | 45.0 | 19.0 | 25.2 | 55.0 | 78.5 | 7.19 | 5.12M$ | 0.2% | 31.2 | 53.9% | downtrend |
-| 7 | **TRXUSDT** | 56.9 | 45.0 | 37.0 | 55.1 | 83.5 | 78.5 | 0.2763 | 19.01M$ | 1.1% | 41.3 | 27.6% | macd_bullish_cross |
-| 8 | **币安人生USDT** | 56.9 | 44.3 | 55.0 | 25.2 | 73.0 | 68.0 | 0.4727 | 2.04M$ | -2.4% | 50.7 | 29.9% | downtrend|doji_4h |
-| 9 | **NIGHTUSDT** | 56.9 | 42.6 | 36.0 | 56.5 | 73.0 | 57.5 | 0.0379 | 885.1k$ | -2.5% | 35.9 | 29.8% | uptrend |
-| 10 | **DOGEUSDT** | 56.9 | 45.0 | 28.0 | 55.1 | 47.0 | 78.5 | 0.0477 | 20.70M$ | -0.2% | 33.8 | 55.6% | macd_bullish_cross |
-| 11 | **NEXOUSDT** | 56.8 | 45.0 | 37.0 | 30.3 | 60.5 | 47.0 | 0.5270 | 284.1k$ | -2.6% | 37.4 | 46.7% | macd_bullish_cross|downtrend |
-| 12 | **ATOMUSDT** | 56.8 | 45.0 | 28.0 | 30.3 | 55.0 | 57.5 | 0.9750 | 870.3k$ | -2.3% | 31.5 | 54.1% | macd_bullish_cross|downtrend |
-| 13 | **ONDOUSDT** | 56.7 | 45.0 | 10.0 | 55.1 | 55.0 | 68.0 | 0.2137 | 3.19M$ | -0.7% | 23.8 | 63.6% | rsi_bullish_divergence|macd_bullish_cross |
-| 14 | **SHIBUSDT** | 56.7 | 45.0 | 28.0 | 25.2 | 51.5 | 57.5 | 0.000003 | 791.9k$ | 0.3% | 37.2 | 51.7% | downtrend |
-| 15 | **BTCUSDT** | 56.6 | 45.0 | 28.0 | 30.3 | 45.5 | 78.5 | 47745.55 | 784.27M$ | -0.8% | 32.4 | 50.3% | macd_bullish_cross|downtrend |
-| 16 | **RENDERUSDT** | 56.6 | 45.0 | 28.0 | 30.3 | 55.0 | 68.0 | 1.05 | 1.36M$ | -0.2% | 33.6 | 52.5% | macd_bullish_cross|downtrend|doji_4h |
-| 17 | **SUIUSDT** | 56.5 | 45.0 | 19.0 | 50.0 | 55.0 | 78.5 | 0.5788 | 6.43M$ | -0.5% | 33.5 | 56.0% | — |
-| 18 | **TAOUSDT** | 56.5 | 45.0 | 19.0 | 55.1 | 36.5 | 78.5 | 148.10 | 5.63M$ | 0.1% | 31.4 | 55.4% | macd_bullish_cross |
-| 19 | **ETHUSDT** | 56.2 | 45.0 | 37.0 | 30.3 | 51.5 | 78.5 | 1469.72 | 357.20M$ | -0.1% | 35.8 | 52.1% | macd_bullish_cross|downtrend |
-| 20 | **ICPUSDT** | 56.2 | 45.0 | 19.0 | 25.2 | 44.5 | 68.0 | 1.49 | 1.53M$ | -1.0% | 28.7 | 58.5% | rsi_bullish_divergence|downtrend |
+| 1 | **LINKUSDT** | 57.8 | 45.0 | 19.0 | 24.5 | 55.0 | 78.5 | 6.83 | 14.97M$ | -6.1% | 28.0 | 55.7% | rsi_bullish_divergence|downtrend |
+| 2 | **ADAUSDT** | 57.8 | 45.0 | 19.0 | 24.5 | 47.0 | 78.5 | 0.1176 | 10.88M$ | -6.5% | 27.2 | 56.5% | rsi_bullish_divergence|downtrend|doji_4h |
+| 3 | **JSTUSDT** | 57.7 | 45.0 | 73.0 | 54.8 | 79.0 | 68.0 | 0.1528 | 1.51M$ | -0.0% | 55.2 | 19.9% | macd_bullish_cross |
+| 4 | **XRPUSDT** | 57.7 | 45.0 | 19.0 | 24.5 | 47.0 | 78.5 | 0.7453 | 80.64M$ | -5.3% | 28.8 | 53.2% | downtrend|doji_4h |
+| 5 | **ETHUSDT** | 57.7 | 45.0 | 19.0 | 24.5 | 47.0 | 78.5 | 1381.55 | 445.53M$ | -6.5% | 30.7 | 52.1% | downtrend |
+| 6 | **SOLUSDT** | 57.6 | 45.0 | 19.0 | 29.3 | 47.0 | 78.5 | 55.33 | 178.64M$ | -4.0% | 29.2 | 54.7% | rsi_bullish_divergence|macd_bullish_cross|downtrend |
+| 7 | **SHIBUSDT** | 57.6 | 45.0 | 19.0 | 24.5 | 51.5 | 68.0 | 0.000003 | 1.24M$ | -4.6% | 33.7 | 51.7% | downtrend |
+| 8 | **SUIUSDT** | 57.5 | 45.0 | 19.0 | 50.0 | 55.0 | 78.5 | 0.5428 | 12.20M$ | -6.1% | 28.3 | 57.0% | rsi_bullish_divergence |
+| 9 | **HYPEUSDT** | 57.5 | 37.3 | 36.0 | 24.5 | 58.5 | 78.5 | 60.69 | 65.19M$ | -0.3% | 44.5 | 38.6% | downtrend |
+| 10 | **DOGEUSDT** | 57.5 | 45.0 | 19.0 | 54.8 | 47.0 | 78.5 | 0.0455 | 31.97M$ | -5.6% | 30.7 | 55.6% | macd_bullish_cross |
+| 11 | **BTCUSDT** | 57.4 | 45.0 | 19.0 | 29.3 | 45.5 | 78.5 | 45304.11 | 1.15B$ | -4.7% | 28.8 | 50.3% | macd_bullish_cross|downtrend |
+| 12 | **POLUSDT** | 57.4 | 45.0 | 19.0 | 24.5 | 55.0 | 68.0 | 0.0580 | 2.30M$ | -6.5% | 27.4 | 52.4% | rsi_bullish_divergence|downtrend|doji_4h |
+| 13 | **ARBUSDT** | 57.4 | 45.0 | 27.0 | 24.5 | 55.0 | 68.0 | 0.0960 | 3.63M$ | -5.4% | 32.1 | 59.0% | rsi_bullish_divergence|downtrend|doji_4h |
+| 14 | **币安人生USDT** | 57.3 | 44.4 | 66.0 | 24.5 | 73.0 | 68.0 | 0.4828 | 3.84M$ | 2.4% | 52.8 | 29.9% | downtrend |
+| 15 | **NEXOUSDT** | 57.3 | 45.0 | 19.0 | 54.8 | 60.5 | 57.5 | 0.5050 | 501.6k$ | -4.9% | 33.8 | 46.7% | macd_bullish_cross |
+| 16 | **ONDOUSDT** | 57.2 | 45.0 | 10.0 | 50.0 | 55.0 | 78.5 | 0.2014 | 5.17M$ | -7.3% | 21.1 | 65.7% | rsi_bullish_divergence |
+| 17 | **XLMUSDT** | 57.1 | 45.0 | 28.0 | 50.0 | 59.5 | 68.0 | 0.1182 | 4.32M$ | -4.4% | 41.6 | 55.4% | — |
+| 18 | **RENDERUSDT** | 57.1 | 45.0 | 19.0 | 24.5 | 55.0 | 68.0 | 0.9680 | 2.80M$ | -9.6% | 28.6 | 54.7% | rsi_bullish_divergence|downtrend |
+| 19 | **ETCUSDT** | 57.1 | 45.0 | 19.0 | 54.8 | 47.0 | 68.0 | 4.54 | 2.04M$ | -8.1% | 34.9 | 55.1% | macd_bullish_cross |
+| 20 | **ATOMUSDT** | 57.0 | 45.0 | 19.0 | 29.3 | 55.0 | 68.0 | 0.9360 | 1.44M$ | -5.2% | 28.7 | 54.7% | rsi_bullish_divergence|macd_bullish_cross|downtrend |
 
 
 ### Top 20 — Tier **Mid**
 
 | # | Symbol | Score | Sol. | Mom. | Sig. | Risq. | Anti | Prix | Vol 24h | Δ24h | RSI | DD90 | Patterns |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **SUNUSDT** | 57.1 | 31.0 | 28.0 | 30.8 | 83.5 | 47.0 | 0.0132 | 123.4k$ | 0.5% | 35.3 | 27.7% | macd_bullish_cross|evening_star_4h |
-| 2 | **GENIUSUSDT** | 57.0 | 26.6 | 37.0 | 0.0 | 62.5 | 47.0 | 0.2610 | 139.4k$ | -0.5% | 45.0 | 37.3% | double_top_90d|downtrend |
-| 3 | **GNOUSDT** | 56.8 | 31.0 | 28.0 | 25.2 | 60.5 | 47.0 | 71.19 | 66.1k$ | -2.2% | 31.1 | 42.7% | downtrend |
-| 4 | **GMXUSDT** | 56.7 | 31.0 | 36.0 | 0.0 | 73.0 | 47.0 | 7.00 | 138.1k$ | -2.2% | 41.4 | 27.6% | double_top_90d|downtrend|doji_4h |
-| 5 | **XTZUSDT** | 56.7 | 31.0 | 19.0 | 25.2 | 59.5 | 47.0 | 0.1869 | 131.5k$ | 0.4% | 34.9 | 50.3% | downtrend |
-| 6 | **DCRUSDT** | 56.6 | 31.0 | 46.0 | 25.2 | 70.0 | 47.0 | 9.56 | 148.8k$ | 1.3% | 36.9 | 52.1% | downtrend |
-| 7 | **GASUSDT** | 56.5 | 31.0 | 37.0 | 55.1 | 68.5 | 47.0 | 0.8550 | 105.7k$ | -0.6% | 38.2 | 47.3% | macd_bullish_cross |
-| 8 | **QTUMUSDT** | 56.5 | 31.0 | 28.0 | 30.3 | 68.5 | 47.0 | 0.5600 | 55.3k$ | -1.4% | 38.0 | 48.7% | macd_bullish_cross|downtrend |
-| 9 | **XVSUSDT** | 56.4 | 31.0 | 28.0 | 55.1 | 60.5 | 47.0 | 2.07 | 39.5k$ | -0.2% | 41.7 | 49.6% | macd_bullish_cross |
-| 10 | **GLMUSDT** | 56.4 | 31.0 | 28.0 | 25.2 | 60.5 | 47.0 | 0.0767 | 25.1k$ | -1.2% | 36.9 | 47.4% | downtrend|doji_4h |
-| 11 | **1INCHUSDT** | 56.4 | 31.0 | 19.0 | 30.3 | 47.0 | 47.0 | 0.0481 | 110.6k$ | -0.2% | 31.0 | 58.6% | macd_bullish_cross|downtrend |
-| 12 | **VTHOUSDT** | 56.4 | 31.0 | 28.0 | 8.6 | 55.0 | 47.0 | 0.000334 | 176.5k$ | -0.9% | 33.2 | 59.6% | macd_bullish_cross|death_cross|downtrend |
-| 13 | **SENTUSDT** | 56.3 | 29.9 | 82.0 | 42.5 | 67.0 | 68.0 | 0.0266 | 1.43M$ | 0.8% | 63.9 | 38.5% | rsi_bearish_divergence|macd_bullish_cross|uptrend |
-| 14 | **HOTUSDT** | 56.3 | 31.0 | 37.0 | 30.3 | 59.5 | 47.0 | 0.000285 | 125.8k$ | -1.7% | 40.0 | 51.5% | macd_bullish_cross|downtrend|doji_4h |
-| 15 | **AWEUSDT** | 56.2 | 31.0 | 28.0 | 9.2 | 59.5 | 47.0 | 0.0402 | 102.2k$ | -1.2% | 31.5 | 51.5% | macd_bullish_cross|double_top_90d|downtrend |
-| 16 | **LUNCUSDT** | 56.1 | 31.0 | 28.0 | 50.0 | 58.0 | 57.5 | 0.000038 | 511.6k$ | -0.4% | 44.1 | 40.2% | — |
-| 17 | **TRBUSDT** | 56.1 | 31.0 | 28.0 | 25.2 | 59.5 | 47.0 | 11.88 | 213.5k$ | -1.1% | 40.6 | 52.7% | downtrend |
-| 18 | **LPTUSDT** | 56.0 | 31.0 | 28.0 | 50.0 | 55.0 | 47.0 | 0.8180 | 155.2k$ | -3.9% | 29.0 | 55.1% | rsi_bullish_divergence |
-| 19 | **DASHUSDT** | 55.9 | 31.0 | 19.0 | 55.1 | 55.0 | 68.0 | 28.47 | 1.35M$ | 0.8% | 32.4 | 61.7% | macd_bullish_cross |
-| 20 | **VETUSDT** | 55.9 | 31.0 | 19.0 | 30.3 | 55.0 | 47.0 | 0.003943 | 303.7k$ | 0.9% | 34.4 | 60.6% | macd_bullish_cross|downtrend |
+| 1 | **GENIUSUSDT** | 57.6 | 26.7 | 28.0 | 0.0 | 62.5 | 47.0 | 0.2404 | 238.9k$ | -7.6% | 36.3 | 37.3% | macd_bearish_cross|double_top_90d|downtrend |
+| 2 | **SUNUSDT** | 57.4 | 31.0 | 28.0 | 43.4 | 83.5 | 47.0 | 0.0132 | 166.8k$ | 0.3% | 36.9 | 27.7% | macd_bullish_cross|bear_flag|hammer_4h |
+| 3 | **GNOUSDT** | 57.3 | 31.0 | 19.0 | 24.5 | 60.5 | 47.0 | 68.64 | 108.0k$ | -4.1% | 29.8 | 44.0% | downtrend |
+| 4 | **GMXUSDT** | 57.2 | 31.0 | 36.0 | 0.0 | 73.0 | 47.0 | 6.57 | 429.6k$ | -7.2% | 37.3 | 27.6% | double_top_90d|downtrend |
+| 5 | **ENSUSDT** | 57.0 | 31.0 | 19.0 | 50.0 | 47.0 | 57.5 | 2.72 | 722.1k$ | -6.8% | 28.9 | 62.3% | — |
+| 6 | **DGBUSDT** | 56.9 | 31.0 | 19.0 | 24.5 | 65.5 | 47.0 | 0.002170 | 118.3k$ | -5.7% | 29.1 | 53.1% | rsi_bullish_divergence|downtrend |
+| 7 | **VETUSDT** | 56.9 | 31.0 | 19.0 | 50.0 | 55.0 | 47.0 | 0.003770 | 354.9k$ | -5.7% | 31.2 | 60.6% | — |
+| 8 | **DASHUSDT** | 56.7 | 31.0 | 19.0 | 54.8 | 55.0 | 68.0 | 26.41 | 2.30M$ | -7.9% | 28.3 | 63.1% | rsi_bullish_divergence|macd_bullish_cross |
+| 9 | **DCRUSDT** | 56.7 | 31.0 | 19.0 | 7.3 | 65.5 | 47.0 | 9.19 | 128.2k$ | -4.4% | 32.4 | 52.1% | bear_flag|downtrend |
+| 10 | **MANAUSDT** | 56.6 | 31.0 | 19.0 | 50.0 | 55.0 | 47.0 | 0.0472 | 92.9k$ | -4.8% | 29.6 | 55.8% | — |
+| 11 | **XVSUSDT** | 56.6 | 31.0 | 28.0 | 50.0 | 60.5 | 47.0 | 2.01 | 63.9k$ | -3.3% | 39.4 | 49.6% | — |
+| 12 | **GASUSDT** | 56.6 | 31.0 | 19.0 | 32.8 | 68.5 | 47.0 | 0.8040 | 122.4k$ | -6.9% | 31.9 | 47.3% | bear_flag |
+| 13 | **ARUSDT** | 56.5 | 31.0 | 19.0 | 19.5 | 55.0 | 57.5 | 1.81 | 834.9k$ | -5.7% | 29.0 | 62.2% | rsi_bullish_divergence|death_cross |
+| 14 | **QTUMUSDT** | 56.5 | 31.0 | 19.0 | 7.3 | 68.5 | 47.0 | 0.5400 | 67.5k$ | -5.6% | 34.9 | 48.7% | bear_flag|downtrend |
+| 15 | **1INCHUSDT** | 56.4 | 31.0 | 19.0 | 24.5 | 47.0 | 47.0 | 0.0457 | 153.0k$ | -5.8% | 27.5 | 58.6% | downtrend |
+| 16 | **GLMUSDT** | 56.4 | 31.0 | 19.0 | 29.3 | 60.5 | 47.0 | 0.0742 | 50.8k$ | -5.1% | 34.6 | 47.4% | macd_bullish_cross|downtrend |
+| 17 | **ZRXUSDT** | 56.1 | 31.0 | 19.0 | 29.3 | 47.0 | 47.0 | 0.0611 | 47.1k$ | -5.9% | 30.9 | 53.8% | macd_bullish_cross|downtrend |
+| 18 | **HOTUSDT** | 56.0 | 31.0 | 28.0 | 24.5 | 59.5 | 47.0 | 0.000277 | 160.0k$ | -4.2% | 37.8 | 51.5% | downtrend |
+| 19 | **ETHFIUSDT** | 56.0 | 31.0 | 19.0 | 7.9 | 55.0 | 68.0 | 0.3285 | 2.40M$ | -7.3% | 29.4 | 58.0% | rsi_bullish_divergence|macd_bullish_cross|death_cross|downtrend |
+| 20 | **GRTUSDT** | 56.0 | 31.0 | 19.0 | 4.4 | 55.0 | 47.0 | 0.0134 | 195.5k$ | -6.2% | 32.9 | 63.0% | macd_bearish_cross|downtrend |
 
 
 ### Top 20 — Tier **Speculative**
 
 | # | Symbol | Score | Sol. | Mom. | Sig. | Risq. | Anti | Prix | Vol 24h | Δ24h | RSI | DD90 | Patterns |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **XNOUSDT** | 56.7 | 17.0 | 19.0 | 25.2 | 68.5 | 47.0 | 0.2280 | 33.1k$ | -1.7% | 32.1 | 42.0% | downtrend |
-| 2 | **BNTUSDT** | 56.3 | 17.0 | 28.0 | 31.0 | 51.5 | 47.0 | 0.1876 | 36.3k$ | 0.4% | 34.6 | 51.3% | macd_bullish_cross|bearish_engulfing_4h |
-| 3 | **SIGNUSDT** | 56.1 | 17.0 | 46.0 | 25.7 | 68.5 | 47.0 | 0.008700 | 305.2k$ | -1.9% | 49.6 | 48.0% | evening_star_4h |
-| 4 | **SOLVUSDT** | 56.0 | 17.0 | 45.0 | 30.3 | 68.5 | 47.0 | 0.003467 | 282.8k$ | -0.4% | 40.0 | 38.1% | macd_bullish_cross|downtrend |
-| 5 | **ARPAUSDT** | 56.0 | 17.0 | 28.0 | 50.0 | 68.5 | 47.0 | 0.006710 | 48.8k$ | -1.6% | 35.9 | 47.7% | — |
-| 6 | **USUALUSDT** | 55.8 | 17.0 | 28.0 | 50.0 | 68.5 | 47.0 | 0.009500 | 143.6k$ | -3.2% | 40.2 | 43.2% | — |
-| 7 | **BTTCUSDT** | 55.7 | 17.0 | 91.0 | 50.0 | 77.5 | 68.0 | 0.000000 | 1.91M$ | 2.7% | 74.1 | 30.8% | doji_4h |
-| 8 | **BARUSDT** | 55.7 | 17.0 | 46.0 | 55.1 | 60.5 | 57.5 | 0.1650 | 546.6k$ | -2.9% | 34.0 | 45.3% | macd_bullish_cross|doji_4h |
-| 9 | **REQUSDT** | 55.6 | 17.0 | 46.0 | 30.3 | 68.5 | 47.0 | 0.0341 | 87.2k$ | -0.6% | 35.3 | 45.4% | macd_bullish_cross|downtrend |
-| 10 | **STEEMUSDT** | 55.5 | 17.0 | 37.0 | 25.2 | 59.5 | 47.0 | 0.0364 | 123.0k$ | -0.5% | 37.5 | 51.6% | downtrend |
-| 11 | **RLCUSDT** | 55.5 | 17.0 | 28.0 | 20.5 | 43.0 | 47.0 | 0.2938 | 186.5k$ | -2.8% | 42.7 | 76.5% | death_cross |
-| 12 | **ASTRUSDT** | 55.4 | 17.0 | 28.0 | 30.3 | 55.0 | 47.0 | 0.003496 | 89.3k$ | -1.7% | 29.9 | 55.2% | macd_bullish_cross|downtrend |
-| 13 | **NEWTUSDT** | 55.4 | 17.0 | 19.0 | 25.2 | 68.5 | 47.0 | 0.0278 | 71.1k$ | -2.8% | 32.5 | 46.3% | downtrend |
-| 14 | **KNCUSDT** | 55.3 | 17.0 | 28.0 | 30.3 | 59.5 | 47.0 | 0.0820 | 82.4k$ | -0.7% | 37.1 | 50.4% | macd_bullish_cross|downtrend |
-| 15 | **LAZIOUSDT** | 55.2 | 17.0 | 55.0 | 55.1 | 68.5 | 47.0 | 0.2510 | 243.7k$ | -2.7% | 36.8 | 45.4% | macd_bullish_cross|doji_4h |
-| 16 | **POWRUSDT** | 55.2 | 17.0 | 55.0 | 24.4 | 59.5 | 47.0 | 0.0389 | 154.8k$ | -4.2% | 47.0 | 54.7% | double_top_90d |
-| 17 | **AIUSDT** | 55.2 | 17.0 | 19.0 | 30.3 | 55.0 | 47.0 | 0.0100 | 133.0k$ | -2.0% | 28.6 | 56.3% | macd_bullish_cross|downtrend |
-| 18 | **BANDUSDT** | 55.2 | 17.0 | 19.0 | 25.2 | 55.0 | 47.0 | 0.1189 | 29.9k$ | -2.9% | 29.8 | 53.5% | downtrend |
-| 19 | **ONTUSDT** | 55.1 | 17.0 | 28.0 | 30.3 | 55.0 | 47.0 | 0.0296 | 67.4k$ | -0.9% | 35.3 | 57.4% | macd_bullish_cross|downtrend|doji_4h |
-| 20 | **SXTUSDT** | 55.0 | 17.0 | 46.0 | 50.0 | 58.0 | 57.5 | 0.006400 | 769.1k$ | -7.2% | 34.5 | 34.8% | — |
+| 1 | **XNOUSDT** | 57.1 | 17.0 | 19.0 | 24.5 | 68.5 | 47.0 | 0.2230 | 42.1k$ | -3.0% | 30.2 | 42.8% | rsi_bullish_divergence|downtrend |
+| 2 | **BNTUSDT** | 56.5 | 17.0 | 19.0 | 50.0 | 47.0 | 47.0 | 0.1767 | 76.8k$ | -6.5% | 29.5 | 51.3% | — |
+| 3 | **REQUSDT** | 56.3 | 17.0 | 28.0 | 29.3 | 68.5 | 47.0 | 0.0344 | 29.4k$ | -1.1% | 36.2 | 45.4% | macd_bullish_cross|downtrend |
+| 4 | **ARPAUSDT** | 56.2 | 17.0 | 19.0 | 50.0 | 68.5 | 47.0 | 0.006390 | 71.5k$ | -7.3% | 32.1 | 47.7% | — |
+| 5 | **ASTRUSDT** | 56.2 | 17.0 | 19.0 | 24.5 | 55.0 | 47.0 | 0.003343 | 117.3k$ | -5.8% | 27.3 | 56.5% | rsi_bullish_divergence|downtrend |
+| 6 | **SOLVUSDT** | 56.1 | 17.0 | 36.0 | 29.3 | 68.5 | 47.0 | 0.003344 | 161.8k$ | -4.9% | 37.6 | 38.1% | macd_bullish_cross|downtrend |
+| 7 | **BTTCUSDT** | 55.9 | 17.0 | 64.0 | 50.0 | 77.5 | 47.0 | 0.000000 | 148.0k$ | 0.0% | 67.3 | 30.8% | doji_4h |
+| 8 | **SIGNUSDT** | 55.9 | 17.0 | 37.0 | 50.0 | 68.5 | 57.5 | 0.008670 | 613.5k$ | -1.3% | 49.4 | 48.0% | — |
+| 9 | **BANDUSDT** | 55.8 | 17.0 | 19.0 | 24.5 | 55.0 | 47.0 | 0.1147 | 69.7k$ | -4.7% | 28.3 | 55.1% | downtrend |
+| 10 | **ANKRUSDT** | 55.7 | 17.0 | 19.0 | 24.5 | 55.0 | 47.0 | 0.002410 | 67.0k$ | -5.9% | 27.2 | 53.8% | rsi_bullish_divergence|downtrend |
+| 11 | **ONTUSDT** | 55.7 | 17.0 | 19.0 | 30.3 | 55.0 | 47.0 | 0.0284 | 118.3k$ | -6.1% | 32.3 | 57.4% | downtrend|hammer_4h |
+| 12 | **KNCUSDT** | 55.6 | 17.0 | 19.0 | 29.3 | 59.5 | 47.0 | 0.0791 | 118.3k$ | -5.4% | 33.6 | 50.4% | macd_bullish_cross|downtrend |
+| 13 | **RLCUSDT** | 55.6 | 17.0 | 28.0 | 19.5 | 43.0 | 47.0 | 0.2730 | 197.6k$ | -7.0% | 37.2 | 76.5% | death_cross |
+| 14 | **USUALUSDT** | 55.5 | 17.0 | 28.0 | 50.0 | 68.5 | 47.0 | 0.009440 | 489.4k$ | -1.6% | 39.7 | 43.2% | doji_4h |
+| 15 | **ENJUSDT** | 55.4 | 17.0 | 19.0 | 29.3 | 55.0 | 47.0 | 0.0150 | 158.4k$ | -6.2% | 32.0 | 55.8% | macd_bullish_cross|downtrend|doji_4h |
+| 16 | **POWRUSDT** | 55.3 | 17.0 | 28.0 | 50.0 | 59.5 | 47.0 | 0.0381 | 65.2k$ | -3.3% | 44.3 | 54.7% | — |
+| 17 | **BARUSDT** | 55.2 | 17.0 | 28.0 | 54.8 | 71.0 | 57.5 | 0.1680 | 917.9k$ | 1.2% | 37.0 | 45.3% | macd_bullish_cross|doji_4h |
+| 18 | **MASKUSDT** | 55.1 | 17.0 | 19.0 | 24.5 | 55.0 | 57.5 | 0.2180 | 536.7k$ | -4.4% | 27.4 | 56.7% | downtrend |
+| 19 | **MBLUSDT** | 55.0 | 17.0 | 37.0 | 50.0 | 65.5 | 47.0 | 0.000493 | 282.8k$ | -3.7% | 39.2 | 55.2% | doji_4h |
+| 20 | **API3USDT** | 54.9 | 17.0 | 19.0 | 50.0 | 55.0 | 47.0 | 0.1382 | 355.1k$ | -6.2% | 31.7 | 60.2% | — |
 
 
 ## Analyse de patterns — signaux techniques
@@ -182,104 +182,103 @@ _Profil construit sur **6630 observations pré-explosion** (396 tokens analysés
 
 | Metrique | Valeur |
 |---|---|
-| Tokens avec biais haussier | **94** |
-| Tokens avec biais baissier | **179** |
-| Tokens mixtes / neutres | 228 |
-| Total signaux haussiers detectes | 277 |
-| Total signaux baissiers detectes | 388 |
+| Tokens avec biais haussier | **88** |
+| Tokens avec biais baissier | **187** |
+| Tokens mixtes / neutres | 226 |
+| Total signaux haussiers detectes | 246 |
+| Total signaux baissiers detectes | 357 |
 
 ### Setups haussiers les plus confluents
 
 | Symbol | Tier | Score | Signaux haussiers | Signaux baissiers | Patterns detectes | Support 90j | Prix actuel |
 |---|---|---|---|---|---|---|---|
-| **YGGUSDT** | Speculative | 49.5 | +3 | -1 | Croisement MACD haussier, Engulfing haussier 4h, Morning star 4h | 0.0185 | 0.0184 |
-| **ONDOUSDT** | Etabli | 56.7 | +2 | -0 | Divergence RSI haussiere, Croisement MACD haussier | 0.2456 | 0.2137 |
-| **SENTUSDT** | Mid | 56.3 | +2 | -1 | Croisement MACD haussier, Structure haussiere (HH+HL) | 0.0167 | 0.0266 |
-| **ACHUSDT** | Speculative | 54.6 | +2 | -0 | Divergence RSI haussiere, Croisement MACD haussier | 0.003241 | 0.002890 |
-| **KMNOUSDT** | Mid | 54.5 | +2 | -1 | Divergence RSI haussiere, Croisement MACD haussier | 0.0206 | 0.0181 |
-| **IMXUSDT** | Mid | 54.2 | +2 | -1 | Divergence RSI haussiere, Croisement MACD haussier | 0.0798 | 0.0690 |
-| **SUSHIUSDT** | Mid | 52.5 | +2 | -0 | Croisement MACD haussier, Engulfing haussier 4h | 0.1334 | 0.1294 |
-| **CHZUSDT** | Mid | 51.2 | +2 | -0 | Divergence RSI haussiere, Croisement MACD haussier | 0.007708 | 0.006690 |
-| **CITYUSDT** | Speculative | 51.0 | +2 | -1 | Croisement MACD haussier, Engulfing haussier 4h | 0.1942 | 0.1870 |
-| **CRVUSDT** | Mid | 49.8 | +2 | -1 | Divergence RSI haussiere, Croisement MACD haussier | 0.1471 | 0.1252 |
+| **MOVEUSDT** | Speculative | 45.7 | +3 | -0 | Divergence RSI haussiere, Croisement MACD haussier, Marteau 4h | 0.003911 | 0.003506 |
+| **SOLUSDT** | Etabli | 57.6 | +2 | -1 | Divergence RSI haussiere, Croisement MACD haussier | 61.62 | 55.33 |
+| **SUNUSDT** | Mid | 57.4 | +2 | -1 | Croisement MACD haussier, Marteau 4h | 0.0134 | 0.0132 |
+| **ATOMUSDT** | Etabli | 57.0 | +2 | -1 | Divergence RSI haussiere, Croisement MACD haussier | 1.05 | 0.9360 |
+| **TRXUSDT** | Etabli | 56.9 | +2 | -1 | Croisement MACD haussier, Morning star 4h | 0.2776 | 0.2795 |
+| **TAOUSDT** | Etabli | 56.8 | +2 | -0 | Divergence RSI haussiere, Croisement MACD haussier | 157.78 | 142.50 |
+| **DASHUSDT** | Mid | 56.7 | +2 | -0 | Divergence RSI haussiere, Croisement MACD haussier | 30.14 | 26.41 |
+| **VTHOUSDT** | Mid | 55.5 | +2 | -1 | Divergence RSI haussiere, Croisement MACD haussier | 0.000358 | 0.000317 |
+| **RSRUSDT** | Mid | 54.0 | +2 | -0 | Divergence RSI haussiere, Croisement MACD haussier | 0.001074 | 0.000949 |
+| **ACMUSDT** | Speculative | 53.8 | +2 | -1 | Croisement MACD haussier, Morning star 4h | 0.1798 | 0.1740 |
 
 ### Setups baissiers les plus confluents
 
 | Symbol | Tier | Score | Signaux baissiers | Signaux haussiers | Patterns detectes | Resistance 90j | Prix actuel |
 |---|---|---|---|---|---|---|---|
-| **NEARUSDT** | Etabli | 56.2 | -3 | +0 | Croisement MACD baissier, Structure baissiere (LH+LL), Evening star 4h | 5.26 | 2.50 |
-| **PEPEUSDT** | Etabli | 50.8 | -3 | +1 | Double sommet 90j, Structure baissiere (LH+LL), Evening star 4h | 0.000005 | 0.000004 |
-| **TSTUSDT** | Speculative | 47.1 | -3 | +1 | Double sommet 90j, Structure baissiere (LH+LL), Etoile filante 4h | 0.0183 | 0.009350 |
-| **0GUSDT** | Mid | 43.7 | -3 | +0 | Structure baissiere (LH+LL), Engulfing baissier 4h, Evening star 4h | 0.2907 | 0.0777 |
-| **ADAUSDT** | Etabli | 57.1 | -2 | +1 | Structure baissiere (LH+LL), Engulfing baissier 4h | 0.2545 | 0.1234 |
-| **GENIUSUSDT** | Mid | 57.0 | -2 | +0 | Double sommet 90j, Structure baissiere (LH+LL) | 0.3501 | 0.2610 |
-| **GMXUSDT** | Mid | 56.7 | -2 | +0 | Double sommet 90j, Structure baissiere (LH+LL) | 8.75 | 7.00 |
-| **VTHOUSDT** | Mid | 56.4 | -2 | +1 | Death Cross MA50/200, Structure baissiere (LH+LL) | 0.000740 | 0.000334 |
-| **AWEUSDT** | Mid | 56.2 | -2 | +1 | Double sommet 90j, Structure baissiere (LH+LL) | 0.0706 | 0.0402 |
-| **ETHFIUSDT** | Mid | 55.6 | -2 | +0 | Death Cross MA50/200, Structure baissiere (LH+LL) | 0.7478 | 0.3497 |
+| **GENIUSUSDT** | Mid | 57.6 | -3 | +0 | Croisement MACD baissier, Double sommet 90j, Structure baissiere (LH+LL) | 0.3501 | 0.2404 |
+| **GMXUSDT** | Mid | 57.2 | -2 | +0 | Double sommet 90j, Structure baissiere (LH+LL) | 8.75 | 6.57 |
+| **DCRUSDT** | Mid | 56.7 | -2 | +0 | Bear flag, Structure baissiere (LH+LL) | 18.32 | 9.19 |
+| **AAVEUSDT** | Etabli | 56.7 | -2 | +0 | Death Cross MA50/200, Structure baissiere (LH+LL) | 169.92 | 84.79 |
+| **QTUMUSDT** | Mid | 56.5 | -2 | +0 | Bear flag, Structure baissiere (LH+LL) | 1.00 | 0.5400 |
+| **GRTUSDT** | Mid | 56.0 | -2 | +0 | Croisement MACD baissier, Structure baissiere (LH+LL) | 0.0289 | 0.0134 |
+| **BNBUSDT** | Etabli | 55.0 | -2 | +1 | Bear flag, Structure baissiere (LH+LL) | 778.74 | 433.76 |
+| **AWEUSDT** | Mid | 54.9 | -2 | +1 | Double sommet 90j, Structure baissiere (LH+LL) | 0.0706 | 0.0391 |
+| **PEPEUSDT** | Etabli | 54.5 | -2 | +0 | Double sommet 90j, Structure baissiere (LH+LL) | 0.000005 | 0.000003 |
+| **DOTUSDT** | Etabli | 54.4 | -2 | +0 | Double sommet 90j, Structure baissiere (LH+LL) | 1.23 | 0.5350 |
 
 ### Signaux contradictoires (mixtes) — a surveiller
 
 | Symbol | Tier | Bull | Bear | Patterns |
 |---|---|---|---|---|
-| **SUNUSDT** | Mid | +1 | -1 | Croisement MACD haussier, Evening star 4h |
-| **BNBUSDT** | Etabli | +1 | -1 | Croisement MACD haussier, Structure baissiere (LH+LL) |
-| **SOLUSDT** | Etabli | +1 | -1 | Croisement MACD haussier, Structure baissiere (LH+LL) |
-| **NEXOUSDT** | Etabli | +1 | -1 | Croisement MACD haussier, Structure baissiere (LH+LL) |
-| **ATOMUSDT** | Etabli | +1 | -1 | Croisement MACD haussier, Structure baissiere (LH+LL) |
+| **LINKUSDT** | Etabli | +1 | -1 | Divergence RSI haussiere, Structure baissiere (LH+LL) |
+| **ADAUSDT** | Etabli | +1 | -1 | Divergence RSI haussiere, Structure baissiere (LH+LL), Doji 4h |
 | **BTCUSDT** | Etabli | +1 | -1 | Croisement MACD haussier, Structure baissiere (LH+LL) |
-| **RENDERUSDT** | Etabli | +1 | -1 | Croisement MACD haussier, Structure baissiere (LH+LL), Doji 4h |
-| **QTUMUSDT** | Mid | +1 | -1 | Croisement MACD haussier, Structure baissiere (LH+LL) |
+| **POLUSDT** | Etabli | +1 | -1 | Divergence RSI haussiere, Structure baissiere (LH+LL), Doji 4h |
+| **ARBUSDT** | Etabli | +1 | -1 | Divergence RSI haussiere, Structure baissiere (LH+LL), Doji 4h |
+| **RENDERUSDT** | Etabli | +1 | -1 | Divergence RSI haussiere, Structure baissiere (LH+LL) |
+| **XNOUSDT** | Speculative | +1 | -1 | Divergence RSI haussiere, Structure baissiere (LH+LL) |
+| **DGBUSDT** | Mid | +1 | -1 | Divergence RSI haussiere, Structure baissiere (LH+LL) |
 
 ### Detail des 8 setups les plus confluents
 
-**PEPEUSDT** (Etabli) — Score 50.8 — RSI 49.6 — Prix 0.000004 — Vol 24h 15.81M$
-  - Haussiers : Rebond sur support
-  - Baissiers : Double sommet 90j, Structure baissiere (LH+LL), Evening star 4h
-  - Support 90j : 0.000003
-  - Resistance 90j : 0.000005
+**ETHFIUSDT** (Mid) — Score 56.0 — RSI 29.4 — Prix 0.3285 — Vol 24h 2.40M$
+  - Haussiers : Divergence RSI haussiere, Croisement MACD haussier
+  - Baissiers : Death Cross MA50/200, Structure baissiere (LH+LL)
+  - Support 90j : 0.3790
+  - Resistance 90j : 0.7478
 
-**YGGUSDT** (Speculative) — Score 49.5 — RSI 43.1 — Prix 0.0184 — Vol 24h 124.1k$
-  - Haussiers : Croisement MACD haussier, Engulfing haussier 4h, Morning star 4h
-  - Baissiers : Structure baissiere (LH+LL)
-  - Support 90j : 0.0185
-  - Resistance 90j : 0.0279
-
-**TSTUSDT** (Speculative) — Score 47.1 — RSI 42.2 — Prix 0.009350 — Vol 24h 249.2k$
-  - Haussiers : Croisement MACD haussier
-  - Baissiers : Double sommet 90j, Structure baissiere (LH+LL), Etoile filante 4h
-  - Support 90j : 0.009457
+**TSTUSDT** (Speculative) — Score 42.4 — RSI 49.9 — Prix 0.0100 — Vol 24h 3.44M$
+  - Haussiers : Engulfing haussier 4h, Morning star 4h
+  - Baissiers : Double sommet 90j, Structure baissiere (LH+LL)
+  - Support 90j : 0.009411
   - Resistance 90j : 0.0183
 
-**PORTOUSDT** (Speculative) — Score 40.5 — RSI 52.0 — Prix 0.3200 — Vol 24h 3.05M$
-  - Haussiers : Croisement MACD haussier, Rebond sur support
-  - Baissiers : Double sommet 90j, Structure baissiere (LH+LL)
-  - Support 90j : 0.2815
-  - Resistance 90j : 0.4748
+**SOLUSDT** (Etabli) — Score 57.6 — RSI 29.2 — Prix 55.33 — Vol 24h 178.64M$
+  - Haussiers : Divergence RSI haussiere, Croisement MACD haussier
+  - Baissiers : Structure baissiere (LH+LL)
+  - Support 90j : 61.62
+  - Resistance 90j : 119.00
 
-**IBMBUSDT** (Speculative) — Score 0.0 — RSI 62.8 — Prix 275.72 — Vol 24h 19.3k$
-  - Haussiers : Double fond 90j, Bull flag
-  - Baissiers : Test de resistance, Structure baissiere (LH+LL)
-  - Support 90j : 223.50
-  - Resistance 90j : 268.98
+**GENIUSUSDT** (Mid) — Score 57.6 — RSI 36.3 — Prix 0.2404 — Vol 24h 238.9k$
+  - Baissiers : Croisement MACD baissier, Double sommet 90j, Structure baissiere (LH+LL)
+  - Support 90j : 0.2543
+  - Resistance 90j : 0.3501
 
-**ADAUSDT** (Etabli) — Score 57.1 — RSI 30.5 — Prix 0.1234 — Vol 24h 5.57M$
-  - Haussiers : Croisement MACD haussier
-  - Baissiers : Structure baissiere (LH+LL), Engulfing baissier 4h
-  - Support 90j : 0.1328
-  - Resistance 90j : 0.2545
+**SUNUSDT** (Mid) — Score 57.4 — RSI 36.9 — Prix 0.0132 — Vol 24h 166.8k$
+  - Haussiers : Croisement MACD haussier, Marteau 4h
+  - Baissiers : Bear flag
+  - Support 90j : 0.0134
+  - Resistance 90j : 0.0172
 
-**VTHOUSDT** (Mid) — Score 56.4 — RSI 33.2 — Prix 0.000334 — Vol 24h 176.5k$
-  - Haussiers : Croisement MACD haussier
-  - Baissiers : Death Cross MA50/200, Structure baissiere (LH+LL)
-  - Support 90j : 0.000369
-  - Resistance 90j : 0.000740
+**ATOMUSDT** (Etabli) — Score 57.0 — RSI 28.7 — Prix 0.9360 — Vol 24h 1.44M$
+  - Haussiers : Divergence RSI haussiere, Croisement MACD haussier
+  - Baissiers : Structure baissiere (LH+LL)
+  - Support 90j : 1.05
+  - Resistance 90j : 1.85
 
-**SENTUSDT** (Mid) — Score 56.3 — RSI 63.9 — Prix 0.0266 — Vol 24h 1.43M$
-  - Haussiers : Croisement MACD haussier, Structure haussiere (HH+HL)
-  - Baissiers : Divergence RSI baissiere
-  - Support 90j : 0.0167
-  - Resistance 90j : 0.0254
+**TRXUSDT** (Etabli) — Score 56.9 — RSI 44.7 — Prix 0.2795 — Vol 24h 22.97M$
+  - Haussiers : Croisement MACD haussier, Morning star 4h
+  - Baissiers : Bear flag
+  - Support 90j : 0.2776
+  - Resistance 90j : 0.3403
+
+**VTHOUSDT** (Mid) — Score 55.5 — RSI 29.8 — Prix 0.000317 — Vol 24h 176.6k$
+  - Haussiers : Divergence RSI haussiere, Croisement MACD haussier
+  - Baissiers : Death Cross MA50/200
+  - Support 90j : 0.000358
+  - Resistance 90j : 0.000733
 
 
 ## Suspects
@@ -287,4 +286,4 @@ Aucun token flaggé SUSPECT lors de ce run.
 
 
 ---
-_Méthodologie complète : voir `methodology.md`. CSV brut : `data/computed/scores.csv` (généré le 2026-12-13 22:42 UTC)._
+_Méthodologie complète : voir `methodology.md`. CSV brut : `data/computed/scores.csv` (généré le 2026-12-15 03:22 UTC)._
