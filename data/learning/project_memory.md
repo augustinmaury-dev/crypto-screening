@@ -1,5 +1,5 @@
 # Mémoire du Projet Crypto Screening
-*Dernière mise à jour : 17 déc 2026*
+*Dernière mise à jour : 18 déc 2026*
 
 ---
 
@@ -19,12 +19,12 @@ Depuis le 12/10/2026, je fais aussi une **prévision à 30 jours** (section 🗓
 
 ### Régime de marché : 🌱 Altseason en formation
 
-- **Indice altseason** : 77.0 sur 30 j, 58.6 sur 90 j (= % des 100 plus grosses altcoins qui ont fait mieux que BTC)
-- **BTC** : -28.6 % sur 30 j · **Tokens au-dessus de leur MA50** : 7.2 %
+- **Indice altseason** : 80.0 sur 30 j, 56.6 sur 90 j (= % des 100 plus grosses altcoins qui ont fait mieux que BTC)
+- **BTC** : -30.4 % sur 30 j · **Tokens au-dessus de leur MA50** : 7.9 %
 - *Échelle : indice 90 j ≥ 75 → 🚀 Altseason ; indice 30 j ≥ 75 → 🌱 Altseason en formation ; indice 30 j ≥ 60 → 🌤️ Altseason modérée ; ≤ 25 → saison Bitcoin.*
 - **Le « mode altseason » du classement est abandonné depuis le 11/11/2026.** Il ajoutait du momentum quand l'indice dépassait 60 : en réel, 51 % de réussite quand il était actif contre 68 % sinon. Sur 2,6 ans de cours, un indice élevé a été suivi des PIRES mois pour les altcoins : l'indice sert maintenant de thermomètre, plus à modifier le classement.
-- **Thermomètre (941 jours de cours) : Contexte défavorable aux altcoins.** Indice altseason à 65 % (tranche 60–75 %). Les 90 jours passés dans cette tranche ont été suivis, sur 30 j, d'une altcoin médiane à -14.6 % (BTC -3.9 %) ; 25 % des altcoins ont battu BTC (moyenne toutes périodes : 31 %).
-- **Taux de base à garder en tête :** sur 30 j, l'altcoin médiane fait -7.6 % et BTC +0.2 % ; seules 31 % des altcoins battent BTC (38 % sur 7 j). L'adversaire à battre, c'est BTC, pas « la médiane du marché ».
+- **Thermomètre (941 jours de cours) : Contexte défavorable aux altcoins.** Indice altseason à 73 % (tranche 60–75 %). Les 90 jours passés dans cette tranche ont été suivis, sur 30 j, d'une altcoin médiane à -14.6 % (BTC -3.9 %) ; 25 % des altcoins ont battu BTC (moyenne toutes périodes : 31 %).
+- **Taux de base à garder en tête :** sur 30 j, l'altcoin médiane fait -7.6 % et BTC +0.2 % ; seules 31 % des altcoins battent BTC (39 % sur 7 j). L'adversaire à battre, c'est BTC, pas « la médiane du marché ».
 
 ### Ma méthode aujourd'hui : mélange modèle + règle (`ml_blend`)
 
@@ -45,7 +45,7 @@ Depuis le 12/10/2026, je fais aussi une **prévision à 30 jours** (section 🗓
 - Ce qui compte le plus en ce moment : `catalyst_score` (−), `vol_30d_ann` (−), `pat_death_cross` (+), `pat_bear_flag` (−), `pat_double_bottom_90d` (+), `rsi_14` (+)
 
 **Signaux haussiers fiables (>50%) :** aucun ❌
-  → Meilleur signal haussier actuel : `squeeze_breakout` à 43.1%
+  → Meilleur signal haussier actuel : `squeeze_breakout` à 42.9%
 **Signaux baissiers fiables (>50%) :** 11 / 11
 
 **Mon top 20 quotidien, jugé à 7 j — toutes méthodes confondues depuis mai (ancienne formule incluse) :** 4305 prédictions mesurées — 37% ont monté, 52% ont battu la médiane du marché (50% = hasard)
@@ -63,34 +63,34 @@ Ce classement sert à réfléchir, pas à acheter : même un bon modèle se trom
 
 | Pattern | Hit rate | Échantillons | Tendance |
 |---------|----------|--------------|---------|
-| `death_cross` | 75.9% | 1159 | 📈 |
-| `double_top_90d` | 68.6% | 5738 | → |
-| `breakdown_30d` | 67.6% | 420 | → |
-| `downtrend` | 67.6% | 28350 | → |
-| `evening_star_4h` | 66.4% | 1441 | → |
-| `bearish_engulfing_4h` | 65.9% | 1678 | → |
-| `shooting_star_4h` | 61.2% | 467 | → |
-| `macd_bearish_cross` | 58.3% | 12022 | → |
-| `rsi_bearish_divergence` | 57.2% | 2098 | → |
+| `death_cross` | 76.1% | 1189 | 📈 |
+| `double_top_90d` | 68.7% | 5760 | → |
+| `breakdown_30d` | 68.1% | 432 | → |
+| `downtrend` | 67.7% | 28635 | → |
+| `evening_star_4h` | 66.4% | 1444 | → |
+| `bearish_engulfing_4h` | 65.7% | 1705 | → |
+| `shooting_star_4h` | 61.4% | 474 | → |
+| `macd_bearish_cross` | 58.4% | 12087 | → |
+| `rsi_bearish_divergence` | 57.3% | 2102 | → |
 | `bear_flag` | 54.1% | 719 | → |
-| `resistance_test` | 53.0% | 3079 | → |
+| `resistance_test` | 53.0% | 3092 | → |
 
 ### Signaux haussiers (>50% = le signal prédit correctement la hausse)
 
 | Pattern | Hit rate | Échantillons | Tendance |
 |---------|----------|--------------|---------|
-| `squeeze_breakout` | 43.1% | 722 | → |
-| `double_bottom_90d` | 41.8% | 2987 | → |
-| `uptrend` | 39.3% | 18669 | → |
-| `hammer_4h` | 37.5% | 467 | → |
-| `support_bounce` | 37.2% | 3585 | → |
-| `macd_bullish_cross` | 35.7% | 13385 | → |
-| `bull_flag` | 35.4% | 426 | → |
+| `squeeze_breakout` | 42.9% | 728 | → |
+| `double_bottom_90d` | 41.8% | 2989 | → |
+| `uptrend` | 39.3% | 18685 | → |
+| `hammer_4h` | 37.4% | 468 | → |
+| `support_bounce` | 37.2% | 3592 | → |
+| `bull_flag` | 35.6% | 427 | → |
+| `macd_bullish_cross` | 35.6% | 13420 | → |
 | `breakout_30d` | 33.9% | 669 | → |
-| `bullish_engulfing_4h` | 33.8% | 2044 | → |
-| `morning_star_4h` | 31.2% | 1368 | 📉 |
-| `golden_cross` | 30.7% | 1590 | → |
-| `rsi_bullish_divergence` | 27.9% | 5237 | → |
+| `bullish_engulfing_4h` | 33.8% | 2053 | → |
+| `morning_star_4h` | 31.2% | 1372 | → |
+| `golden_cross` | 30.7% | 1591 | → |
+| `rsi_bullish_divergence` | 27.5% | 5411 | → |
 
 ---
 
@@ -142,7 +142,7 @@ Ce classement sert à réfléchir, pas à acheter : même un bon modèle se trom
 | 10 déc 2026 | **TAO** | 56% | 144.8 | +10.6% | ✅ +10.8pp | … |
 | 10 déc 2026 | **XNO** | 56% | 0.228 | -4.4% | ❌ -4.2pp | … |
 
-**107 prédictions en attente de résultat (< 7 jours).**
+**127 prédictions en attente de résultat (< 7 jours).**
 
 ---
 
@@ -165,11 +165,11 @@ Ce classement sert à réfléchir, pas à acheter : même un bon modèle se trom
 
 | # | Token | Tier | Perf 30 j | Score principal | Exit risk |
 |---|-------|------|-----------|-----------------|-----------|
-| 1 | **BTTC** | Speculative | +19% | 56.3% | ⚠️ 8 |
+| 1 | **BTTC** | Speculative | +19% | 56.0% | ⚠️ 6 |
 
 *Exit risk élevé = surachat / essoufflement possible. Un leader peut perdre 30 % en quelques jours.*
 
-**Écartés aujourd'hui — « 2e vague »** (déjà +100 % ou plus dans les 6 mois avant la hausse actuelle) : SENT. *Sur 2 ans de données, ces leaders n'ont battu le marché que 43 % du temps à 7 j (32 % à 30 j), contre 50 % / 51 % pour les leaders dans leur 1re hausse.*
+**Écartés aujourd'hui — « 2e vague »** (déjà +100 % ou plus dans les 6 mois avant la hausse actuelle) : DODO, LISTA, SENT. *Sur 2 ans de données, ces leaders n'ont battu le marché que 43 % du temps à 7 j (32 % à 30 j), contre 50 % / 51 % pour les leaders dans leur 1re hausse.*
 
 ---
 
@@ -177,34 +177,34 @@ Ce classement sert à réfléchir, pas à acheter : même un bon modèle se trom
 
 *Même principe que le score à 7 j, sur 30 j : variables techniques → apprentissage sur ~1000 jours de cours Binance → analyse des erreurs. Chaque jour, le modèle appris et une règle simple (« peu volatil + gros volume ») sont testés sur les 120 derniers jours déjà mesurables ; le meilleur est utilisé (mélange des deux s'ils sont proches). La probabilité affichée découle du **rang** du token : c'est le taux de réussite **réellement observé** pour ce niveau de classement (courbe lissée rang → réussite, ajustée sur les 120 jours de test). Deux tokens voisins dans le classement ont donc des probabilités voisines (≈ 0,1 pt d'écart par rang) : c'est voulu, ce n'est pas une sortie brute du modèle.*
 
-**Méthode du jour : règle simple (peu volatil + gros volume)** — auto-évaluation du 2026-07-21 au 2026-11-17 (120 jours jamais vus) :
+**Méthode du jour : mélange modèle + règle** — auto-évaluation du 2026-07-22 au 2026-11-18 (120 jours jamais vus) :
 
 | Candidat | Top 20 bat le marché à 30 j | Corrélation de rang |
 |---|---|---|
-| Modèle appris | 67% | +0.215 |
-| Règle simple ✅ | 70% | +0.201 |
-| Mélange | 71% | +0.229 |
+| Modèle appris | 68% | +0.217 |
+| Règle simple | 70% | +0.203 |
+| Mélange ✅ | 70% | +0.230 |
 
-⚠️ Sur cette période, le token médian a fait **-3.8 %** en 30 j et seuls **38%** des tokens ont fini en hausse : « battre le marché » peut vouloir dire « perdre moins ».
+⚠️ Sur cette période, le token médian a fait **-4.9 %** en 30 j et seuls **38%** des tokens ont fini en hausse : « battre le marché » peut vouloir dire « perdre moins ».
 
-Ce qui compte le plus à 30 j : `vol90` (−), `vol30` (−), `size` (+), `vtrend` (−), `pma200` (+), `r90` (+)
+Ce qui compte le plus à 30 j : `vol90` (−), `vol30` (−), `size` (+), `vtrend` (−), `r90` (+), `pma200` (+)
 
-**Suivi réel (jugé à 30 j)** : 747 prédictions — **69% ont battu le marché**, 6% ont monté, return médian -25.2 %.
+**Suivi réel (jugé à 30 j)** : 767 prédictions — **69% ont battu le marché**, 7% ont monté, return médian -25.1 %.
 
 | # | Token | Tier | Prob. de battre le marché à 30 j | Score 7 j | Perf 30 j passée |
 |---|---|---|---|---|---|
 | 1 | **TRX** | Etabli | 71 % | 58.0 % | -9 % |
-| 2 | **XRP** | Etabli | 71 % | 58.0 % | -20 % |
-| 3 | **LINK** | Etabli | 71 % | 56.0 % | -18 % |
-| 4 | **ADA** | Etabli | 70 % | 57.6 % | -16 % |
-| 5 | **AVAX** | Etabli | 70 % | 53.7 % | -16 % |
-| 6 | **ETH** | Etabli | 70 % | 57.7 % | -19 % |
-| 7 | **SUI** | Etabli | 70 % | 57.7 % | -22 % |
-| 8 | **POL** | Etabli | 70 % | 57.9 % | -28 % |
-| 9 | **ONDO** | Etabli | 70 % | 57.4 % | -31 % |
-| 10 | **HYPE** | Etabli | 70 % | 57.8 % | -3 % |
-| 11 | **JST** | Etabli | 69 % | 57.9 % | +13 % |
-| 12 | **ARB** | Etabli | 69 % | 57.3 % | -21 % |
+| 2 | **XRP** | Etabli | 71 % | 57.9 % | -23 % |
+| 3 | **ETH** | Etabli | 71 % | 57.8 % | -19 % |
+| 4 | **SOL** | Etabli | 71 % | 57.8 % | -25 % |
+| 5 | **BTC** | Etabli | 70 % | 57.5 % | -30 % |
+| 6 | **BNB** | Etabli | 70 % | 57.7 % | -26 % |
+| 7 | **DOGE** | Etabli | 70 % | 57.7 % | -23 % |
+| 8 | **ADA** | Etabli | 70 % | 57.9 % | -17 % |
+| 9 | **HYPE** | Etabli | 70 % | 57.7 % | -3 % |
+| 10 | **SUI** | Etabli | 70 % | 57.7 % | -22 % |
+| 11 | **JST** | Etabli | 70 % | 58.0 % | +11 % |
+| 12 | **POL** | Etabli | 70 % | 57.8 % | -29 % |
 
 ---
 
@@ -246,7 +246,6 @@ Ce qui compte le plus à 30 j : `vol90` (−), `vol30` (−), `size` (+), `vtren
 
 | Date | Régime | Indice altseason 30 j | BTC 30 j | Top tokens |
 |------|--------|-----------------------|----------|-----------|
-| 15 nov 2026 | 🟠 Bitcoin domine (court terme) | 14 | -21.2% | JST, ETH, DOGE |
 | 16 nov 2026 | 🟠 Bitcoin domine (court terme) | 18 | -20.8% | JST, HBAR, XLM |
 | 17 nov 2026 | 🟠 Bitcoin domine (court terme) | 24 | -22.2% | JST, BNB, ETH |
 | 18 nov 2026 | 🟡 Neutre | 29 | -23.3% | JST, BNB, NEXO |
@@ -276,16 +275,17 @@ Ce qui compte le plus à 30 j : `vol90` (−), `vol30` (−), `size` (+), `vtren
 | 15 déc 2026 | 🌤️ Altseason modérée | 73 | -30.3% | LINK, ADA, JST |
 | 16 déc 2026 | 🌱 Altseason en formation | 78 | -30.6% | JST, TRX, HYPE |
 | 17 déc 2026 | 🌱 Altseason en formation | 77 | -28.6% | TRX, XRP, JST |
+| 18 déc 2026 | 🌱 Altseason en formation | 80 | -30.4% | JST, TRX, SUN |
 
 *Avant le 26/09/2026, le régime était déduit de la bull_prob de BTC (ancienne formule).*
 
 ### Évolution des patterns clés
 
-**`bear_flag`** (baissier) : 85.1% (17 août 2026) → 54.1% (17 déc 2026) — -31.0% 📉
-**`rsi_bullish_divergence`** (haussier) : 36.6% (17 août 2026) → 27.9% (17 déc 2026) — -8.7% 📉
-**`downtrend`** (baissier) : 69.3% (17 août 2026) → 67.6% (17 déc 2026) — -1.7% →
-**`squeeze_breakout`** (haussier) : 23.8% (17 août 2026) → 43.1% (17 déc 2026) — +19.3% 📈
-**`rsi_bearish_divergence`** (baissier) : 75.4% (17 août 2026) → 57.2% (17 déc 2026) — -18.2% 📉
+**`bear_flag`** (baissier) : 85.1% (17 août 2026) → 54.1% (18 déc 2026) — -31.0% 📉
+**`rsi_bullish_divergence`** (haussier) : 36.6% (17 août 2026) → 27.5% (18 déc 2026) — -9.1% 📉
+**`downtrend`** (baissier) : 69.3% (17 août 2026) → 67.7% (18 déc 2026) — -1.6% →
+**`squeeze_breakout`** (haussier) : 23.8% (17 août 2026) → 42.9% (18 déc 2026) — +19.1% 📈
+**`rsi_bearish_divergence`** (baissier) : 75.4% (17 août 2026) → 57.3% (18 déc 2026) — -18.1% 📉
 
 ### Ce que ça signifie
 
@@ -296,13 +296,13 @@ Ce qui compte le plus à 30 j : `vol90` (−), `vol30` (−), `size` (+), `vtren
 
 ## Le score composite est-il utile ?
 
-J'ai analysé **68973 paires (date, token)** pour mesurer si mon score composite prédit les returns à 14j.
+J'ai analysé **69414 paires (date, token)** pour mesurer si mon score composite prédit les returns à 14j.
 
 | Sous-score | Corrélation avec return 14j |
 |------------|---------------------------|
-| solidity | 0.0141 |
-| momentum | 0.0486 |
-| risk | 0.0371 |
+| solidity | 0.0131 |
+| momentum | 0.0498 |
+| risk | 0.0359 |
 | antiscam | 0.0000 |
 | signal | 0.0000 |
 
@@ -311,23 +311,23 @@ C'est pourquoi le score principal vient désormais d'un modèle appris (voir plu
 
 ---
 
-## Aujourd'hui — 17 déc 2026
+## Aujourd'hui — 18 déc 2026
 
-**Régime :** 🌱 Altseason en formation (indice altseason 30 j : 77.0)
+**Régime :** 🌱 Altseason en formation (indice altseason 30 j : 80.0)
 
 **Top 12 du jour** — score = probabilité de battre la médiane du marché sur 7 j (modèle : `ml_blend`) :
 
 | Token | Tier | Score | vs BTC | Exit risk | Catalyseurs |
 |-------|------|-------|--------|-----------|-------------|
-| **TRX** | Etabli | 58.0% | +0.4pp | 2 |  |
-| **XRP** | Etabli | 58.0% | +0.4pp | 2 |  |
-| **JST** | Etabli | 57.9% | +0.3pp | 2 |  |
-| **SUN** | Mid | 57.9% | +0.3pp | 2 |  |
-| **POL** | Etabli | 57.9% | +0.3pp | 2 |  |
-| **SHIB** | Etabli | 57.9% | +0.3pp | 2 |  |
-| **HYPE** | Etabli | 57.8% | +0.2pp | 2 | 🔥 Trending #5 sur CoinGecko |
-| **DOGE** | Etabli | 57.8% | +0.2pp | 2 |  |
-| **SOL** | Etabli | 57.8% | +0.2pp | 0 |  |
-| **BNB** | Etabli | 57.8% | +0.2pp | 0 |  |
-| **币安人生** | Etabli | 57.7% | +0.1pp | 2 |  |
-| **SUI** | Etabli | 57.7% | +0.1pp | 2 |  |
+| **JST** | Etabli | 58.0% | +0.5pp | 2 |  |
+| **TRX** | Etabli | 58.0% | +0.5pp | 2 |  |
+| **SUN** | Mid | 57.9% | +0.4pp | 2 |  |
+| **SHIB** | Etabli | 57.9% | +0.4pp | 2 |  |
+| **XRP** | Etabli | 57.9% | +0.4pp | 2 | 🔥 Trending #13 sur CoinGecko |
+| **ADA** | Etabli | 57.9% | +0.4pp | 2 |  |
+| **ETH** | Etabli | 57.8% | +0.3pp | 0 | 🔥 Trending #15 sur CoinGecko |
+| **POL** | Etabli | 57.8% | +0.3pp | 0 |  |
+| **SOL** | Etabli | 57.8% | +0.3pp | 2 | 🔥 Trending #11 sur CoinGecko |
+| **HYPE** | Etabli | 57.7% | +0.2pp | 2 |  |
+| **SUI** | Etabli | 57.7% | +0.2pp | 2 |  |
+| **BNB** | Etabli | 57.7% | +0.2pp | 2 |  |
