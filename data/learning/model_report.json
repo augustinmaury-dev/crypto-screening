@@ -1,5 +1,5 @@
 {
- "date": "20261220",
+ "date": "20261221",
  "horizon_days": 7,
  "target": "bat la médiane du marché",
  "model_used_today": "ml_blend",
@@ -10,7 +10,7 @@
  "alt_mode": "abandonné le 11/11/2026 (voir 06b_ml_score.py)",
  "coingecko_ranks_missing_today": false,
  "derivatives_excluded": {
-  "count": 110,
+  "count": 117,
   "tokens": [
    "AAOIB",
    "AAPLB",
@@ -48,7 +48,11 @@
    "DELLB",
    "DJTB",
    "DRAMB",
+   "EWJB",
+   "EWTB",
    "EWYB",
+   "EWZB",
+   "EWZSB",
    "FLNCB",
    "FWDIB",
    "GEVB",
@@ -64,12 +68,14 @@
    "INTCB",
    "INTWB",
    "IRENB",
+   "IWMB",
    "JPMB",
    "KORUB",
    "KSTRB",
    "LITEB",
    "LLYB",
    "MDBB",
+   "MELIB",
    "METAB",
    "MRNAB",
    "MRVLB",
@@ -81,6 +87,7 @@
    "NBISB",
    "NFLXB",
    "NOKB",
+   "NUB",
    "NVDAB",
    "ORCLB",
    "PAXG",
@@ -126,10 +133,9 @@
  },
  "already_exploded": {
   "rule": "hausse ≥ +100% sur 180 j",
-  "count_today": 138,
+  "count_today": 137,
   "leaders_removed_second_wave": [
-   "DODO",
-   "INIT"
+   "HOME"
   ]
  },
  "leaders": {
@@ -138,8 +144,8 @@
   "tokens": [
    {
     "symbol": "BTTC",
-    "ret_30d_pct": 22.6,
-    "dist_high_90d_pct": 2.6
+    "ret_30d_pct": 29.0,
+    "dist_high_90d_pct": 0.0
    }
   ]
  },
@@ -202,26 +208,26 @@
   }
  },
  "avoid_today": [
-  "ZIL",
-  "AT",
-  "THE",
-  "MMT",
+  "HUMA",
   "LUMIA",
+  "CFG",
+  "MMT",
+  "SOPH",
+  "BIGTIME",
   "EDEN",
-  "PORTO",
-  "WOO",
+  "SAPIEN",
   "PORTAL",
   "SHELL",
-  "SOPH",
-  "GNS",
-  "FOGO",
-  "MANTRA",
   "GLMR",
   "ROBO",
-  "BLUR",
+  "GNS",
+  "FOGO",
   "MOVR",
   "RESOLV",
-  "HEI"
+  "KAT",
+  "BLUR",
+  "HEI",
+  "MANTRA"
  ],
  "top_factors": [
   {
@@ -266,11 +272,11 @@
   }
  ],
  "regime": {
-  "alt_index_30d": 83.0,
-  "btc_ret_30d": -22.0,
-  "alt_index_90d": 51.5,
-  "btc_ret_90d": -45.3,
-  "breadth_ma50": 8.7,
+  "alt_index_30d": 80.0,
+  "btc_ret_30d": -25.1,
+  "alt_index_90d": 50.5,
+  "btc_ret_90d": -47.4,
+  "breadth_ma50": 7.4,
   "label": "Altseason en formation"
  }
 }
