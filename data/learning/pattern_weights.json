@@ -1,68 +1,58 @@
 {
+  "macd_bearish_cross": {
+    "weight": 1.284,
+    "hit_rate_14d": 0.571,
+    "samples": 13308
+  },
+  "squeeze_breakout": {
+    "weight": 0.714,
+    "hit_rate_14d": 0.428,
+    "samples": 747
+  },
+  "hammer_4h": {
+    "weight": 0.503,
+    "hit_rate_14d": 0.376,
+    "samples": 471
+  },
+  "evening_star_4h": {
+    "weight": 1.659,
+    "hit_rate_14d": 0.665,
+    "samples": 1465
+  },
   "double_top_90d": {
     "weight": 1.729,
     "hit_rate_14d": 0.682,
-    "samples": 5847
+    "samples": 5870
   },
-  "macd_bullish_cross": {
-    "weight": 0.425,
-    "hit_rate_14d": 0.356,
-    "samples": 13461
+  "double_bottom_90d": {
+    "weight": 0.673,
+    "hit_rate_14d": 0.418,
+    "samples": 2994
   },
   "morning_star_4h": {
     "weight": 0.246,
-    "hit_rate_14d": 0.311,
-    "samples": 1387
-  },
-  "evening_star_4h": {
-    "weight": 1.661,
-    "hit_rate_14d": 0.665,
-    "samples": 1461
+    "hit_rate_14d": 0.312,
+    "samples": 1390
   },
   "uptrend": {
     "weight": 0.572,
     "hit_rate_14d": 0.393,
-    "samples": 18756
+    "samples": 18770
   },
-  "bull_flag": {
-    "weight": 0.421,
-    "hit_rate_14d": 0.355,
-    "samples": 428
-  },
-  "golden_cross": {
-    "weight": 0.229,
-    "hit_rate_14d": 0.307,
-    "samples": 1591
-  },
-  "bullish_engulfing_4h": {
-    "weight": 0.367,
-    "hit_rate_14d": 0.342,
-    "samples": 2104
+  "rsi_bullish_divergence": {
+    "weight": 0.116,
+    "hit_rate_14d": 0.279,
+    "samples": 5490
   },
   "downtrend": {
-    "weight": 1.675,
-    "hit_rate_14d": 0.669,
-    "samples": 29800
-  },
-  "breakout_30d": {
-    "weight": 0.341,
-    "hit_rate_14d": 0.335,
-    "samples": 677
+    "weight": 1.674,
+    "hit_rate_14d": 0.668,
+    "samples": 30086
   },
   "resistance_test": {
-    "weight": 1.114,
-    "hit_rate_14d": 0.529,
-    "samples": 3129
-  },
-  "macd_bearish_cross": {
-    "weight": 1.283,
-    "hit_rate_14d": 0.571,
-    "samples": 13245
-  },
-  "support_bounce": {
-    "weight": 0.488,
-    "hit_rate_14d": 0.372,
-    "samples": 3619
+    "weight": 1.11,
+    "hit_rate_14d": 0.527,
+    "samples": 3136
   },
   "shooting_star_4h": {
     "weight": 1.446,
@@ -70,48 +60,58 @@
     "samples": 489
   },
   "bearish_engulfing_4h": {
-    "weight": 1.631,
+    "weight": 1.63,
     "hit_rate_14d": 0.658,
-    "samples": 1712
-  },
-  "death_cross": {
-    "weight": 1.954,
-    "hit_rate_14d": 0.739,
-    "samples": 1289
-  },
-  "double_bottom_90d": {
-    "weight": 0.673,
-    "hit_rate_14d": 0.418,
-    "samples": 2993
-  },
-  "breakdown_30d": {
-    "weight": 1.311,
-    "hit_rate_14d": 0.578,
-    "samples": 521
-  },
-  "squeeze_breakout": {
-    "weight": 0.71,
-    "hit_rate_14d": 0.427,
-    "samples": 744
-  },
-  "hammer_4h": {
-    "weight": 0.496,
-    "hit_rate_14d": 0.374,
-    "samples": 468
-  },
-  "rsi_bullish_divergence": {
-    "weight": 0.116,
-    "hit_rate_14d": 0.279,
-    "samples": 5478
+    "samples": 1717
   },
   "rsi_bearish_divergence": {
     "weight": 1.296,
     "hit_rate_14d": 0.574,
-    "samples": 2115
+    "samples": 2117
+  },
+  "breakdown_30d": {
+    "weight": 1.313,
+    "hit_rate_14d": 0.578,
+    "samples": 524
+  },
+  "breakout_30d": {
+    "weight": 0.345,
+    "hit_rate_14d": 0.336,
+    "samples": 681
   },
   "bear_flag": {
     "weight": 1.164,
     "hit_rate_14d": 0.541,
     "samples": 719
+  },
+  "support_bounce": {
+    "weight": 0.491,
+    "hit_rate_14d": 0.373,
+    "samples": 3629
+  },
+  "macd_bullish_cross": {
+    "weight": 0.424,
+    "hit_rate_14d": 0.356,
+    "samples": 13528
+  },
+  "bullish_engulfing_4h": {
+    "weight": 0.381,
+    "hit_rate_14d": 0.345,
+    "samples": 2155
+  },
+  "bull_flag": {
+    "weight": 0.42,
+    "hit_rate_14d": 0.355,
+    "samples": 431
+  },
+  "golden_cross": {
+    "weight": 0.229,
+    "hit_rate_14d": 0.307,
+    "samples": 1591
+  },
+  "death_cross": {
+    "weight": 1.949,
+    "hit_rate_14d": 0.737,
+    "samples": 1305
   }
 }
