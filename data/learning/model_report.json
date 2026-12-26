@@ -1,12 +1,12 @@
 {
- "date": "20261225",
+ "date": "20261226",
  "horizon_days": 7,
  "target": "bat la médiane du marché",
  "model_used_today": "ml_blend",
  "method_label": "mélange modèle + règle",
- "train_rows": 86325,
- "train_days": 219,
- "alt_days_measured": 47,
+ "train_rows": 86711,
+ "train_days": 220,
+ "alt_days_measured": 48,
  "alt_mode": "abandonné le 11/11/2026 (voir 06b_ml_score.py)",
  "coingecko_ranks_missing_today": false,
  "derivatives_excluded": {
@@ -136,8 +136,6 @@
   "rule": "hausse ≥ +100% sur 180 j",
   "count_today": 132,
   "leaders_removed_second_wave": [
-   "HOME",
-   "SENT",
    "WIN"
   ]
  },
@@ -152,139 +150,139 @@
    },
    {
     "symbol": "JST",
-    "ret_30d_pct": 14.8,
-    "dist_high_90d_pct": 1.1
+    "ret_30d_pct": 15.7,
+    "dist_high_90d_pct": 1.4
    }
   ]
  },
  "walk_forward": {
   "days": 126,
   "window": [
-   "20260812",
-   "20261218"
+   "20260813",
+   "20261219"
   ],
   "model": {
-   "top20_beat": 0.585,
-   "top20_beat_btc": 0.472,
-   "top20_up": 0.392,
-   "basket_ret_pct": -0.19,
-   "ic": 0.092,
-   "bottom20_beat": 0.359,
+   "top20_beat": 0.582,
+   "top20_beat_btc": 0.471,
+   "top20_up": 0.393,
+   "basket_ret_pct": -0.17,
+   "ic": 0.089,
+   "bottom20_beat": 0.363,
    "quintiles_beat": [
-    0.547,
-    0.508,
-    0.514,
+    0.542,
+    0.507,
+    0.518,
     0.496,
-    0.43
+    0.433
    ]
   },
   "rule": {
-   "top20_beat": 0.619,
-   "top20_beat_btc": 0.47,
+   "top20_beat": 0.616,
+   "top20_beat_btc": 0.468,
    "top20_up": 0.394,
-   "basket_ret_pct": -0.05,
-   "ic": 0.126,
-   "bottom20_beat": 0.403,
+   "basket_ret_pct": -0.07,
+   "ic": 0.125,
+   "bottom20_beat": 0.402,
    "quintiles_beat": [
-    0.578,
-    0.533,
+    0.577,
+    0.534,
     0.497,
-    0.467,
+    0.468,
     0.419
    ]
   },
   "blend": {
-   "top20_beat": 0.604,
-   "top20_beat_btc": 0.458,
-   "top20_up": 0.383,
-   "basket_ret_pct": -0.31,
-   "ic": 0.128,
-   "bottom20_beat": 0.364,
+   "top20_beat": 0.605,
+   "top20_beat_btc": 0.454,
+   "top20_up": 0.382,
+   "basket_ret_pct": -0.28,
+   "ic": 0.127,
+   "bottom20_beat": 0.369,
    "quintiles_beat": [
-    0.569,
-    0.537,
-    0.496,
-    0.482,
-    0.411
+    0.567,
+    0.533,
+    0.503,
+    0.479,
+    0.413
    ]
   },
   "universe": {
-   "median_ret_pct": -2.1,
-   "btc_ret_pct": -1.051,
-   "up_share": 0.391,
-   "alts_beat_btc": 0.448
+   "median_ret_pct": -2.09,
+   "btc_ret_pct": -1.02,
+   "up_share": 0.392,
+   "alts_beat_btc": 0.447
   }
  },
  "avoid_today": [
-  "SHELL",
-  "PORTAL",
-  "ZIL",
   "MANTRA",
-  "TOWNS",
-  "BMT",
-  "TUT",
-  "AIGENSYN",
-  "EDEN",
-  "KAT",
-  "THE",
+  "ZKC",
   "RVN",
-  "RESOLV",
-  "DIA",
-  "FOGO",
-  "SOPH",
+  "BB",
   "LUMIA",
+  "PORTAL",
+  "KAT",
+  "OPN",
+  "BANK",
+  "THE",
+  "EDEN",
+  "PIXEL",
+  "DIA",
+  "AIGENSYN",
+  "SOPH",
   "AT",
   "ROBO",
-  "BLUR"
+  "BLUR",
+  "TOWNS",
+  "FOGO"
  ],
  "top_factors": [
   {
    "feature": "catalyst_score",
-   "effect": -0.721
+   "effect": -0.717
   },
   {
    "feature": "vol_30d_ann",
-   "effect": -0.534
+   "effect": -0.529
   },
   {
    "feature": "pat_death_cross",
-   "effect": 0.483
+   "effect": 0.484
   },
   {
    "feature": "pat_bear_flag",
-   "effect": -0.315
+   "effect": -0.319
   },
   {
    "feature": "pat_double_bottom_90d",
-   "effect": 0.303
+   "effect": 0.3
   },
   {
    "feature": "rsi_14",
-   "effect": 0.274
+   "effect": 0.272
   },
   {
    "feature": "p_ma50",
-   "effect": -0.264
+   "effect": -0.265
   },
   {
    "feature": "log_rank",
-   "effect": -0.242
+   "effect": -0.243
   },
   {
    "feature": "pat_golden_cross",
-   "effect": -0.226
+   "effect": -0.23
   },
   {
-   "feature": "pat_resistance_test",
-   "effect": -0.225
+   "feature": "pat_squeeze_breakout",
+   "effect": -0.227
   }
  ],
  "regime": {
-  "alt_index_30d": 70.0,
-  "btc_ret_30d": -16.9,
-  "alt_index_90d": 24.2,
-  "btc_ret_90d": -41.1,
-  "breadth_ma50": 14.0,
+  "alt_index_30d": 66.0,
+  "btc_ret_30d": -18.3,
+  "alt_index_90d": 23.2,
+  "btc_ret_90d": -41.8,
+  "breadth_ma50": 13.0,
   "label": "Saison Bitcoin"
  }
 }

@@ -1,24 +1,5 @@
 [
   {
-    "date": "20261123",
-    "regime": "Neutre",
-    "alt_index_30d": 32.3,
-    "alt_index_90d": 48.5,
-    "btc_ret_30d": -23.9,
-    "score_model": "ml_blend",
-    "top_tokens": [
-      "JST",
-      "SUN",
-      "NEXO",
-      "TRX",
-      "GPS"
-    ],
-    "n_top": 5,
-    "best_bull_pat": "squeeze_breakout",
-    "best_bull_rate": 0.44,
-    "bear_signals_ok": 11
-  },
-  {
     "date": "20261124",
     "regime": "Neutre",
     "alt_index_30d": 32.3,
@@ -563,6 +544,25 @@
       "币安人生",
       "ADA",
       "BNB"
+    ],
+    "n_top": 5,
+    "best_bull_pat": "squeeze_breakout",
+    "best_bull_rate": 0.429,
+    "bear_signals_ok": 11
+  },
+  {
+    "date": "20261226",
+    "regime": "Saison Bitcoin",
+    "alt_index_30d": 66.0,
+    "alt_index_90d": 23.2,
+    "btc_ret_30d": -18.3,
+    "score_model": "ml_blend",
+    "top_tokens": [
+      "ADA",
+      "JST",
+      "TRX",
+      "XRP",
+      "ETH"
     ],
     "n_top": 5,
     "best_bull_pat": "squeeze_breakout",
