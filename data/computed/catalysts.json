@@ -1,10 +1,15 @@
 {
-  "generated": "20261227",
+  "generated": "20261228",
   "fear_greed": {
-    "value": 16,
+    "value": 13,
     "classification": "Extreme Fear",
     "classification_fr": "Peur extrême",
     "history_7d": [
+      {
+        "date": "1798416000",
+        "value": 13,
+        "label": "Extreme Fear"
+      },
       {
         "date": "1798329600",
         "value": 16,
@@ -34,248 +39,243 @@
         "date": "1797897600",
         "value": 12,
         "label": "Extreme Fear"
-      },
-      {
-        "date": "1797811200",
-        "value": 14,
-        "label": "Extreme Fear"
       }
     ],
     "trend": "stable"
   },
   "trending": [
     {
-      "id": "le-chonk",
-      "symbol": "CHONK",
-      "name": "Le Chonk",
-      "rank": 810,
+      "id": "bitcoin",
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "rank": 1,
       "score": 0
     },
     {
       "id": "official-trump",
       "symbol": "TRUMP",
       "name": "Official Trump",
-      "rank": 122,
+      "rank": 124,
       "score": 1
     },
     {
-      "id": "bitcoin",
-      "symbol": "BTC",
-      "name": "Bitcoin",
-      "rank": 1,
+      "id": "magma-finance",
+      "symbol": "MAGMA",
+      "name": "Magma Finance",
+      "rank": 168,
       "score": 2
     },
     {
-      "id": "solana",
-      "symbol": "SOL",
-      "name": "Solana",
-      "rank": 7,
+      "id": "venice-token",
+      "symbol": "VVV",
+      "name": "Venice Token",
+      "rank": 44,
       "score": 3
     },
     {
-      "id": "pi-network",
-      "symbol": "PI",
-      "name": "Pi Network",
-      "rank": 82,
+      "id": "frax-share",
+      "symbol": "FRAX",
+      "name": "Frax (prev. FXS)",
+      "rank": 316,
       "score": 4
+    },
+    {
+      "id": "hyperliquid",
+      "symbol": "HYPE",
+      "name": "Hyperliquid",
+      "rank": 10,
+      "score": 5
+    },
+    {
+      "id": "near",
+      "symbol": "NEAR",
+      "name": "NEAR Protocol",
+      "rank": 27,
+      "score": 6
+    },
+    {
+      "id": "pearl-2",
+      "symbol": "PEARL",
+      "name": "Pearl",
+      "rank": 86,
+      "score": 7
+    },
+    {
+      "id": "peaq-2",
+      "symbol": "PEAQ",
+      "name": "peaq",
+      "rank": 394,
+      "score": 8
     },
     {
       "id": "bittensor",
       "symbol": "TAO",
       "name": "Bittensor",
-      "rank": 37,
-      "score": 5
+      "rank": 38,
+      "score": 9
     },
     {
-      "id": "starknet",
-      "symbol": "STRK",
-      "name": "Starknet",
-      "rank": 97,
-      "score": 6
+      "id": "home",
+      "symbol": "HOME",
+      "name": "HOME",
+      "rank": 326,
+      "score": 10
     },
     {
-      "id": "sui",
-      "symbol": "SUI",
-      "name": "Sui",
-      "rank": 35,
-      "score": 7
+      "id": "kaspa",
+      "symbol": "KAS",
+      "name": "Kaspa",
+      "rank": 82,
+      "score": 11
     },
     {
       "id": "ripple",
       "symbol": "XRP",
       "name": "XRP",
       "rank": 6,
-      "score": 8
-    },
-    {
-      "id": "ethereum",
-      "symbol": "ETH",
-      "name": "Ethereum",
-      "rank": 2,
-      "score": 9
-    },
-    {
-      "id": "magma-finance",
-      "symbol": "MAGMA",
-      "name": "Magma Finance",
-      "rank": 254,
-      "score": 10
-    },
-    {
-      "id": "venice-token",
-      "symbol": "VVV",
-      "name": "Venice Token",
-      "rank": 48,
-      "score": 11
-    },
-    {
-      "id": "zcash",
-      "symbol": "ZEC",
-      "name": "Zcash",
-      "rank": 11,
       "score": 12
     },
     {
-      "id": "ethena",
-      "symbol": "ENA",
-      "name": "Ethena",
-      "rank": 43,
+      "id": "stellar",
+      "symbol": "XLM",
+      "name": "Stellar",
+      "rank": 21,
       "score": 13
     },
     {
-      "id": "openeden",
-      "symbol": "EDEN",
-      "name": "OpenEden",
-      "rank": 702,
+      "id": "pump-fun",
+      "symbol": "PUMP",
+      "name": "Pump.fun",
+      "rank": 60,
       "score": 14
     }
   ],
   "vol_spikes": [
     {
-      "symbol": "BIGTIMEUSDT",
-      "vol_ratio": 33.85,
-      "rsi": 64.8,
-      "bias": "mixte"
-    },
-    {
-      "symbol": "SAHARAUSDT",
-      "vol_ratio": 20.97,
-      "rsi": 65.7,
-      "bias": "neutre"
-    },
-    {
-      "symbol": "IDUSDT",
-      "vol_ratio": 16.35,
-      "rsi": 62.9,
-      "bias": "neutre"
-    },
-    {
       "symbol": "BELUSDT",
-      "vol_ratio": 14.87,
-      "rsi": 59.3,
+      "vol_ratio": 33.83,
+      "rsi": 66.2,
       "bias": "haussier"
     },
     {
+      "symbol": "HOLOUSDT",
+      "vol_ratio": 30.58,
+      "rsi": 55.4,
+      "bias": "haussier"
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "vol_ratio": 24.58,
+      "rsi": 84.9,
+      "bias": "mixte"
+    },
+    {
       "symbol": "CATIUSDT",
-      "vol_ratio": 14.14,
-      "rsi": 59.8,
+      "vol_ratio": 23.9,
+      "rsi": 63.3,
+      "bias": "haussier"
+    },
+    {
+      "symbol": "SFPUSDT",
+      "vol_ratio": 20.02,
+      "rsi": 48.3,
+      "bias": "neutre"
+    },
+    {
+      "symbol": "VTHOUSDT",
+      "vol_ratio": 18.46,
+      "rsi": 54.0,
+      "bias": "neutre"
+    },
+    {
+      "symbol": "FRAXUSDT",
+      "vol_ratio": 16.39,
+      "rsi": 77.9,
+      "bias": "mixte"
+    },
+    {
+      "symbol": "BANKUSDT",
+      "vol_ratio": 14.13,
+      "rsi": 67.2,
       "bias": "haussier"
     },
     {
       "symbol": "DIAUSDT",
-      "vol_ratio": 12.03,
-      "rsi": 57.4,
-      "bias": "neutre"
-    },
-    {
-      "symbol": "HOLOUSDT",
-      "vol_ratio": 11.97,
-      "rsi": 58.4,
+      "vol_ratio": 13.69,
+      "rsi": 61.4,
       "bias": "haussier"
-    },
-    {
-      "symbol": "PIXELUSDT",
-      "vol_ratio": 11.51,
-      "rsi": 55.9,
-      "bias": "haussier"
-    },
-    {
-      "symbol": "DYMUSDT",
-      "vol_ratio": 10.9,
-      "rsi": 53.8,
-      "bias": "neutre"
-    },
-    {
-      "symbol": "MOVEUSDT",
-      "vol_ratio": 9.38,
-      "rsi": 54.2,
-      "bias": "haussier"
-    },
-    {
-      "symbol": "MIRAUSDT",
-      "vol_ratio": 8.46,
-      "rsi": 49.9,
-      "bias": "neutre"
-    },
-    {
-      "symbol": "EULUSDT",
-      "vol_ratio": 8.18,
-      "rsi": 47.1,
-      "bias": "neutre"
-    },
-    {
-      "symbol": "XAIUSDT",
-      "vol_ratio": 6.55,
-      "rsi": 50.5,
-      "bias": "haussier"
-    },
-    {
-      "symbol": "ANIMEUSDT",
-      "vol_ratio": 6.54,
-      "rsi": 51.2,
-      "bias": "haussier"
-    },
-    {
-      "symbol": "JOEUSDT",
-      "vol_ratio": 6.27,
-      "rsi": 44.3,
-      "bias": "baissier"
-    },
-    {
-      "symbol": "ATUSDT",
-      "vol_ratio": 5.75,
-      "rsi": 47.3,
-      "bias": "haussier"
-    },
-    {
-      "symbol": "PSGUSDT",
-      "vol_ratio": 5.36,
-      "rsi": 48.1,
-      "bias": "neutre"
-    },
-    {
-      "symbol": "MEUSDT",
-      "vol_ratio": 4.6,
-      "rsi": 47.8,
-      "bias": "neutre"
-    },
-    {
-      "symbol": "MEMEUSDT",
-      "vol_ratio": 4.47,
-      "rsi": 52.0,
-      "bias": "neutre"
     },
     {
       "symbol": "HYPERUSDT",
-      "vol_ratio": 4.05,
-      "rsi": 46.6,
+      "vol_ratio": 10.52,
+      "rsi": 48.3,
       "bias": "haussier"
+    },
+    {
+      "symbol": "SAHARAUSDT",
+      "vol_ratio": 9.95,
+      "rsi": 54.0,
+      "bias": "neutre"
+    },
+    {
+      "symbol": "BIGTIMEUSDT",
+      "vol_ratio": 9.89,
+      "rsi": 51.1,
+      "bias": "baissier"
+    },
+    {
+      "symbol": "MEMEUSDT",
+      "vol_ratio": 9.82,
+      "rsi": 54.0,
+      "bias": "neutre"
+    },
+    {
+      "symbol": "GPROBUSDT",
+      "vol_ratio": 9.61,
+      "rsi": 82.1,
+      "bias": "mixte"
+    },
+    {
+      "symbol": "FFUSDT",
+      "vol_ratio": 9.55,
+      "rsi": 25.8,
+      "bias": "baissier"
+    },
+    {
+      "symbol": "THEUSDT",
+      "vol_ratio": 9.34,
+      "rsi": 47.4,
+      "bias": "neutre"
+    },
+    {
+      "symbol": "ONGUSDT",
+      "vol_ratio": 6.75,
+      "rsi": 51.7,
+      "bias": "haussier"
+    },
+    {
+      "symbol": "TUSDUSDT",
+      "vol_ratio": 6.31,
+      "rsi": 46.1,
+      "bias": "baissier"
+    },
+    {
+      "symbol": "DYMUSDT",
+      "vol_ratio": 6.0,
+      "rsi": 44.3,
+      "bias": "neutre"
+    },
+    {
+      "symbol": "USARBUSDT",
+      "vol_ratio": 5.78,
+      "rsi": 58.8,
+      "bias": "mixte"
     }
   ],
   "gh_spikes": [],
   "cmc_events": [],
   "by_symbol": {
-    "CHONKUSDT": {
+    "BTCUSDT": {
       "flags": [
         "🔥 Trending #1 sur CoinGecko"
       ],
@@ -293,7 +293,7 @@
       "vol_spike": null,
       "gh_spike": null
     },
-    "BTCUSDT": {
+    "MAGMAUSDT": {
       "flags": [
         "🔥 Trending #3 sur CoinGecko"
       ],
@@ -302,7 +302,7 @@
       "vol_spike": null,
       "gh_spike": null
     },
-    "SOLUSDT": {
+    "VVVUSDT": {
       "flags": [
         "🔥 Trending #4 sur CoinGecko"
       ],
@@ -311,16 +311,17 @@
       "vol_spike": null,
       "gh_spike": null
     },
-    "PIUSDT": {
+    "FRAXUSDT": {
       "flags": [
-        "🔥 Trending #5 sur CoinGecko"
+        "🔥 Trending #5 sur CoinGecko",
+        "⚡ Volume ×16.4 vs médiane"
       ],
       "events": [],
       "trending_rank": 5,
-      "vol_spike": null,
+      "vol_spike": 16.39,
       "gh_spike": null
     },
-    "TAOUSDT": {
+    "HYPEUSDT": {
       "flags": [
         "🔥 Trending #6 sur CoinGecko"
       ],
@@ -329,7 +330,7 @@
       "vol_spike": null,
       "gh_spike": null
     },
-    "STRKUSDT": {
+    "NEARUSDT": {
       "flags": [
         "🔥 Trending #7 sur CoinGecko"
       ],
@@ -338,7 +339,7 @@
       "vol_spike": null,
       "gh_spike": null
     },
-    "SUIUSDT": {
+    "PEARLUSDT": {
       "flags": [
         "🔥 Trending #8 sur CoinGecko"
       ],
@@ -347,7 +348,7 @@
       "vol_spike": null,
       "gh_spike": null
     },
-    "XRPUSDT": {
+    "PEAQUSDT": {
       "flags": [
         "🔥 Trending #9 sur CoinGecko"
       ],
@@ -356,7 +357,7 @@
       "vol_spike": null,
       "gh_spike": null
     },
-    "ETHUSDT": {
+    "TAOUSDT": {
       "flags": [
         "🔥 Trending #10 sur CoinGecko"
       ],
@@ -365,16 +366,17 @@
       "vol_spike": null,
       "gh_spike": null
     },
-    "MAGMAUSDT": {
+    "HOMEUSDT": {
       "flags": [
-        "🔥 Trending #11 sur CoinGecko"
+        "🔥 Trending #11 sur CoinGecko",
+        "⚡ Volume ×24.6 vs médiane"
       ],
       "events": [],
       "trending_rank": 11,
-      "vol_spike": null,
+      "vol_spike": 24.58,
       "gh_spike": null
     },
-    "VVVUSDT": {
+    "KASUSDT": {
       "flags": [
         "🔥 Trending #12 sur CoinGecko"
       ],
@@ -383,7 +385,7 @@
       "vol_spike": null,
       "gh_spike": null
     },
-    "ZECUSDT": {
+    "XRPUSDT": {
       "flags": [
         "🔥 Trending #13 sur CoinGecko"
       ],
@@ -392,7 +394,7 @@
       "vol_spike": null,
       "gh_spike": null
     },
-    "ENAUSDT": {
+    "XLMUSDT": {
       "flags": [
         "🔥 Trending #14 sur CoinGecko"
       ],
@@ -401,7 +403,7 @@
       "vol_spike": null,
       "gh_spike": null
     },
-    "EDENUSDT": {
+    "PUMPUSDT": {
       "flags": [
         "🔥 Trending #15 sur CoinGecko"
       ],
@@ -410,184 +412,166 @@
       "vol_spike": null,
       "gh_spike": null
     },
-    "BIGTIMEUSDT": {
-      "flags": [
-        "⚡ Volume ×33.9 vs médiane"
-      ],
-      "events": [],
-      "trending_rank": null,
-      "vol_spike": 33.85,
-      "gh_spike": null
-    },
-    "SAHARAUSDT": {
-      "flags": [
-        "⚡ Volume ×21.0 vs médiane"
-      ],
-      "events": [],
-      "trending_rank": null,
-      "vol_spike": 20.97,
-      "gh_spike": null
-    },
-    "IDUSDT": {
-      "flags": [
-        "⚡ Volume ×16.4 vs médiane"
-      ],
-      "events": [],
-      "trending_rank": null,
-      "vol_spike": 16.35,
-      "gh_spike": null
-    },
     "BELUSDT": {
       "flags": [
-        "⚡ Volume ×14.9 vs médiane"
+        "⚡ Volume ×33.8 vs médiane"
       ],
       "events": [],
       "trending_rank": null,
-      "vol_spike": 14.87,
+      "vol_spike": 33.83,
+      "gh_spike": null
+    },
+    "HOLOUSDT": {
+      "flags": [
+        "⚡ Volume ×30.6 vs médiane"
+      ],
+      "events": [],
+      "trending_rank": null,
+      "vol_spike": 30.58,
       "gh_spike": null
     },
     "CATIUSDT": {
+      "flags": [
+        "⚡ Volume ×23.9 vs médiane"
+      ],
+      "events": [],
+      "trending_rank": null,
+      "vol_spike": 23.9,
+      "gh_spike": null
+    },
+    "SFPUSDT": {
+      "flags": [
+        "⚡ Volume ×20.0 vs médiane"
+      ],
+      "events": [],
+      "trending_rank": null,
+      "vol_spike": 20.02,
+      "gh_spike": null
+    },
+    "VTHOUSDT": {
+      "flags": [
+        "⚡ Volume ×18.5 vs médiane"
+      ],
+      "events": [],
+      "trending_rank": null,
+      "vol_spike": 18.46,
+      "gh_spike": null
+    },
+    "BANKUSDT": {
       "flags": [
         "⚡ Volume ×14.1 vs médiane"
       ],
       "events": [],
       "trending_rank": null,
-      "vol_spike": 14.14,
+      "vol_spike": 14.13,
       "gh_spike": null
     },
     "DIAUSDT": {
       "flags": [
-        "⚡ Volume ×12.0 vs médiane"
+        "⚡ Volume ×13.7 vs médiane"
       ],
       "events": [],
       "trending_rank": null,
-      "vol_spike": 12.03,
+      "vol_spike": 13.69,
       "gh_spike": null
     },
-    "HOLOUSDT": {
+    "HYPERUSDT": {
       "flags": [
-        "⚡ Volume ×12.0 vs médiane"
+        "⚡ Volume ×10.5 vs médiane"
       ],
       "events": [],
       "trending_rank": null,
-      "vol_spike": 11.97,
+      "vol_spike": 10.52,
       "gh_spike": null
     },
-    "PIXELUSDT": {
+    "SAHARAUSDT": {
       "flags": [
-        "⚡ Volume ×11.5 vs médiane"
+        "⚡ Volume ×9.9 vs médiane"
       ],
       "events": [],
       "trending_rank": null,
-      "vol_spike": 11.51,
+      "vol_spike": 9.95,
       "gh_spike": null
     },
-    "DYMUSDT": {
+    "BIGTIMEUSDT": {
       "flags": [
-        "⚡ Volume ×10.9 vs médiane"
+        "⚡ Volume ×9.9 vs médiane"
       ],
       "events": [],
       "trending_rank": null,
-      "vol_spike": 10.9,
+      "vol_spike": 9.89,
       "gh_spike": null
     },
-    "MOVEUSDT": {
+    "MEMEUSDT": {
       "flags": [
-        "⚡ Volume ×9.4 vs médiane"
+        "⚡ Volume ×9.8 vs médiane"
       ],
       "events": [],
       "trending_rank": null,
-      "vol_spike": 9.38,
+      "vol_spike": 9.82,
       "gh_spike": null
     },
-    "MIRAUSDT": {
+    "GPROBUSDT": {
       "flags": [
-        "⚡ Volume ×8.5 vs médiane"
+        "⚡ Volume ×9.6 vs médiane"
       ],
       "events": [],
       "trending_rank": null,
-      "vol_spike": 8.46,
+      "vol_spike": 9.61,
       "gh_spike": null
     },
-    "EULUSDT": {
+    "FFUSDT": {
       "flags": [
-        "⚡ Volume ×8.2 vs médiane"
+        "⚡ Volume ×9.6 vs médiane"
       ],
       "events": [],
       "trending_rank": null,
-      "vol_spike": 8.18,
+      "vol_spike": 9.55,
       "gh_spike": null
     },
-    "XAIUSDT": {
+    "THEUSDT": {
       "flags": [
-        "⚡ Volume ×6.5 vs médiane"
+        "⚡ Volume ×9.3 vs médiane"
       ],
       "events": [],
       "trending_rank": null,
-      "vol_spike": 6.55,
+      "vol_spike": 9.34,
       "gh_spike": null
     },
-    "ANIMEUSDT": {
+    "ONGUSDT": {
       "flags": [
-        "⚡ Volume ×6.5 vs médiane"
+        "⚡ Volume ×6.8 vs médiane"
       ],
       "events": [],
       "trending_rank": null,
-      "vol_spike": 6.54,
+      "vol_spike": 6.75,
       "gh_spike": null
     },
-    "JOEUSDT": {
+    "TUSDUSDT": {
       "flags": [
         "⚡ Volume ×6.3 vs médiane"
       ],
       "events": [],
       "trending_rank": null,
-      "vol_spike": 6.27,
+      "vol_spike": 6.31,
       "gh_spike": null
     },
-    "ATUSDT": {
+    "DYMUSDT": {
+      "flags": [
+        "⚡ Volume ×6.0 vs médiane"
+      ],
+      "events": [],
+      "trending_rank": null,
+      "vol_spike": 6.0,
+      "gh_spike": null
+    },
+    "USARBUSDT": {
       "flags": [
         "⚡ Volume ×5.8 vs médiane"
       ],
       "events": [],
       "trending_rank": null,
-      "vol_spike": 5.75,
-      "gh_spike": null
-    },
-    "PSGUSDT": {
-      "flags": [
-        "⚡ Volume ×5.4 vs médiane"
-      ],
-      "events": [],
-      "trending_rank": null,
-      "vol_spike": 5.36,
-      "gh_spike": null
-    },
-    "MEUSDT": {
-      "flags": [
-        "⚡ Volume ×4.6 vs médiane"
-      ],
-      "events": [],
-      "trending_rank": null,
-      "vol_spike": 4.6,
-      "gh_spike": null
-    },
-    "MEMEUSDT": {
-      "flags": [
-        "⚡ Volume ×4.5 vs médiane"
-      ],
-      "events": [],
-      "trending_rank": null,
-      "vol_spike": 4.47,
-      "gh_spike": null
-    },
-    "HYPERUSDT": {
-      "flags": [
-        "⚡ Volume ×4.0 vs médiane"
-      ],
-      "events": [],
-      "trending_rank": null,
-      "vol_spike": 4.05,
+      "vol_spike": 5.78,
       "gh_spike": null
     }
   }

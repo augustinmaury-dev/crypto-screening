@@ -1,142 +1,142 @@
 {
- "date": "20261227",
+ "date": "20261228",
  "horizon_days": 30,
  "target": "bat la médiane du marché à 30 j",
  "method_used_today": "rule",
  "method_label": "règle simple (peu volatil + gros volume)",
  "klines_span": [
-  "2024-04-02",
-  "2026-12-27"
+  "2024-04-03",
+  "2026-12-28"
  ],
  "tokens": 386,
- "train_rows": 85508,
+ "train_rows": 85339,
  "eval_window": [
-  "2026-07-31",
-  "2026-11-27"
+  "2026-08-01",
+  "2026-11-28"
  ],
  "eval": {
   "model": {
-   "top20_beat": 0.659,
-   "ic": 0.209,
+   "top20_beat": 0.666,
+   "ic": 0.214,
    "days": 120,
    "deciles_beat": [
     0.331,
-    0.373,
-    0.448,
-    0.483,
-    0.477,
-    0.509,
-    0.533,
-    0.57,
-    0.596,
-    0.658
+    0.375,
+    0.439,
+    0.471,
+    0.484,
+    0.517,
+    0.534,
+    0.552,
+    0.611,
+    0.663
    ],
    "deciles_up": [
-    0.222,
-    0.282,
-    0.304,
-    0.328,
-    0.358,
-    0.364,
-    0.388,
-    0.391,
-    0.386,
-    0.373
+    0.223,
+    0.268,
+    0.3,
+    0.342,
+    0.344,
+    0.37,
+    0.355,
+    0.384,
+    0.404,
+    0.361
    ]
   },
   "rule": {
-   "top20_beat": 0.685,
-   "ic": 0.203,
+   "top20_beat": 0.686,
+   "ic": 0.202,
    "days": 120,
    "deciles_beat": [
-    0.42,
-    0.384,
+    0.421,
+    0.386,
     0.389,
-    0.408,
-    0.486,
-    0.505,
-    0.537,
-    0.565,
+    0.41,
+    0.484,
+    0.502,
+    0.536,
+    0.566,
     0.598,
-    0.687
+    0.688
    ],
    "deciles_up": [
-    0.29,
-    0.299,
-    0.274,
-    0.297,
-    0.352,
-    0.372,
-    0.369,
-    0.381,
-    0.387,
-    0.375
+    0.285,
+    0.295,
+    0.272,
+    0.295,
+    0.347,
+    0.366,
+    0.365,
+    0.377,
+    0.382,
+    0.369
    ]
   },
   "blend": {
-   "top20_beat": 0.684,
-   "ic": 0.227,
+   "top20_beat": 0.689,
+   "ic": 0.229,
    "days": 120,
    "deciles_beat": [
-    0.361,
-    0.383,
-    0.413,
-    0.437,
-    0.437,
-    0.538,
-    0.533,
-    0.566,
-    0.624,
-    0.684
+    0.37,
+    0.377,
+    0.408,
+    0.418,
+    0.464,
+    0.52,
+    0.547,
+    0.568,
+    0.613,
+    0.693
    ],
    "deciles_up": [
-    0.27,
-    0.247,
-    0.291,
-    0.318,
-    0.344,
-    0.384,
-    0.383,
-    0.382,
-    0.409,
-    0.368
+    0.264,
+    0.244,
+    0.294,
+    0.307,
+    0.349,
+    0.372,
+    0.379,
+    0.379,
+    0.401,
+    0.364
    ]
   }
  },
- "universe_up_rate_eval": 0.34,
- "universe_median_return_eval_pct": -14.5,
+ "universe_up_rate_eval": 0.336,
+ "universe_median_return_eval_pct": -14.9,
  "top_factors": [
   {
    "feature": "vol90",
-   "effect": -0.75
+   "effect": -0.743
   },
   {
    "feature": "size",
-   "effect": 0.449
+   "effect": 0.465
   },
   {
    "feature": "vol30",
-   "effect": -0.409
-  },
-  {
-   "feature": "vtrend",
-   "effect": -0.281
+   "effect": -0.407
   },
   {
    "feature": "pma200",
-   "effect": 0.257
+   "effect": 0.313
   },
   {
    "feature": "r180",
-   "effect": -0.246
+   "effect": -0.282
+  },
+  {
+   "feature": "vtrend",
+   "effect": -0.28
   },
   {
    "feature": "r90",
-   "effect": 0.237
+   "effect": 0.201
   },
   {
    "feature": "dd90",
-   "effect": -0.213
+   "effect": -0.199
   },
   {
    "feature": "runup180",
@@ -144,97 +144,97 @@
   },
   {
    "feature": "r7",
-   "effect": -0.095
-  },
-  {
-   "feature": "r30",
-   "effect": 0.077
+   "effect": -0.092
   },
   {
    "feature": "pma50",
-   "effect": -0.066
+   "effect": -0.076
+  },
+  {
+   "feature": "r30",
+   "effect": 0.071
   }
  ],
  "top_today": [
   {
    "symbol": "TRX",
-   "prob": 70.4
+   "prob": 70.5
   },
   {
    "symbol": "AVAX",
-   "prob": 70.2
+   "prob": 70.3
   },
   {
    "symbol": "LINK",
-   "prob": 70.1
-  },
-  {
-   "symbol": "XRP",
-   "prob": 69.9
-  },
-  {
-   "symbol": "ADA",
-   "prob": 69.8
+   "prob": 70.2
   },
   {
    "symbol": "HYPE",
-   "prob": 69.6
+   "prob": 70.0
+  },
+  {
+   "symbol": "ADA",
+   "prob": 69.9
+  },
+  {
+   "symbol": "XRP",
+   "prob": 69.7
   },
   {
    "symbol": "ETH",
-   "prob": 69.5
+   "prob": 69.6
   },
   {
    "symbol": "POL",
-   "prob": 69.4
+   "prob": 69.5
+  },
+  {
+   "symbol": "币安人生",
+   "prob": 69.3
   },
   {
    "symbol": "SUI",
    "prob": 69.2
   },
   {
-   "symbol": "币安人生",
-   "prob": 69.1
-  },
-  {
-   "symbol": "ARB",
-   "prob": 68.9
-  },
-  {
    "symbol": "BNB",
-   "prob": 68.8
+   "prob": 69.0
   },
   {
    "symbol": "SOL",
-   "prob": 68.6
+   "prob": 68.9
+  },
+  {
+   "symbol": "ARB",
+   "prob": 68.7
   },
   {
    "symbol": "LTC",
-   "prob": 68.5
-  },
-  {
-   "symbol": "XLM",
-   "prob": 68.4
+   "prob": 68.6
   },
   {
    "symbol": "CAKE",
-   "prob": 68.2
-  },
-  {
-   "symbol": "SHIB",
-   "prob": 68.1
+   "prob": 68.4
   },
   {
    "symbol": "JST",
-   "prob": 67.9
+   "prob": 68.3
+  },
+  {
+   "symbol": "SHIB",
+   "prob": 68.2
+  },
+  {
+   "symbol": "XLM",
+   "prob": 68.0
   },
   {
    "symbol": "LUNC",
-   "prob": 67.8
+   "prob": 67.9
   },
   {
-   "symbol": "DASH",
-   "prob": 67.6
+   "symbol": "ATOM",
+   "prob": 67.7
   }
  ]
 }
